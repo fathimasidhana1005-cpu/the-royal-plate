@@ -9695,3 +9695,15 @@ select option:checked {
         font-size: 21px;
     }
 }
+
+/* Portfolio Demo Notice */
+.demo-notice {
+    text-align: center;
+    color: #d4af37;
+    font-size: 13px;
+    line-height: 1.8;
+    padding: 15px 20px;
+    margin: 20px auto 0;
+    max-width: 850px;
+    border-top: 1px solid rgba(212, 175, 55, 0.3);
+}
