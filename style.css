@@ -1,0 +1,9697 @@
+
+/* GENERAL SETTINGS */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Georgia, serif;
+    background-color: #111111;
+    color: white;
+}
+
+
+/* NAVIGATION BAR */
+
+header {
+    background-color: #111111;
+    padding: 25px 7%;
+    border-bottom: 1px solid #b89652;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: #d4af6a;
+    font-size: 25px;
+    letter-spacing: 3px;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: #d4af6a;
+}
+
+.nav-button {
+    background-color: #d4af6a;
+    color: #111111;
+    text-decoration: none;
+    padding: 12px 20px;
+    border-radius: 3px;
+}
+
+
+/* HERO SECTION */
+
+.hero {
+    min-height: 550px;
+
+    background:
+    linear-gradient(rgba(0,0,0,0.65),
+                    rgba(0,0,0,0.65)),
+    url("https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=1600");
+
+    background-size: cover;
+    background-position: center;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    text-align: center;
+    padding: 50px 20px;
+}
+
+.hero-content {
+    max-width: 750px;
+}
+
+.subtitle {
+    color: #d4af6a;
+    letter-spacing: 4px;
+    margin-bottom: 20px;
+}
+
+.hero h2 {
+    font-size: 52px;
+    margin-bottom: 20px;
+}
+
+.description {
+    color: #dddddd;
+    font-size: 18px;
+    line-height: 1.7;
+    margin-bottom: 30px;
+}
+
+.hero-button {
+    display: inline-block;
+    background-color: #d4af6a;
+    color: #111111;
+    text-decoration: none;
+    padding: 15px 30px;
+    font-weight: bold;
+    border-radius: 3px;
+    transition: 0.3s;
+}
+
+.hero-button:hover {
+    background-color: white;
+}
+
+
+/* MENU INTRODUCTION */
+
+#menu {
+    text-align: center;
+    padding: 70px 20px;
+}
+
+#menu h2 {
+    color: #d4af6a;
+    font-size: 36px;
+    margin-bottom: 15px;
+}
+
+#menu p {
+    color: #cccccc;
+}
+
+/* =================================
+   LUXURY FOOD MENU
+================================= */
+
+.menu-section {
+    background-color: #111111;
+    padding: 70px 8%;
+}
+
+
+/* MENU HEADING */
+
+.menu-heading {
+    text-align: center;
+    margin-bottom: 55px;
+}
+
+.menu-subtitle {
+    color: #d4af6a;
+    letter-spacing: 4px;
+    font-size: 13px;
+    margin-bottom: 15px;
+}
+
+.menu-heading h2 {
+    font-size: 40px;
+    color: #d4af6a;
+    margin-bottom: 15px;
+}
+
+.menu-heading p {
+    color: #cccccc;
+    line-height: 1.7;
+}
+
+
+/* FOOD CATEGORY */
+
+.category-title {
+    color: #d4af6a;
+    font-size: 27px;
+    margin: 45px 0 25px;
+    border-bottom: 1px solid #806b43;
+    padding-bottom: 12px;
+}
+
+
+/* FOOD CARD CONTAINER */
+
+.menu-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+}
+
+
+/* INDIVIDUAL FOOD CARD */
+
+.food-card {
+    background-color: #1c1c1c;
+    border: 1px solid #3a3224;
+    overflow: hidden;
+    transition: 0.4s;
+}
+
+
+/* FOOD IMAGE */
+
+.food-card img {
+    width: 100%;
+    height: 260px;
+    object-fit: cover;
+    display: block;
+    transition: 0.4s;
+}
+
+
+/* FOOD DETAILS */
+
+.food-info {
+    padding: 25px;
+}
+
+.food-info h3 {
+    color: white;
+    font-size: 22px;
+    margin-bottom: 12px;
+}
+
+.food-info p {
+    color: #bbbbbb;
+    font-size: 14px;
+    line-height: 1.7;
+    margin-bottom: 18px;
+}
+
+.food-info h4 {
+    color: #d4af6a;
+    font-size: 20px;
+}
+
+
+/* HOVER EFFECT */
+
+.food-card:hover {
+    transform: translateY(-8px);
+    border-color: #d4af6a;
+}
+
+.food-card:hover img {
+    transform: scale(1.05);
+}
+
+/* MOBILE RESPONSIVE DESIGN */
+
+@media (max-width: 768px) {
+
+    .menu-container {
+        grid-template-columns: 1fr;
+    }
+
+    .menu-section {
+        padding: 50px 5%;
+    }
+
+    .menu-heading h2 {
+        font-size: 30px;
+    }
+
+    .food-card img {
+        height: 220px;
+    }
+
+    .hero h2 {
+        font-size: 35px;
+    }
+
+    .nav-links {
+        gap: 12px;
+        flex-wrap: wrap;
+    }
+
+    .nav-button {
+        display: none;
+    }
+
+}
+
+/* ABOUT SECTION */
+
+.about-section {
+    display: flex;
+    align-items: center;
+    gap: 50px;
+    padding: 90px 8%;
+    background-color: #191919;
+}
+
+.about-image {
+    flex: 1;
+}
+
+.about-image img {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+}
+
+.about-content {
+    flex: 1;
+}
+
+.about-subtitle {
+    color: #d4af6a;
+    letter-spacing: 4px;
+    margin-bottom: 20px;
+}
+
+.about-content h2 {
+    font-size: 38px;
+    color: #d4af6a;
+    margin-bottom: 25px;
+}
+
+.about-content p {
+    color: #cccccc;
+    line-height: 1.9;
+    margin-bottom: 20px;
+}
+
+.about-button {
+    display: inline-block;
+    background-color: #d4af6a;
+    color: #111;
+    text-decoration: none;
+    padding: 14px 28px;
+    margin-top: 10px;
+}
+
+
+/* CONTACT SECTION */
+
+.contact-section {
+    padding: 80px 8%;
+    background-color: #111111;
+    text-align: center;
+}
+
+.contact-heading > p:first-child {
+    color: #d4af6a;
+    letter-spacing: 4px;
+}
+
+.contact-heading h2 {
+    color: #d4af6a;
+    font-size: 36px;
+    margin: 20px 0;
+}
+
+.contact-heading > p:last-child {
+    color: #cccccc;
+}
+
+.contact-container {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    margin-top: 45px;
+    flex-wrap: wrap;
+}
+
+.contact-box {
+    background-color: #1c1c1c;
+    border: 1px solid #806b43;
+    padding: 30px;
+    flex: 1;
+    min-width: 200px;
+}
+
+.contact-box h3 {
+    color: #d4af6a;
+    margin-bottom: 15px;
+}
+
+.contact-box p {
+    color: white;
+}
+
+/* RESERVATION SECTION */
+
+.reservation-section {
+    background-color: #191919;
+    padding: 80px 20px;
+    text-align: center;
+}
+
+.reservation-subtitle {
+    color: #d4af6a;
+    letter-spacing: 4px;
+}
+
+.reservation-content h2 {
+    color: #d4af6a;
+    font-size: 36px;
+    margin: 20px 0 35px;
+}
+
+.reservation-form {
+    max-width: 650px;
+    margin: auto;
+
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.reservation-form input,
+.reservation-form select {
+    width: 100%;
+    padding: 15px;
+    background-color: #252525;
+    border: 1px solid #806b43;
+    color: white;
+    outline: none;
+}
+
+.reservation-form input:focus,
+.reservation-form select:focus {
+    border-color: #d4af6a;
+}
+
+.reservation-form button {
+    grid-column: 1 / -1;
+    background-color: #d4af6a;
+    color: #111111;
+    border: none;
+    padding: 16px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.reservation-form button:hover {
+    background-color: white;
+}
+
+/* FOOTER */
+
+.footer {
+    background-color: #080808;
+    text-align: center;
+    padding: 50px 20px;
+}
+
+.footer h2 {
+    color: #d4af6a;
+    letter-spacing: 4px;
+    margin-bottom: 15px;
+}
+
+.footer p {
+    color: #aaaaaa;
+    margin-bottom: 25px;
+}
+
+.footer-links {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+    margin-bottom: 30px;
+}
+
+.footer-links a {
+    color: white;
+    text-decoration: none;
+}
+
+.footer-links a:hover {
+    color: #d4af6a;
+}
+
+.footer hr {
+    border: 0;
+    border-top: 1px solid #806b43;
+    margin-bottom: 25px;
+}
+
+.footer .copyright {
+    font-size: 13px;
+    margin-bottom: 0;
+}
+
+/* RESPONSIVE ABOUT AND RESERVATION */
+
+@media (max-width: 768px) {
+
+    .about-section {
+        flex-direction: column;
+        padding: 50px 6%;
+    }
+
+    .about-content h2 {
+        font-size: 30px;
+    }
+
+    .about-image img {
+        height: 280px;
+    }
+
+    .reservation-form {
+        grid-template-columns: 1fr;
+    }
+
+    .contact-container {
+        flex-direction: column;
+    }
+
+}
+
+.js-practice {
+    background-color: #111111;
+    text-align: center;
+    padding: 50px 20px;
+    color: white;
+}
+
+.js-practice h2 {
+    color: #d4af6a;
+    margin-bottom: 20px;
+}
+
+.js-practice p {
+    font-size: 20px;
+    margin-bottom: 20px;
+}
+
+#special-button {
+    background-color: #d4af6a;
+    color: #111111;
+    border: none;
+    padding: 12px 25px;
+    cursor: pointer;
+    border-radius: 5px;
+    font-size: 16px;
+}
+
+#special-button:hover {
+    background-color: #ffffff;
+}
+.food-list-section {
+    background: #111111;
+    color: white;
+    padding: 50px 20px;
+    text-align: center;
+}
+
+.food-list-section h2 {
+    color: #d4af6a;
+    margin-bottom: 20px;
+}
+
+#show-foods {
+    background: #d4af6a;
+    color: #111111;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+#food-list {
+    list-style: none;
+    padding: 0;
+    margin-top: 25px;
+}
+
+#food-list li {
+    padding: 12px;
+    border-bottom: 1px solid #806b43;
+    max-width: 400px;
+    margin: auto;
+}
+.dynamic-menu {
+    background-color: #111111;
+    padding: 60px 20px;
+    text-align: center;
+    color: white;
+}
+
+.dynamic-menu h2 {
+    color: #d4af6a;
+    margin-bottom: 30px;
+}
+
+#dynamic-food-list {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    max-width: 1100px;
+    margin: auto;
+}
+
+.dynamic-food-card {
+    background: #1c1c1c;
+    padding: 30px;
+    border: 1px solid #806b43;
+    border-radius: 10px;
+}
+
+.dynamic-food-card h3 {
+    color: #d4af6a;
+    margin-bottom: 15px;
+}
+
+.dynamic-food-card p {
+    margin-bottom: 10px;
+}
+
+@media (max-width: 768px) {
+    #dynamic-food-list {
+        grid-template-columns: 1fr;
+    }
+}
+.cart-section {
+    background: #111111;
+    color: white;
+    text-align: center;
+    padding: 50px 20px;
+}
+
+.cart-section h2 {
+    color: #d4af6a;
+    margin-bottom: 25px;
+}
+
+#cart-items {
+    margin-bottom: 20px;
+}
+
+#cart-total {
+    color: #d4af6a;
+    font-size: 24px;
+}
+
+.add-cart-btn {
+    background: #d4af6a;
+    color: #111111;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: 15px;
+}
+
+.add-cart-btn:hover {
+    background: white;
+}
+#cart-items p {
+    background: #1c1c1c;
+    color: white;
+    padding: 15px;
+    margin: 10px auto;
+    max-width: 500px;
+    border: 1px solid #806b43;
+    border-radius: 6px;
+}
+
+#cart-total {
+    margin-top: 25px;
+    font-size: 26px;
+    color: #d4af6a;
+    font-weight: bold;
+}
+.cart-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    background: #1c1c1c;
+    color: white;
+    padding: 15px;
+    margin: 10px auto;
+    max-width: 500px;
+    border: 1px solid #806b43;
+    border-radius: 6px;
+}
+
+.remove-btn {
+    background: #b33939;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.remove-btn:hover {
+    background: #e74c3c;
+}
+#clear-cart-btn {
+    background: #b33939;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: 20px;
+    font-size: 16px;
+}
+
+#clear-cart-btn:hover {
+    background: #e74c3c;
+}
+
+/* CUSTOMER CHECKOUT */
+
+.checkout-section {
+    background: #111111;
+    color: white;
+    padding: 50px 20px;
+    text-align: center;
+}
+
+.checkout-section h2 {
+    color: #d4af6a;
+    margin-bottom: 15px;
+}
+
+#checkout-form {
+    max-width: 500px;
+    margin: 30px auto;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    text-align: left;
+}
+
+#checkout-form label {
+    color: #d4af6a;
+    font-weight: bold;
+}
+
+#checkout-form input,
+#checkout-form textarea,
+#checkout-form select {
+    padding: 14px;
+    background: #1c1c1c;
+    border: 1px solid #806b43;
+    border-radius: 5px;
+    color: white;
+    font-size: 15px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+#checkout-form textarea {
+    min-height: 100px;
+    resize: vertical;
+}
+
+.place-order-btn {
+    background: #d4af6a;
+    color: #111111;
+    border: none;
+    padding: 15px;
+    border-radius: 5px;
+    font-size: 17px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 15px;
+}
+
+.place-order-btn:hover {
+    background: #f0cf89;
+}
+
+/* ORDER RECEIPT */
+
+.receipt-section {
+    background: #111111;
+    color: white;
+    padding: 40px 20px;
+    text-align: center;
+}
+
+.receipt-section h2 {
+    color: #d4af6a;
+    margin-bottom: 25px;
+}
+
+#receipt-content {
+    background: #1c1c1c;
+    border: 2px solid #d4af6a;
+    border-radius: 10px;
+    max-width: 500px;
+    margin: 0 auto;
+    padding: 25px;
+    text-align: left;
+}
+
+#receipt-content h3 {
+    color: #d4af6a;
+    text-align: center;
+}
+
+#receipt-content p {
+    margin: 12px 0;
+    line-height: 1.6;
+}
+
+#receipt-content hr {
+    border: none;
+    border-top: 1px solid #806b43;
+    margin: 20px 0;
+}
+
+#print-receipt-btn {
+    background: #d4af6a;
+    color: #111111;
+    border: none;
+    padding: 12px 25px;
+    margin-top: 20px;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+#print-receipt-btn:hover {
+    background: #f0cf89;
+}
+
+@media print {
+    body * {
+        visibility: hidden;
+    }
+
+    #receipt-section,
+    #receipt-section * {
+        visibility: visible;
+    }
+
+    #receipt-section {
+        display: block !important;
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        color: black;
+        background: white;
+    }
+
+    #receipt-content {
+        color: black;
+        background: white;
+        border: 1px solid black;
+    }
+
+    #receipt-content h3 {
+        color: black;
+    }
+
+    #print-receipt-btn {
+        display: none;
+    }
+}
+
+/* ORDER HISTORY */
+
+.order-history-section {
+    background: #111111;
+    color: white;
+    text-align: center;
+    padding: 50px 20px;
+}
+
+.order-history-section h2 {
+    color: #d4af6a;
+    margin-bottom: 30px;
+}
+
+#order-history-list {
+    max-width: 650px;
+    margin: 0 auto;
+}
+
+.history-card {
+    background: #1c1c1c;
+    border: 1px solid #d4af6a;
+    border-radius: 10px;
+    padding: 25px;
+    margin-bottom: 20px;
+    text-align: left;
+}
+
+.history-card h3,
+.history-card h4 {
+    color: #d4af6a;
+    margin-bottom: 12px;
+}
+
+.history-card p {
+    margin: 8px 0;
+    line-height: 1.6;
+}
+
+#clear-history-btn {
+    background: #b33939;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: 20px;
+}
+
+#clear-history-btn:hover {
+    background: #e74c3c;
+}
+
+/* FOOD IMAGES */
+
+.food-card-image {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-bottom: 15px;
+}
+
+.dynamic-food-card {
+    overflow: hidden;
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+.dynamic-food-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px rgba(212, 175, 106, 0.2);
+}
+
+/* FIX MENU SEARCH AND FILTER POSITION */
+
+.menu-controls {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin: 30px auto 40px;
+    padding: 10px 20px;
+}
+
+#food-search,
+#category-filter {
+    padding: 14px 18px;
+    background: #1c1c1c;
+    color: white;
+    border: 1px solid #d4af6a;
+    border-radius: 6px;
+    font-size: 16px;
+}
+
+#food-search {
+    width: 300px;
+}
+
+#dynamic-food-list {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    max-width: 1300px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+@media (max-width: 900px) {
+    #dynamic-food-list {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    #dynamic-food-list {
+        grid-template-columns: 1fr;
+    }
+
+    .menu-controls {
+        flex-direction: column;
+    }
+
+    #food-search,
+    #category-filter {
+        width: 100%;
+        max-width: 350px;
+        box-sizing: border-box;
+    }
+}
+.quantity-controls {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.quantity-controls button {
+    background: #d4af6a;
+    color: #111;
+    border: none;
+    padding: 8px 12px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.quantity-controls span {
+    color: white;
+    font-weight: bold;
+}
+
+.quantity-controls .remove-btn {
+    background: #b33939;
+    color: white;
+}
+
+/* ==================================
+   STEP 23 - TOAST NOTIFICATION
+================================== */
+
+.toast-notification {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+
+    background-color: #1a1a1a;
+    color: #d4af37;
+
+    padding: 18px 25px;
+    border-left: 4px solid #d4af37;
+    border-radius: 10px;
+
+    font-size: 16px;
+    font-weight: 500;
+
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.4);
+
+    z-index: 9999;
+
+    opacity: 0;
+    visibility: hidden;
+
+    transform: translateY(20px);
+
+    transition: all 0.4s ease;
+}
+
+/* Show notification */
+
+.toast-notification.show {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+}
+
+/* ==================================
+   STEP 24 - SHOPPING CART COUNTER
+================================== */
+
+/* Cart link in navigation */
+
+.cart-nav-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    text-decoration: none;
+    color: white;
+    font-weight: 500;
+}
+
+/* Gold cart counter */
+
+#cart-count {
+    background-color: #d4af37;
+    color: #111111;
+
+    font-size: 12px;
+    font-weight: bold;
+
+    min-width: 22px;
+    height: 22px;
+
+    padding: 0 5px;
+    border-radius: 50%;
+
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Hover effect */
+
+.cart-nav-link:hover {
+    color: #d4af37;
+}
+
+/* ==================================
+   STEP 25 - DARK / LIGHT MODE
+================================== */
+
+/* Theme toggle button */
+
+.theme-toggle {
+    background-color: #d4af37;
+    color: #111111;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 25px;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.theme-toggle:hover {
+    background-color: #f0d878;
+    transform: translateY(-2px);
+}
+
+/* Light mode background */
+
+body.light-mode {
+    background-color: #f8f4ea;
+    color: #252525;
+}
+
+/* Main sections */
+
+body.light-mode .navbar,
+body.light-mode .menu-section,
+body.light-mode .about-section,
+body.light-mode .contact-section,
+body.light-mode .reservation-section,
+body.light-mode .js-practice,
+body.light-mode .food-list-section,
+body.light-mode .dynamic-menu,
+body.light-mode .cart-section,
+body.light-mode .checkout-section,
+body.light-mode .receipt-section,
+body.light-mode .order-history-section {
+    background-color: #f8f4ea;
+    color: #252525;
+}
+
+/* Headings and paragraphs */
+
+body.light-mode h2,
+body.light-mode h3,
+body.light-mode h4 {
+    color: #856316;
+}
+
+body.light-mode p,
+body.light-mode label {
+    color: #38332c;
+}
+
+/* Navigation links */
+
+body.light-mode .nav-links a {
+    color: #252525;
+}
+
+/* Food cards */
+
+body.light-mode .food-card,
+body.light-mode .dynamic-food-card,
+body.light-mode .cart-item,
+body.light-mode .history-card {
+    background-color: #ffffff;
+    color: #252525;
+    border: 1px solid #e5d7b3;
+}
+
+/* Form fields */
+
+body.light-mode input,
+body.light-mode select,
+body.light-mode textarea {
+    background-color: #ffffff;
+    color: #252525;
+    border: 1px solid #d4af37;
+}
+
+/* Preserve gold buttons */
+
+body.light-mode .theme-toggle,
+body.light-mode .add-cart-btn,
+body.light-mode .place-order-btn {
+    background-color: #d4af37;
+    color: #111111;
+}
+
+/* Smooth theme transition */
+
+body,
+.navbar,
+.food-card,
+.dynamic-food-card,
+.cart-item {
+    transition:
+        background-color 0.3s ease,
+        color 0.3s ease;
+}
+
+/* ==================================
+   STEP 26 - RESPONSIVE WEB DESIGN
+================================== */
+
+/* Tablets and smaller screens */
+
+@media screen and (max-width: 768px) {
+
+    /* Navigation bar */
+
+    .navbar {
+        flex-direction: column;
+        gap: 15px;
+        padding: 20px;
+    }
+
+    .nav-links {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+        padding: 0;
+    }
+
+    /* Hero section */
+
+    .hero-content {
+        padding: 20px;
+        text-align: center;
+    }
+
+    .hero-content h2 {
+        font-size: 32px;
+        line-height: 1.3;
+    }
+
+    /* Food cards */
+
+    .menu-container {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 20px;
+    }
+
+    #dynamic-food-list {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 20px;
+    }
+
+    /* Shopping cart */
+
+    .cart-item {
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+
+    /* Checkout form */
+
+    .checkout-section input,
+    .checkout-section select,
+    .checkout-section textarea {
+        width: 100%;
+        max-width: 100%;
+        box-sizing: border-box;
+    }
+
+    /* Theme button */
+
+    .theme-toggle {
+        margin: 10px auto;
+    }
+}
+
+
+/* Mobile phones */
+
+@media screen and (max-width: 480px) {
+
+    .hero-content h2 {
+        font-size: 26px;
+    }
+
+    .menu-container,
+    #dynamic-food-list {
+        grid-template-columns: 1fr;
+    }
+
+    .food-card,
+    .dynamic-food-card {
+        width: 100%;
+        max-width: 100%;
+        box-sizing: border-box;
+    }
+
+    .menu-controls {
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .menu-controls input,
+    .menu-controls select {
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    .quantity-controls {
+        flex-wrap: wrap;
+    }
+
+    .toast-notification {
+        left: 15px;
+        right: 15px;
+        bottom: 20px;
+    }
+}
+
+/* ==================================
+   STEP 26.3 - MOBILE NAVIGATION
+================================== */
+
+@media screen and (max-width: 480px) {
+
+    .navbar {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 12px;
+        padding: 18px 12px;
+    }
+
+    .logo {
+        font-size: 22px;
+        text-align: center;
+        letter-spacing: 2px;
+    }
+
+    .nav-links {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        align-items: center;
+        gap: 10px 16px;
+        width: 100%;
+        padding: 0;
+        margin: 0;
+        list-style: none;
+    }
+
+    .nav-links a {
+        font-size: 13px;
+        white-space: nowrap;
+    }
+
+    .theme-toggle {
+        font-size: 12px;
+        padding: 9px 15px;
+        margin: 5px auto;
+    }
+
+    .nav-button {
+        font-size: 12px;
+        padding: 9px 15px;
+    }
+}
+
+/* ==================================
+   STEP 27 - ORDER TRACKING
+================================== */
+
+.order-tracking-section {
+    background-color: #111111;
+    color: #ffffff;
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.order-tracking-section h2 {
+    color: #d4af37;
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.order-tracking-section p {
+    margin-bottom: 20px;
+}
+
+.tracking-search {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin: 30px auto;
+    max-width: 650px;
+}
+
+#tracking-order-id {
+    flex: 1;
+    min-width: 0;
+    padding: 15px;
+    border: 1px solid #d4af37;
+    border-radius: 8px;
+    background-color: #222222;
+    color: #ffffff;
+    font-size: 15px;
+}
+
+#track-order-btn {
+    padding: 15px 25px;
+    background-color: #d4af37;
+    color: #111111;
+    border: none;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+#track-order-btn:hover {
+    background-color: #f0d878;
+    transform: translateY(-2px);
+}
+
+#tracking-result {
+    max-width: 650px;
+    margin: 25px auto;
+    text-align: left;
+}
+
+/* Tracking result card */
+
+.tracking-card {
+    background-color: #1e1e1e;
+    border: 1px solid #d4af37;
+    border-radius: 12px;
+    padding: 25px;
+}
+
+.tracking-card h3 {
+    color: #d4af37;
+    margin-bottom: 20px;
+}
+
+/* Order tracking stages */
+
+.tracking-step {
+    padding: 15px;
+    margin-bottom: 10px;
+    border-left: 4px solid #555555;
+    color: #aaaaaa;
+}
+
+.tracking-step.completed {
+    border-left-color: #d4af37;
+    color: #ffffff;
+    background-color: #2b2618;
+}
+
+/* Light mode support */
+
+body.light-mode .order-tracking-section {
+    background-color: #f8f4ea;
+    color: #252525;
+}
+
+body.light-mode .tracking-card {
+    background-color: #ffffff;
+    color: #252525;
+}
+
+body.light-mode .tracking-step.completed {
+    background-color: #fff4d6;
+    color: #252525;
+}
+
+body.light-mode .tracking-step {
+    color: #5c5549;
+}
+
+/* Mobile responsiveness */
+
+@media screen and (max-width: 480px) {
+    .tracking-search {
+        flex-direction: column;
+    }
+
+    #tracking-order-id,
+    #track-order-btn {
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    .order-tracking-section h2 {
+        font-size: 26px;
+    }
+}
+
+/* =====================================
+   STEP 27.4 - ORDER STATUS MANAGEMENT
+===================================== */
+
+.status-admin-section {
+    background-color: #181818;
+    color: #ffffff;
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.status-admin-section h2 {
+    color: #d4af37;
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+.status-admin-section p {
+    margin-bottom: 20px;
+}
+
+.status-admin-form {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    max-width: 750px;
+    margin: 30px auto;
+}
+
+#admin-order-id,
+#admin-order-status {
+    padding: 15px;
+    border: 1px solid #d4af37;
+    border-radius: 8px;
+    background-color: #252525;
+    color: #ffffff;
+    font-size: 15px;
+    min-width: 0;
+    flex: 1;
+}
+
+#update-order-status-btn {
+    background-color: #d4af37;
+    color: #111111;
+    padding: 15px 25px;
+    border: none;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+#update-order-status-btn:hover {
+    background-color: #f0d878;
+    transform: translateY(-2px);
+}
+
+#admin-status-message {
+    color: #d4af37;
+    font-weight: bold;
+    margin-top: 15px;
+}
+
+/* Light Mode */
+
+body.light-mode .status-admin-section {
+    background-color: #f8f4ea;
+    color: #252525;
+}
+
+body.light-mode #admin-order-id,
+body.light-mode #admin-order-status {
+    background-color: #ffffff;
+    color: #252525;
+}
+
+/* Mobile Responsive */
+
+@media screen and (max-width: 480px) {
+
+    .status-admin-form {
+        flex-direction: column;
+    }
+
+    #admin-order-id,
+    #admin-order-status,
+    #update-order-status-btn {
+        width: 100%;
+        box-sizing: border-box;
+        flex: none;
+    }
+
+    .status-admin-section h2 {
+        font-size: 25px;
+    }
+}
+
+/* =====================================
+   STEP 27.5 - ORDER PROGRESS BAR
+===================================== */
+
+.order-progress-container {
+    width: 100%;
+    margin: 25px 0;
+}
+
+.order-progress-bar {
+    width: 100%;
+    height: 14px;
+    background-color: #444444;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.order-progress-fill {
+    height: 100%;
+    width: 0%;
+    background: linear-gradient(
+        90deg,
+        #b8860b,
+        #d4af37,
+        #f5d76e
+    );
+    border-radius: 20px;
+    transition: width 0.6s ease;
+}
+
+.order-progress-text {
+    color: #d4af37;
+    font-weight: bold;
+    margin-top: 12px;
+    text-align: center;
+}
+
+/* Light Mode */
+
+body.light-mode .order-progress-bar {
+    background-color: #dddddd;
+}
+
+/* =====================================
+   STEP 27.6 - ESTIMATED DELIVERY TIME
+===================================== */
+
+.delivery-estimate {
+    background-color: #252525;
+    border: 1px solid #d4af37;
+    border-radius: 10px;
+    padding: 20px;
+    margin: 20px 0;
+    text-align: center;
+}
+
+.delivery-estimate h4 {
+    color: #d4af37;
+    font-size: 20px;
+    margin-bottom: 12px;
+}
+
+.delivery-estimate-time {
+    color: #ffffff;
+    font-size: 26px;
+    font-weight: bold;
+}
+
+.delivery-estimate-note {
+    color: #aaaaaa;
+    font-size: 13px;
+    margin-top: 10px;
+}
+
+/* Light mode support */
+
+body.light-mode .delivery-estimate {
+    background-color: #ffffff;
+}
+
+body.light-mode .delivery-estimate-time {
+    color: #252525;
+}
+
+body.light-mode .delivery-estimate-note {
+    color: #666666;
+}
+
+/* Mobile responsiveness */
+
+@media screen and (max-width: 480px) {
+    .delivery-estimate {
+        padding: 15px;
+    }
+
+    .delivery-estimate-time {
+        font-size: 22px;
+    }
+}
+
+/* STEP 27.7 - CANCEL ORDER BUTTON */
+
+.cancel-order-btn {
+    display: block;
+    width: 100%;
+    padding: 14px 20px;
+    margin-top: 20px;
+    background-color: #b91c1c;
+    color: #ffffff;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.cancel-order-btn:hover {
+    background-color: #dc2626;
+}
+
+.cancel-order-btn:focus-visible {
+    outline: 3px solid #d4af37;
+    outline-offset: 3px;
+}
+
+/* STEP 27.7 - CANCELLED ORDER STATUS */
+
+.order-cancelled-message {
+    background-color: #3b1515;
+    color: #ffb4b4;
+    border: 1px solid #dc2626;
+    border-radius: 10px;
+    padding: 20px;
+    margin-top: 20px;
+    text-align: center;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+body.light-mode .order-cancelled-message {
+    background-color: #fff0f0;
+    color: #991b1b;
+}
+
+/* =====================================
+   STEP 27.8 - CUSTOMER DASHBOARD
+===================================== */
+
+.customer-dashboard {
+    background-color: #141414;
+    color: #ffffff;
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.customer-dashboard h2 {
+    color: #d4af37;
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.customer-dashboard > p {
+    color: #bbbbbb;
+    margin-bottom: 30px;
+}
+
+/* Dashboard Summary Cards */
+
+.dashboard-summary {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    max-width: 1100px;
+    margin: 30px auto 40px;
+}
+
+.dashboard-stat {
+    background-color: #242424;
+    border: 1px solid #8a742e;
+    border-radius: 12px;
+    padding: 25px 15px;
+    transition: 0.3s ease;
+}
+
+.dashboard-stat:hover {
+    transform: translateY(-5px);
+    border-color: #d4af37;
+}
+
+.dashboard-stat h3 {
+    color: #d4af37;
+    font-size: 36px;
+    margin-bottom: 10px;
+}
+
+.dashboard-stat p {
+    color: #cccccc;
+    font-size: 15px;
+}
+
+/* Order History Heading */
+
+.customer-dashboard > h3 {
+    color: #d4af37;
+    font-size: 25px;
+    margin-bottom: 25px;
+}
+
+/* Dashboard Order List */
+
+#dashboard-orders-list {
+    max-width: 900px;
+    margin: 0 auto;
+    text-align: left;
+}
+
+.dashboard-order-card {
+    background-color: #242424;
+    border: 1px solid #555555;
+    border-radius: 12px;
+    padding: 25px;
+    margin-bottom: 20px;
+}
+
+.dashboard-order-card h4 {
+    color: #d4af37;
+    margin-bottom: 12px;
+}
+
+.dashboard-order-card p {
+    margin: 8px 0;
+}
+
+/* Order Status Labels */
+
+.dashboard-status {
+    display: inline-block;
+    padding: 7px 14px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: bold;
+    background-color: #403716;
+    color: #f5d76e;
+}
+
+.dashboard-status.delivered {
+    background-color: #173b27;
+    color: #9ae6b4;
+}
+
+.dashboard-status.cancelled {
+    background-color: #3b1515;
+    color: #ffb4b4;
+}
+
+/* Light Mode */
+
+body.light-mode .customer-dashboard {
+    background-color: #f8f4ea;
+    color: #252525;
+}
+
+body.light-mode .customer-dashboard > p {
+    color: #555555;
+}
+
+body.light-mode .dashboard-stat,
+body.light-mode .dashboard-order-card {
+    background-color: #ffffff;
+    color: #252525;
+}
+
+body.light-mode .dashboard-stat p {
+    color: #555555;
+}
+
+/* Tablet Responsive */
+
+@media screen and (max-width: 768px) {
+
+    .dashboard-summary {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+/* Mobile Responsive */
+
+@media screen and (max-width: 480px) {
+
+    .customer-dashboard {
+        padding: 40px 15px;
+    }
+
+    .customer-dashboard h2 {
+        font-size: 26px;
+    }
+
+    .dashboard-summary {
+        gap: 10px;
+    }
+
+    .dashboard-stat {
+        padding: 20px 10px;
+    }
+
+    .dashboard-stat h3 {
+        font-size: 28px;
+    }
+
+    .dashboard-stat p {
+        font-size: 12px;
+    }
+
+    .dashboard-order-card {
+        padding: 18px;
+    }
+
+}
+
+/* =====================================
+   STEP 27.8.4 - ORDER HISTORY FILTERS
+===================================== */
+
+/* Filter Button Container */
+
+.dashboard-filters {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin: 25px auto 30px;
+}
+
+/* Filter Buttons */
+
+.dashboard-filter-btn {
+    background-color: #252525;
+    color: #d4af37;
+    border: 1px solid #d4af37;
+    padding: 12px 22px;
+    border-radius: 25px;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+/* Hover Effect */
+
+.dashboard-filter-btn:hover {
+    background-color: #d4af37;
+    color: #111111;
+    transform: translateY(-2px);
+}
+
+/* Selected Filter */
+
+.dashboard-filter-btn.active {
+    background-color: #d4af37;
+    color: #111111;
+    box-shadow: 0 0 12px rgba(212, 175, 55, 0.3);
+}
+
+/* Keyboard Accessibility */
+
+.dashboard-filter-btn:focus-visible {
+    outline: 3px solid #ffffff;
+    outline-offset: 3px;
+}
+
+/* Light Mode */
+
+body.light-mode .dashboard-filter-btn {
+    background-color: #ffffff;
+    color: #8a6500;
+}
+
+body.light-mode .dashboard-filter-btn:hover,
+body.light-mode .dashboard-filter-btn.active {
+    background-color: #d4af37;
+    color: #111111;
+}
+
+/* Mobile Responsive */
+
+@media screen and (max-width: 480px) {
+
+    .dashboard-filters {
+        gap: 8px;
+    }
+
+    .dashboard-filter-btn {
+        padding: 10px 14px;
+        font-size: 12px;
+    }
+
+}
+
+/* =====================================
+   STEP 27.8.5 - ORDER SEARCH BOX
+===================================== */
+
+/* Search Container */
+
+.dashboard-search {
+    display: flex;
+    justify-content: center;
+    margin: 25px auto;
+    width: 100%;
+}
+
+/* Search Input */
+
+#dashboard-order-search {
+    width: 100%;
+    max-width: 500px;
+    padding: 15px 20px;
+
+    background-color: #252525;
+    color: #ffffff;
+
+    border: 2px solid #d4af37;
+    border-radius: 30px;
+
+    font-size: 15px;
+    outline: none;
+
+    transition: 0.3s ease;
+}
+
+/* Placeholder Text */
+
+#dashboard-order-search::placeholder {
+    color: #aaaaaa;
+}
+
+/* Focus Effect */
+
+#dashboard-order-search:focus {
+    border-color: #ffd700;
+    box-shadow: 0 0 15px rgba(212, 175, 55, 0.4);
+}
+
+/* Light Mode */
+
+body.light-mode #dashboard-order-search {
+    background-color: #ffffff;
+    color: #222222;
+    border-color: #b8860b;
+}
+
+body.light-mode #dashboard-order-search::placeholder {
+    color: #777777;
+}
+
+/* Mobile Responsive */
+
+@media screen and (max-width: 480px) {
+
+    #dashboard-order-search {
+        padding: 12px 16px;
+        font-size: 14px;
+    }
+
+}
+
+/* =====================================
+   STEP 27.8.6 - ORDER DETAILS STYLING
+===================================== */
+
+/* View Details Button */
+
+.view-order-details-btn {
+    display: block;
+    margin-top: 18px;
+    padding: 11px 22px;
+
+    background-color: transparent;
+    color: #d4af37;
+
+    border: 2px solid #d4af37;
+    border-radius: 25px;
+
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+
+    transition: 0.3s ease;
+}
+
+/* Button Hover Effect */
+
+.view-order-details-btn:hover {
+    background-color: #d4af37;
+    color: #111111;
+    transform: translateY(-2px);
+}
+
+/* Keyboard Focus */
+
+.view-order-details-btn:focus-visible {
+    outline: 3px solid #ffffff;
+    outline-offset: 3px;
+}
+
+/* Order Details Container */
+
+.order-details-container {
+    margin-top: 18px;
+    padding: 20px;
+
+    background-color: #1a1a1a;
+    border: 1px solid #d4af37;
+    border-radius: 12px;
+
+    color: #ffffff;
+}
+
+/* Keep Hidden Details Hidden */
+
+.order-details-container[hidden] {
+    display: none !important;
+}
+
+/* Details Heading */
+
+.order-details-container h4 {
+    color: #d4af37;
+    margin: 15px 0 10px;
+    font-size: 17px;
+}
+
+/* Details Paragraphs */
+
+.order-details-container p {
+    margin: 8px 0;
+    line-height: 1.6;
+    font-size: 14px;
+}
+
+/* Light Mode */
+
+body.light-mode .order-details-container {
+    background-color: #fffaf0;
+    color: #222222;
+    border-color: #b8860b;
+}
+
+body.light-mode .order-details-container h4 {
+    color: #8a6500;
+}
+
+body.light-mode .view-order-details-btn {
+    color: #8a6500;
+    border-color: #b8860b;
+}
+
+body.light-mode .view-order-details-btn:hover {
+    background-color: #d4af37;
+    color: #111111;
+}
+
+/* Mobile Responsive */
+
+@media screen and (max-width: 480px) {
+
+    .view-order-details-btn {
+        width: 100%;
+        padding: 12px;
+    }
+
+    .order-details-container {
+        padding: 15px;
+    }
+
+}
+
+/* =====================================
+   STEP 27.8.7 - REORDER BUTTON STYLING
+===================================== */
+
+/* Reorder Button */
+
+.reorder-btn {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+
+    margin-top: 12px;
+    padding: 12px 24px;
+
+    background-color: #d4af37;
+    color: #111111;
+
+    border: 2px solid #d4af37;
+    border-radius: 25px;
+
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+
+    transition: 0.3s ease;
+}
+
+/* Hover Effect */
+
+.reorder-btn:hover {
+    background-color: #ffd700;
+    border-color: #ffd700;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 15px rgba(212, 175, 55, 0.4);
+}
+
+/* Click Effect */
+
+.reorder-btn:active {
+    transform: scale(0.97);
+}
+
+/* Keyboard Focus */
+
+.reorder-btn:focus-visible {
+    outline: 3px solid #ffffff;
+    outline-offset: 3px;
+}
+
+/* Light Mode */
+
+body.light-mode .reorder-btn {
+    background-color: #d4af37;
+    color: #111111;
+}
+
+body.light-mode .reorder-btn:hover {
+    background-color: #ffd700;
+}
+
+/* Mobile Responsive */
+
+@media screen and (max-width: 480px) {
+
+    .reorder-btn {
+        width: 100%;
+        padding: 13px;
+        font-size: 14px;
+    }
+
+}
+
+/* =====================================
+   STEP 27.8.8 - ORDER SUMMARY STYLING
+===================================== */
+
+/* Main Summary Container */
+
+.dashboard-order-summary {
+    margin: 30px auto;
+    padding: 25px;
+    background-color: #1a1a1a;
+    border: 1px solid #d4af37;
+    border-radius: 15px;
+}
+
+/* Summary Heading */
+
+.dashboard-order-summary h3 {
+    color: #d4af37;
+    text-align: center;
+    font-size: 22px;
+    margin-bottom: 25px;
+}
+
+/* Summary Cards Grid */
+
+.order-summary-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+}
+
+/* Individual Summary Card */
+
+.order-summary-card {
+    background-color: #252525;
+    padding: 25px;
+    border: 1px solid #d4af37;
+    border-radius: 12px;
+    text-align: center;
+    transition: 0.3s ease;
+}
+
+/* Hover Effect */
+
+.order-summary-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 20px rgba(212, 175, 55, 0.2);
+}
+
+/* Card Labels */
+
+.order-summary-card h4 {
+    color: #cccccc;
+    font-size: 15px;
+    margin-bottom: 15px;
+}
+
+/* Amount Values */
+
+.order-summary-card p {
+    color: #d4af37;
+    font-size: 25px;
+    font-weight: bold;
+    overflow-wrap: anywhere;
+}
+
+/* Light Mode */
+
+body.light-mode .dashboard-order-summary {
+    background-color: #fffaf0;
+    border-color: #b8860b;
+}
+
+body.light-mode .dashboard-order-summary h3 {
+    color: #8a6500;
+}
+
+body.light-mode .order-summary-card {
+    background-color: #ffffff;
+    border-color: #b8860b;
+}
+
+body.light-mode .order-summary-card h4 {
+    color: #555555;
+}
+
+body.light-mode .order-summary-card p {
+    color: #8a6500;
+}
+
+/* Mobile Responsive */
+
+@media screen and (max-width: 480px) {
+
+    .dashboard-order-summary {
+        padding: 15px;
+    }
+
+    .order-summary-grid {
+        grid-template-columns: 1fr;
+        gap: 12px;
+    }
+
+    .order-summary-card {
+        padding: 20px;
+    }
+
+    .order-summary-card p {
+        font-size: 22px;
+    }
+
+}
+
+/* =====================================
+   STEP 27.8.9 - FAVOURITE FOOD STYLING
+===================================== */
+
+/* Favourite Food Section */
+
+.favorite-food-section {
+    margin-top: 30px;
+    padding: 20px;
+    text-align: center;
+}
+
+/* Section Heading */
+
+.favorite-food-section h3 {
+    color: #d4af37;
+    font-size: 22px;
+    margin-bottom: 20px;
+}
+
+/* Favourite Food Card */
+
+.favorite-food-card {
+    background-color: #252525;
+    border: 2px solid #d4af37;
+    border-radius: 15px;
+
+    padding: 30px 20px;
+    max-width: 450px;
+    margin: 0 auto;
+
+    text-align: center;
+    transition: 0.3s ease;
+}
+
+/* Hover Effect */
+
+.favorite-food-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px rgba(212, 175, 55, 0.25);
+}
+
+/* Trophy Icon */
+
+.favorite-food-icon {
+    display: block;
+    font-size: 45px;
+    margin-bottom: 15px;
+}
+
+/* Favourite Food Name */
+
+#favorite-food-name {
+    color: #d4af37;
+    font-size: 25px;
+    font-weight: bold;
+    margin-bottom: 12px;
+}
+
+/* Number of Times Ordered */
+
+#favorite-food-count {
+    color: #ffffff;
+    font-size: 16px;
+}
+
+/* Light Mode */
+
+body.light-mode .favorite-food-section h3 {
+    color: #8a6500;
+}
+
+body.light-mode .favorite-food-card {
+    background-color: #ffffff;
+    border-color: #b8860b;
+}
+
+body.light-mode #favorite-food-name {
+    color: #8a6500;
+}
+
+body.light-mode #favorite-food-count {
+    color: #333333;
+}
+
+/* Mobile Responsive */
+
+@media screen and (max-width: 480px) {
+
+    .favorite-food-section {
+        padding: 10px;
+    }
+
+    .favorite-food-card {
+        padding: 22px 15px;
+    }
+
+    #favorite-food-name {
+        font-size: 21px;
+    }
+
+    #favorite-food-count {
+        font-size: 14px;
+    }
+
+}
+
+/* =====================================
+   STEP 27.8.10 - TOP 3 FOODS STYLING
+===================================== */
+
+/* Leaderboard Section */
+
+.top-foods-section {
+    margin: 30px auto;
+    padding: 25px;
+    background-color: #1a1a1a;
+    border: 1px solid #d4af37;
+    border-radius: 15px;
+}
+
+/* Leaderboard Heading */
+
+.top-foods-section h3 {
+    color: #d4af37;
+    text-align: center;
+    font-size: 22px;
+    margin-bottom: 25px;
+}
+
+/* Leaderboard List */
+
+#top-foods-list {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+/* Individual Food Card */
+
+.top-food-card {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+
+    background-color: #252525;
+    padding: 18px 22px;
+
+    border: 1px solid #444444;
+    border-radius: 12px;
+
+    transition: 0.3s ease;
+}
+
+/* Hover Effect */
+
+.top-food-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(212, 175, 55, 0.2);
+}
+
+/* Rank Medal */
+
+.top-food-rank {
+    font-size: 32px;
+    flex-shrink: 0;
+}
+
+/* Food Information */
+
+.top-food-info {
+    flex: 1;
+    min-width: 0;
+}
+
+.top-food-info h4 {
+    color: #d4af37;
+    font-size: 18px;
+    margin-bottom: 6px;
+}
+
+.top-food-info p {
+    color: #cccccc;
+    font-size: 14px;
+}
+
+/* Gold - First Place */
+
+.top-food-card:nth-child(1) {
+    border-color: #d4af37;
+}
+
+/* Silver - Second Place */
+
+.top-food-card:nth-child(2) {
+    border-color: #c0c0c0;
+}
+
+/* Bronze - Third Place */
+
+.top-food-card:nth-child(3) {
+    border-color: #cd7f32;
+}
+
+/* Light Mode */
+
+body.light-mode .top-foods-section {
+    background-color: #fffaf0;
+    border-color: #b8860b;
+}
+
+body.light-mode .top-foods-section h3 {
+    color: #8a6500;
+}
+
+body.light-mode .top-food-card {
+    background-color: #ffffff;
+}
+
+body.light-mode .top-food-info h4 {
+    color: #8a6500;
+}
+
+body.light-mode .top-food-info p {
+    color: #444444;
+}
+
+/* Mobile Responsive */
+
+@media screen and (max-width: 480px) {
+
+    .top-foods-section {
+        padding: 15px;
+    }
+
+    .top-food-card {
+        padding: 15px;
+        gap: 12px;
+    }
+
+    .top-food-rank {
+        font-size: 26px;
+    }
+
+    .top-food-info h4 {
+        font-size: 16px;
+    }
+
+}
+
+/* =====================================
+   STEP 27.8.11 - SPENDING CHART STYLING
+===================================== */
+
+/* Spending Chart Section */
+
+.spending-chart-section {
+    margin: 30px auto;
+    padding: 30px 25px;
+
+    background-color: #1a1a1a;
+    border: 1px solid #d4af37;
+    border-radius: 15px;
+
+    text-align: center;
+}
+
+/* Chart Heading */
+
+.spending-chart-section h3 {
+    color: #d4af37;
+    font-size: 24px;
+    margin-bottom: 12px;
+}
+
+/* Chart Description */
+
+.spending-chart-description {
+    color: #cccccc;
+    font-size: 15px;
+    margin-bottom: 25px;
+}
+
+/* Chart Container */
+
+.spending-chart-container {
+    width: 100%;
+    max-width: 850px;
+    height: 350px;
+
+    margin: 0 auto;
+    padding: 20px;
+
+    background-color: #252525;
+    border: 1px solid #444444;
+    border-radius: 12px;
+
+    box-sizing: border-box;
+}
+
+/* Canvas */
+
+#spending-chart {
+    display: block;
+    width: 100%;
+    height: 100%;
+}
+
+/* Empty Chart Message */
+
+#spending-chart-empty {
+    color: #aaaaaa;
+    font-size: 14px;
+    margin-top: 15px;
+}
+
+/* Light Mode */
+
+body.light-mode .spending-chart-section {
+    background-color: #fffaf0;
+    border-color: #b8860b;
+}
+
+body.light-mode .spending-chart-section h3 {
+    color: #8a6500;
+}
+
+body.light-mode .spending-chart-description {
+    color: #555555;
+}
+
+body.light-mode .spending-chart-container {
+    background-color: #ffffff;
+    border-color: #dddddd;
+}
+
+body.light-mode #spending-chart-empty {
+    color: #666666;
+}
+
+/* Mobile Responsive */
+
+@media screen and (max-width: 480px) {
+
+    .spending-chart-section {
+        padding: 20px 12px;
+    }
+
+    .spending-chart-section h3 {
+        font-size: 20px;
+    }
+
+    .spending-chart-description {
+        font-size: 13px;
+    }
+
+    .spending-chart-container {
+        height: 260px;
+        padding: 10px;
+    }
+
+}
+
+/* =====================================
+   STEP 27.8.12 - MONTHLY SPENDING
+===================================== */
+
+/* Monthly Spending Section */
+
+.monthly-spending-section {
+    margin: 30px auto;
+    padding: 30px 25px;
+
+    background-color: #1a1a1a;
+    border: 1px solid #d4af37;
+    border-radius: 15px;
+
+    text-align: center;
+}
+
+/* Section Heading */
+
+.monthly-spending-section h3 {
+    color: #d4af37;
+    font-size: 24px;
+    margin-bottom: 12px;
+}
+
+/* Description */
+
+.monthly-spending-description {
+    color: #cccccc;
+    font-size: 15px;
+    margin-bottom: 25px;
+}
+
+/* Spending Cards Grid */
+
+.monthly-spending-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    margin-bottom: 25px;
+}
+
+/* Individual Spending Card */
+
+.monthly-spending-card {
+    background-color: #252525;
+    border: 1px solid #d4af37;
+    border-radius: 12px;
+    padding: 25px 15px;
+
+    transition: 0.3s ease;
+}
+
+/* Hover Effect */
+
+.monthly-spending-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 20px rgba(212, 175, 55, 0.2);
+}
+
+/* Card Heading */
+
+.monthly-spending-card h4 {
+    color: #cccccc;
+    font-size: 16px;
+    margin-bottom: 15px;
+}
+
+/* Spending Amount */
+
+#current-month-spending,
+#previous-month-spending {
+    color: #d4af37;
+    font-size: 28px;
+    font-weight: bold;
+    overflow-wrap: anywhere;
+}
+
+/* Monthly Comparison */
+
+.monthly-spending-change {
+    background-color: #252525;
+    border: 1px solid #444444;
+    border-radius: 12px;
+    padding: 25px 20px;
+}
+
+/* Comparison Heading */
+
+.monthly-spending-change h4 {
+    color: #cccccc;
+    font-size: 17px;
+    margin-bottom: 12px;
+}
+
+/* Percentage */
+
+#monthly-spending-percentage {
+    color: #d4af37;
+    font-size: 32px;
+    font-weight: bold;
+    margin-bottom: 12px;
+}
+
+/* Comparison Message */
+
+#monthly-spending-message {
+    color: #aaaaaa;
+    font-size: 14px;
+}
+
+/* Light Mode */
+
+body.light-mode .monthly-spending-section {
+    background-color: #fffaf0;
+    border-color: #b8860b;
+}
+
+body.light-mode .monthly-spending-section h3 {
+    color: #8a6500;
+}
+
+body.light-mode .monthly-spending-description {
+    color: #555555;
+}
+
+body.light-mode .monthly-spending-card,
+body.light-mode .monthly-spending-change {
+    background-color: #ffffff;
+    border-color: #dddddd;
+}
+
+body.light-mode .monthly-spending-card h4,
+body.light-mode .monthly-spending-change h4 {
+    color: #444444;
+}
+
+body.light-mode #current-month-spending,
+body.light-mode #previous-month-spending,
+body.light-mode #monthly-spending-percentage {
+    color: #8a6500;
+}
+
+body.light-mode #monthly-spending-message {
+    color: #666666;
+}
+
+/* Mobile Responsive */
+
+@media screen and (max-width: 480px) {
+
+    .monthly-spending-section {
+        padding: 20px 12px;
+    }
+
+    .monthly-spending-section h3 {
+        font-size: 20px;
+    }
+
+    .monthly-spending-grid {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .monthly-spending-card {
+        padding: 20px 12px;
+    }
+
+    #current-month-spending,
+    #previous-month-spending {
+        font-size: 24px;
+    }
+
+    #monthly-spending-percentage {
+        font-size: 27px;
+    }
+
+}
+
+/* =====================================
+   STEP 27.8.12.5 - MONTHLY PROGRESS BARS
+===================================== */
+
+/* Progress Section */
+
+.monthly-progress-section {
+    margin-top: 30px;
+    padding: 25px;
+
+    background-color: #252525;
+    border: 1px solid #d4af37;
+    border-radius: 15px;
+}
+
+/* Section Heading */
+
+.monthly-progress-section h3 {
+    color: #d4af37;
+    font-size: 21px;
+    margin-bottom: 25px;
+    text-align: center;
+}
+
+/* Each Month */
+
+.monthly-progress-item {
+    margin-bottom: 25px;
+}
+
+.monthly-progress-item:last-child {
+    margin-bottom: 0;
+}
+
+/* Month Label and Amount */
+
+.monthly-progress-label {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+
+    margin-bottom: 12px;
+
+    color: #ffffff;
+    font-size: 15px;
+    font-weight: bold;
+}
+
+/* Spending Amounts */
+
+#current-progress-amount {
+    color: #d4af37;
+}
+
+#previous-progress-amount {
+    color: #c0c0c0;
+}
+
+/* Progress Bar Background */
+
+.monthly-progress-track {
+    width: 100%;
+    height: 18px;
+
+    background-color: #444444;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+/* Animated Progress Fill */
+
+.monthly-progress-fill {
+    width: 0%;
+    height: 100%;
+
+    border-radius: 20px;
+
+    transition: width 1.2s ease-in-out;
+}
+
+/* Current Month - Gold */
+
+.current-progress {
+    background: linear-gradient(
+        90deg,
+        #b8860b,
+        #ffd700,
+        #d4af37
+    );
+}
+
+/* Previous Month - Silver */
+
+.previous-progress {
+    background: linear-gradient(
+        90deg,
+        #777777,
+        #c0c0c0,
+        #eeeeee
+    );
+}
+
+/* Light Mode */
+
+body.light-mode .monthly-progress-section {
+    background-color: #ffffff;
+    border-color: #b8860b;
+}
+
+body.light-mode .monthly-progress-section h3 {
+    color: #8a6500;
+}
+
+body.light-mode .monthly-progress-label {
+    color: #333333;
+}
+
+body.light-mode #current-progress-amount {
+    color: #8a6500;
+}
+
+body.light-mode #previous-progress-amount {
+    color: #666666;
+}
+
+body.light-mode .monthly-progress-track {
+    background-color: #e5e5e5;
+}
+
+/* Mobile Responsive */
+
+@media screen and (max-width: 480px) {
+
+    .monthly-progress-section {
+        padding: 20px 12px;
+    }
+
+    .monthly-progress-section h3 {
+        font-size: 18px;
+    }
+
+    .monthly-progress-label {
+        font-size: 13px;
+    }
+
+    .monthly-progress-track {
+        height: 15px;
+    }
+
+}
+
+/* Respect Reduced Motion Preferences */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .monthly-progress-fill {
+        transition: none;
+    }
+
+}
+
+/* =====================================
+   STEP 27.8.13 - SPENDING HISTORY TABLE
+===================================== */
+
+/* Main Section */
+
+.spending-history-section {
+    margin: 30px auto;
+    padding: 30px 25px;
+
+    background-color: #1a1a1a;
+    border: 1px solid #d4af37;
+    border-radius: 15px;
+}
+
+/* Section Heading */
+
+.spending-history-section h3 {
+    color: #d4af37;
+    font-size: 24px;
+    text-align: center;
+    margin-bottom: 12px;
+}
+
+/* Description */
+
+.spending-history-description {
+    color: #cccccc;
+    font-size: 15px;
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+/* Responsive Table Container */
+
+.spending-history-table-container {
+    width: 100%;
+    overflow-x: auto;
+    border-radius: 12px;
+}
+
+/* Table */
+
+.spending-history-table {
+    width: 100%;
+    min-width: 600px;
+    border-collapse: collapse;
+    background-color: #252525;
+}
+
+/* Table Header */
+
+.spending-history-table thead {
+    background-color: #d4af37;
+}
+
+.spending-history-table th {
+    color: #171717;
+    padding: 18px 15px;
+    text-align: left;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+/* Table Cells */
+
+.spending-history-table td {
+    color: #eeeeee;
+    padding: 16px 15px;
+    font-size: 14px;
+    border-bottom: 1px solid #444444;
+}
+
+/* Alternating Row Colors */
+
+.spending-history-table tbody tr:nth-child(even) {
+    background-color: #303030;
+}
+
+/* Row Hover Effect */
+
+.spending-history-table tbody tr:hover {
+    background-color: #3a3424;
+    transition: background-color 0.3s ease;
+}
+
+/* Amount Column */
+
+.spending-history-table td:nth-child(3) {
+    color: #d4af37;
+    font-weight: bold;
+}
+
+/* Order Status Styling */
+
+.spending-status {
+    display: inline-block;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+/* Delivered */
+
+.spending-status.delivered {
+    background-color: #173d29;
+    color: #70e0a0;
+}
+
+/* Active Order */
+
+.spending-status.active {
+    background-color: #44370f;
+    color: #ffd966;
+}
+
+/* Cancelled */
+
+.spending-status.cancelled {
+    background-color: #4a2020;
+    color: #ff9999;
+}
+
+/* Light Mode */
+
+body.light-mode .spending-history-section {
+    background-color: #fffaf0;
+    border-color: #b8860b;
+}
+
+body.light-mode .spending-history-section h3 {
+    color: #8a6500;
+}
+
+body.light-mode .spending-history-description {
+    color: #555555;
+}
+
+body.light-mode .spending-history-table {
+    background-color: #ffffff;
+}
+
+body.light-mode .spending-history-table thead {
+    background-color: #d4af37;
+}
+
+body.light-mode .spending-history-table th {
+    color: #171717;
+}
+
+body.light-mode .spending-history-table td {
+    color: #333333;
+    border-bottom-color: #dddddd;
+}
+
+body.light-mode .spending-history-table tbody tr:nth-child(even) {
+    background-color: #f5f5f5;
+}
+
+body.light-mode .spending-history-table tbody tr:hover {
+    background-color: #fff1cc;
+}
+
+body.light-mode .spending-history-table td:nth-child(3) {
+    color: #8a6500;
+}
+
+/* Mobile Responsive */
+
+@media screen and (max-width: 480px) {
+
+    .spending-history-section {
+        padding: 20px 12px;
+    }
+
+    .spending-history-section h3 {
+        font-size: 20px;
+    }
+
+    .spending-history-description {
+        font-size: 13px;
+    }
+
+    .spending-history-table th,
+    .spending-history-table td {
+        padding: 12px 10px;
+        font-size: 12px;
+    }
+
+}
+
+
+/* =====================================
+   STEP 27.8.13.5 - SPENDING HISTORY SEARCH
+===================================== */
+
+/* Search Container */
+
+.spending-history-search {
+    width: 100%;
+    max-width: 650px;
+    margin: 0 auto 25px;
+}
+
+/* Search Input */
+
+#spending-history-search {
+    width: 100%;
+    padding: 16px 20px;
+
+    background-color: #252525;
+    color: #ffffff;
+
+    border: 2px solid #d4af37;
+    border-radius: 12px;
+
+    font-size: 15px;
+    font-family: inherit;
+
+    outline: none;
+    box-sizing: border-box;
+
+    transition: 0.3s ease;
+}
+
+/* Placeholder Text */
+
+#spending-history-search::placeholder {
+    color: #aaaaaa;
+}
+
+/* Search Box Focus Effect */
+
+#spending-history-search:focus {
+    border-color: #ffd700;
+
+    box-shadow: 0 0 15px
+        rgba(212, 175, 55, 0.35);
+
+    background-color: #303030;
+}
+
+/* Search Box Hover */
+
+#spending-history-search:hover {
+    border-color: #ffd700;
+}
+
+/* Light Mode */
+
+body.light-mode #spending-history-search {
+    background-color: #ffffff;
+    color: #333333;
+    border-color: #b8860b;
+}
+
+body.light-mode #spending-history-search::placeholder {
+    color: #777777;
+}
+
+body.light-mode #spending-history-search:focus {
+    background-color: #fffdf5;
+    border-color: #d4af37;
+
+    box-shadow: 0 0 12px
+        rgba(184, 134, 11, 0.2);
+}
+
+/* Mobile Responsive */
+
+@media screen and (max-width: 480px) {
+
+    .spending-history-search {
+        margin-bottom: 20px;
+    }
+
+    #spending-history-search {
+        padding: 14px 12px;
+        font-size: 13px;
+    }
+
+}
+
+/* =====================================
+   STEP 27.8.13.8 - HISTORY FILTER BUTTONS
+===================================== */
+
+/* Filter Buttons Container */
+
+.spending-history-filters {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+
+    gap: 12px;
+    margin-bottom: 25px;
+}
+
+/* Individual Filter Button */
+
+.history-filter-btn {
+    background-color: #252525;
+    color: #d4af37;
+
+    border: 2px solid #d4af37;
+    border-radius: 25px;
+
+    padding: 12px 22px;
+
+    font-size: 14px;
+    font-weight: bold;
+    font-family: inherit;
+
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+/* Hover Effect */
+
+.history-filter-btn:hover {
+    background-color: #d4af37;
+    color: #171717;
+
+    transform: translateY(-3px);
+
+    box-shadow: 0 5px 15px
+        rgba(212, 175, 55, 0.3);
+}
+
+/* Selected Filter Button */
+
+.history-filter-btn.active {
+    background-color: #d4af37;
+    color: #171717;
+
+    box-shadow: 0 4px 12px
+        rgba(212, 175, 55, 0.25);
+}
+
+/* Keyboard Focus */
+
+.history-filter-btn:focus-visible {
+    outline: 3px solid #ffd700;
+    outline-offset: 3px;
+}
+
+/* Light Mode */
+
+body.light-mode .history-filter-btn {
+    background-color: #ffffff;
+    color: #8a6500;
+    border-color: #b8860b;
+}
+
+body.light-mode .history-filter-btn:hover,
+body.light-mode .history-filter-btn.active {
+    background-color: #d4af37;
+    color: #171717;
+}
+
+/* Mobile Responsive */
+
+@media screen and (max-width: 480px) {
+
+    .spending-history-filters {
+        gap: 8px;
+    }
+
+    .history-filter-btn {
+        padding: 10px 14px;
+        font-size: 12px;
+    }
+
+}
+
+/* Reduced Motion */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .history-filter-btn {
+        transition: none;
+    }
+
+}
+
+/* =====================================
+   STEP 27.8.13.11 - CLEAR FILTERS BUTTON
+===================================== */
+
+/* Button Container */
+
+.spending-history-clear-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    margin-top: 10px;
+    margin-bottom: 25px;
+}
+
+/* Clear Filters Button */
+
+#clear-spending-history-filters {
+    background-color: transparent;
+    color: #d4af37;
+
+    border: 2px solid #d4af37;
+    border-radius: 12px;
+
+    padding: 12px 25px;
+
+    font-size: 14px;
+    font-weight: bold;
+    font-family: inherit;
+
+    cursor: pointer;
+
+    transition: all 0.3s ease;
+}
+
+/* Hover Effect */
+
+#clear-spending-history-filters:hover {
+    background-color: #d4af37;
+    color: #171717;
+
+    transform: translateY(-3px);
+
+    box-shadow: 0 5px 15px
+        rgba(212, 175, 55, 0.3);
+}
+
+/* Click Effect */
+
+#clear-spending-history-filters:active {
+    transform: scale(0.96);
+}
+
+/* Keyboard Focus */
+
+#clear-spending-history-filters:focus-visible {
+    outline: 3px solid #ffd700;
+    outline-offset: 3px;
+}
+
+/* Light Mode */
+
+body.light-mode #clear-spending-history-filters {
+    background-color: #ffffff;
+    color: #8a6500;
+    border-color: #b8860b;
+}
+
+body.light-mode #clear-spending-history-filters:hover {
+    background-color: #d4af37;
+    color: #171717;
+}
+
+/* Mobile Responsive */
+
+@media screen and (max-width: 480px) {
+
+    #clear-spending-history-filters {
+        padding: 10px 18px;
+        font-size: 12px;
+    }
+
+}
+
+/* Reduced Motion */
+
+@media (prefers-reduced-motion: reduce) {
+
+    #clear-spending-history-filters {
+        transition: none;
+    }
+
+}
+
+/* =====================================
+   STEP 27.8.13.14 - RESULTS COUNTER
+===================================== */
+
+/* Results Counter Container */
+
+.spending-history-results {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+
+    margin: 15px 0 20px;
+    padding: 12px 18px;
+
+    background-color: #252525;
+
+    border-left: 4px solid #d4af37;
+    border-radius: 8px;
+}
+
+/* Results Counter Text */
+
+#spending-history-results-count {
+    color: #d4af37;
+
+    font-size: 15px;
+    font-weight: 600;
+
+    margin: 0;
+    letter-spacing: 0.3px;
+}
+
+/* Light Mode */
+
+body.light-mode .spending-history-results {
+    background-color: #fff8e7;
+    border-left-color: #b8860b;
+}
+
+body.light-mode #spending-history-results-count {
+    color: #8a6500;
+}
+
+/* Mobile Responsive */
+
+@media screen and (max-width: 480px) {
+
+    .spending-history-results {
+        padding: 10px 12px;
+        margin: 12px 0 16px;
+    }
+
+    #spending-history-results-count {
+        font-size: 13px;
+    }
+
+}
+
+/* =====================================
+   STEP 27.8.13.17 - SPENDING HISTORY SORT
+===================================== */
+
+/* Sorting Container */
+
+.spending-history-sort {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    flex-wrap: wrap;
+
+    gap: 12px;
+    margin: 20px 0 25px;
+}
+
+/* Sorting Label */
+
+.spending-history-sort label {
+    color: #d4af37;
+
+    font-size: 15px;
+    font-weight: 600;
+}
+
+/* Sorting Dropdown */
+
+#spending-history-sort-select {
+    background-color: #252525;
+    color: #ffffff;
+
+    border: 2px solid #d4af37;
+    border-radius: 10px;
+
+    padding: 12px 18px;
+
+    font-size: 14px;
+    font-family: inherit;
+
+    min-width: 200px;
+    max-width: 100%;
+
+    cursor: pointer;
+    outline: none;
+
+    transition: all 0.3s ease;
+}
+
+/* Dropdown Hover */
+
+#spending-history-sort-select:hover {
+    border-color: #ffd700;
+}
+
+/* Dropdown Focus */
+
+#spending-history-sort-select:focus {
+    border-color: #ffd700;
+
+    box-shadow: 0 0 12px
+        rgba(212, 175, 55, 0.3);
+}
+
+/* Dropdown Options */
+
+#spending-history-sort-select option {
+    background-color: #252525;
+    color: #ffffff;
+}
+
+/* Light Mode */
+
+body.light-mode .spending-history-sort label {
+    color: #8a6500;
+}
+
+body.light-mode #spending-history-sort-select {
+    background-color: #ffffff;
+    color: #333333;
+    border-color: #b8860b;
+}
+
+body.light-mode #spending-history-sort-select option {
+    background-color: #ffffff;
+    color: #333333;
+}
+
+/* Mobile Responsive */
+
+@media screen and (max-width: 480px) {
+
+    .spending-history-sort {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 8px;
+    }
+
+    #spending-history-sort-select {
+        width: 100%;
+        min-width: 0;
+    }
+
+}
+
+/* Reduced Motion */
+
+@media (prefers-reduced-motion: reduce) {
+
+    #spending-history-sort-select {
+        transition: none;
+    }
+
+}
+
+/* =====================================
+   STEP 27.8.13.21 - CSV DOWNLOAD BUTTON
+===================================== */
+
+/* Download Button Container */
+
+.spending-history-download {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    margin: 20px 0 25px;
+}
+
+/* CSV Download Button */
+
+#download-spending-history {
+    background: linear-gradient(
+        135deg,
+        #d4af37,
+        #ffd700
+    );
+
+    color: #171717;
+
+    border: 2px solid #d4af37;
+    border-radius: 12px;
+
+    padding: 15px 28px;
+
+    font-size: 15px;
+    font-weight: bold;
+    font-family: inherit;
+
+    cursor: pointer;
+
+    box-shadow: 0 5px 15px
+        rgba(212, 175, 55, 0.25);
+
+    transition: all 0.3s ease;
+}
+
+/* Hover Effect */
+
+#download-spending-history:hover {
+    background: linear-gradient(
+        135deg,
+        #ffd700,
+        #d4af37
+    );
+
+    transform: translateY(-3px);
+
+    box-shadow: 0 8px 20px
+        rgba(212, 175, 55, 0.4);
+}
+
+/* Click Effect */
+
+#download-spending-history:active {
+    transform: scale(0.97);
+}
+
+/* Keyboard Focus */
+
+#download-spending-history:focus-visible {
+    outline: 3px solid #ffd700;
+    outline-offset: 4px;
+}
+
+/* Light Mode */
+
+body.light-mode #download-spending-history {
+    background: linear-gradient(
+        135deg,
+        #b8860b,
+        #d4af37
+    );
+
+    color: #ffffff;
+    border-color: #b8860b;
+}
+
+body.light-mode #download-spending-history:hover {
+    background: linear-gradient(
+        135deg,
+        #d4af37,
+        #b8860b
+    );
+}
+
+/* Mobile Responsive */
+
+@media screen and (max-width: 480px) {
+
+    .spending-history-download {
+        margin: 15px 0 20px;
+    }
+
+    #download-spending-history {
+        width: 100%;
+        padding: 14px 16px;
+        font-size: 13px;
+    }
+
+}
+
+/* Reduced Motion */
+
+@media (prefers-reduced-motion: reduce) {
+
+    #download-spending-history {
+        transition: none;
+    }
+
+}
+
+/* =====================================
+   STEP 27.8.13.25 - PRINT HISTORY BUTTON
+===================================== */
+
+/* Print Button Container */
+
+.spending-history-print {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    margin: 10px 0 25px;
+}
+
+/* Print Button */
+
+#print-spending-history {
+    background-color: transparent;
+    color: #d4af37;
+
+    border: 2px solid #d4af37;
+    border-radius: 12px;
+
+    padding: 15px 28px;
+
+    font-size: 15px;
+    font-weight: bold;
+    font-family: inherit;
+
+    cursor: pointer;
+
+    transition: all 0.3s ease;
+}
+
+/* Hover Effect */
+
+#print-spending-history:hover {
+    background-color: #d4af37;
+    color: #171717;
+
+    transform: translateY(-3px);
+
+    box-shadow: 0 8px 20px
+        rgba(212, 175, 55, 0.3);
+}
+
+/* Click Effect */
+
+#print-spending-history:active {
+    transform: scale(0.97);
+}
+
+/* Keyboard Focus */
+
+#print-spending-history:focus-visible {
+    outline: 3px solid #ffd700;
+    outline-offset: 4px;
+}
+
+/* Light Mode */
+
+body.light-mode #print-spending-history {
+    background-color: #ffffff;
+    color: #8a6500;
+    border-color: #b8860b;
+}
+
+body.light-mode #print-spending-history:hover {
+    background-color: #d4af37;
+    color: #171717;
+}
+
+/* Mobile Responsive */
+
+@media screen and (max-width: 480px) {
+
+    .spending-history-print {
+        margin: 10px 0 20px;
+    }
+
+    #print-spending-history {
+        width: 100%;
+        padding: 14px 16px;
+        font-size: 13px;
+    }
+
+}
+
+/* Reduced Motion */
+
+@media (prefers-reduced-motion: reduce) {
+
+    #print-spending-history {
+        transition: none;
+    }
+
+}
+
+/* =====================================
+   STEP 27.8.13.28 - DATE RANGE FILTER
+===================================== */
+
+/* Date Filter Container */
+
+.spending-history-date-filter {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+
+    gap: 20px;
+    margin: 20px 0 25px;
+    padding: 20px;
+
+    background-color: #252525;
+
+    border: 1px solid #d4af37;
+    border-radius: 12px;
+}
+
+/* Individual Date Field */
+
+.history-date-field {
+    display: flex;
+    flex-direction: column;
+
+    gap: 10px;
+    flex: 1;
+    min-width: 180px;
+}
+
+/* Date Labels */
+
+.history-date-field label {
+    color: #d4af37;
+
+    font-size: 14px;
+    font-weight: 600;
+}
+
+/* Date Inputs */
+
+.history-date-field input[type="date"] {
+    width: 100%;
+    padding: 13px 15px;
+
+    background-color: #171717;
+    color: #ffffff;
+
+    border: 2px solid #d4af37;
+    border-radius: 10px;
+
+    font-size: 14px;
+    font-family: inherit;
+
+    outline: none;
+    box-sizing: border-box;
+
+    color-scheme: dark;
+
+    transition: all 0.3s ease;
+}
+
+/* Hover Effect */
+
+.history-date-field input[type="date"]:hover {
+    border-color: #ffd700;
+}
+
+/* Focus Effect */
+
+.history-date-field input[type="date"]:focus {
+    border-color: #ffd700;
+
+    box-shadow: 0 0 12px
+        rgba(212, 175, 55, 0.3);
+}
+
+/* Calendar Icon */
+
+.history-date-field input[type="date"]
+::-webkit-calendar-picker-indicator {
+    cursor: pointer;
+    opacity: 0.9;
+}
+
+/* Light Mode Container */
+
+body.light-mode .spending-history-date-filter {
+    background-color: #fff8e7;
+    border-color: #b8860b;
+}
+
+/* Light Mode Labels */
+
+body.light-mode .history-date-field label {
+    color: #8a6500;
+}
+
+/* Light Mode Inputs */
+
+body.light-mode .history-date-field input[type="date"] {
+    background-color: #ffffff;
+    color: #333333;
+
+    border-color: #b8860b;
+
+    color-scheme: light;
+}
+
+/* Mobile Responsive */
+
+@media screen and (max-width: 480px) {
+
+    .spending-history-date-filter {
+        flex-direction: column;
+        align-items: stretch;
+
+        padding: 15px;
+        gap: 15px;
+    }
+
+    .history-date-field {
+        min-width: 0;
+        width: 100%;
+    }
+
+    .history-date-field input[type="date"] {
+        padding: 12px;
+        font-size: 13px;
+    }
+
+}
+
+/* Reduced Motion */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .history-date-field input[type="date"] {
+        transition: none;
+    }
+
+}
+
+/* =====================================
+   STEP 27.8.13.31 - QUICK DATE FILTERS
+===================================== */
+
+/* Main Container */
+
+.spending-history-quick-dates {
+    background-color: #252525;
+    border: 1px solid #d4af37;
+    border-radius: 12px;
+
+    padding: 20px;
+    margin: 20px 0 25px;
+
+    text-align: center;
+}
+
+/* Section Heading */
+
+.spending-history-quick-dates h4 {
+    color: #d4af37;
+    font-size: 17px;
+    margin: 0 0 20px;
+}
+
+/* Button Container */
+
+.quick-date-buttons {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+
+    gap: 12px;
+}
+
+/* Quick Date Buttons */
+
+.quick-date-btn {
+    background-color: transparent;
+    color: #d4af37;
+
+    border: 2px solid #d4af37;
+    border-radius: 30px;
+
+    padding: 12px 22px;
+
+    font-size: 14px;
+    font-weight: 600;
+    font-family: inherit;
+
+    cursor: pointer;
+
+    transition: all 0.3s ease;
+}
+
+/* Hover Effect */
+
+.quick-date-btn:hover {
+    background-color: #d4af37;
+    color: #171717;
+
+    transform: translateY(-3px);
+
+    box-shadow: 0 5px 15px
+        rgba(212, 175, 55, 0.3);
+}
+
+/* Selected Button */
+
+.quick-date-btn.active {
+    background-color: #d4af37;
+    color: #171717;
+
+    box-shadow: 0 0 15px
+        rgba(212, 175, 55, 0.3);
+}
+
+/* Keyboard Focus */
+
+.quick-date-btn:focus-visible {
+    outline: 3px solid #ffd700;
+    outline-offset: 3px;
+}
+
+/* Light Mode Container */
+
+body.light-mode .spending-history-quick-dates {
+    background-color: #fff8e7;
+    border-color: #b8860b;
+}
+
+/* Light Mode Heading */
+
+body.light-mode .spending-history-quick-dates h4 {
+    color: #8a6500;
+}
+
+/* Light Mode Buttons */
+
+body.light-mode .quick-date-btn {
+    color: #8a6500;
+    border-color: #b8860b;
+}
+
+/* Light Mode Hover and Active */
+
+body.light-mode .quick-date-btn:hover,
+body.light-mode .quick-date-btn.active {
+    background-color: #d4af37;
+    color: #171717;
+}
+
+/* Mobile Responsive */
+
+@media screen and (max-width: 480px) {
+
+    .spending-history-quick-dates {
+        padding: 15px;
+    }
+
+    .quick-date-buttons {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 10px;
+    }
+
+    .quick-date-btn {
+        padding: 12px 8px;
+        font-size: 12px;
+    }
+
+}
+
+/* Reduced Motion */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .quick-date-btn {
+        transition: none;
+    }
+
+}
+
+/* =====================================
+   STEP 27.8.13.34 - SPENDING DATE SUMMARY
+===================================== */
+
+/* Main Summary Container */
+
+.spending-date-summary {
+    background-color: #171717;
+
+    border: 1px solid #d4af37;
+    border-radius: 15px;
+
+    padding: 25px;
+    margin: 25px 0;
+}
+
+/* Summary Heading */
+
+.spending-date-summary h3 {
+    color: #d4af37;
+
+    text-align: center;
+    font-size: 22px;
+
+    margin: 0 0 25px;
+}
+
+/* Summary Cards Layout */
+
+.spending-date-summary-grid {
+    display: grid;
+
+    grid-template-columns: repeat(3, 1fr);
+
+    gap: 20px;
+}
+
+/* Individual Summary Card */
+
+.spending-date-summary-card {
+    background: linear-gradient(
+        145deg,
+        #252525,
+        #1b1b1b
+    );
+
+    border: 1px solid #d4af37;
+    border-radius: 12px;
+
+    padding: 25px 15px;
+
+    text-align: center;
+
+    transition: all 0.3s ease;
+}
+
+/* Hover Effect */
+
+.spending-date-summary-card:hover {
+    transform: translateY(-5px);
+
+    box-shadow: 0 8px 25px
+        rgba(212, 175, 55, 0.2);
+}
+
+/* Card Titles */
+
+.spending-date-summary-card h4 {
+    color: #d4af37;
+
+    font-size: 15px;
+    font-weight: 600;
+
+    margin: 0 0 15px;
+}
+
+/* Card Values */
+
+.spending-date-summary-card p {
+    color: #ffffff;
+
+    font-size: 24px;
+    font-weight: bold;
+
+    margin: 0;
+
+    overflow-wrap: anywhere;
+}
+
+/* Light Mode */
+
+body.light-mode .spending-date-summary {
+    background-color: #fff8e7;
+    border-color: #b8860b;
+}
+
+body.light-mode .spending-date-summary h3 {
+    color: #8a6500;
+}
+
+body.light-mode .spending-date-summary-card {
+    background: #ffffff;
+    border-color: #b8860b;
+}
+
+body.light-mode .spending-date-summary-card h4 {
+    color: #8a6500;
+}
+
+body.light-mode .spending-date-summary-card p {
+    color: #222222;
+}
+
+/* Tablet Responsive */
+
+@media screen and (max-width: 768px) {
+
+    .spending-date-summary-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 15px;
+    }
+
+}
+
+/* Mobile Responsive */
+
+@media screen and (max-width: 480px) {
+
+    .spending-date-summary {
+        padding: 15px;
+    }
+
+    .spending-date-summary h3 {
+        font-size: 19px;
+    }
+
+    .spending-date-summary-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .spending-date-summary-card {
+        padding: 20px 15px;
+    }
+
+    .spending-date-summary-card p {
+        font-size: 22px;
+    }
+
+}
+
+/* Reduced Motion */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .spending-date-summary-card {
+        transition: none;
+    }
+
+}
+
+/* =====================================
+   STEP 27.8.13.37 - SPENDING COMPARISON
+===================================== */
+
+/* Main Comparison Section */
+
+.spending-comparison-section {
+    background-color: #171717;
+
+    border: 1px solid #d4af37;
+    border-radius: 15px;
+
+    padding: 25px;
+    margin: 25px 0;
+}
+
+/* Section Heading */
+
+.spending-comparison-section h3 {
+    color: #d4af37;
+
+    text-align: center;
+    font-size: 22px;
+
+    margin: 0 0 12px;
+}
+
+/* Description */
+
+.spending-comparison-description {
+    color: #bbbbbb;
+
+    text-align: center;
+    font-size: 14px;
+
+    margin-bottom: 25px;
+}
+
+/* Cards Layout */
+
+.spending-comparison-grid {
+    display: grid;
+
+    grid-template-columns: repeat(3, 1fr);
+
+    gap: 20px;
+}
+
+/* Individual Cards */
+
+.spending-comparison-card {
+    background: linear-gradient(
+        145deg,
+        #252525,
+        #1b1b1b
+    );
+
+    border: 1px solid #d4af37;
+    border-radius: 12px;
+
+    padding: 25px 15px;
+
+    text-align: center;
+
+    transition: all 0.3s ease;
+}
+
+/* Card Hover Effect */
+
+.spending-comparison-card:hover {
+    transform: translateY(-5px);
+
+    box-shadow: 0 8px 25px
+        rgba(212, 175, 55, 0.2);
+}
+
+/* Card Titles */
+
+.spending-comparison-card h4 {
+    color: #d4af37;
+
+    font-size: 15px;
+    font-weight: 600;
+
+    margin: 0 0 15px;
+}
+
+/* Card Values */
+
+.spending-comparison-card p {
+    color: #ffffff;
+
+    font-size: 24px;
+    font-weight: bold;
+
+    margin: 0;
+
+    overflow-wrap: anywhere;
+}
+
+/* Comparison Message */
+
+#spending-comparison-message {
+    background-color: #252525;
+
+    color: #ffffff;
+
+    border-left: 4px solid #d4af37;
+    border-radius: 8px;
+
+    padding: 16px;
+    margin: 25px 0 0;
+
+    text-align: center;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+/* Positive and Negative Changes */
+
+#comparison-percentage.increase {
+    color: #ffb74d;
+}
+
+#comparison-percentage.decrease {
+    color: #66bb6a;
+}
+
+#comparison-percentage.no-change {
+    color: #ffffff;
+}
+
+/* Light Mode */
+
+body.light-mode .spending-comparison-section {
+    background-color: #fff8e7;
+    border-color: #b8860b;
+}
+
+body.light-mode .spending-comparison-section h3 {
+    color: #8a6500;
+}
+
+body.light-mode .spending-comparison-description {
+    color: #555555;
+}
+
+body.light-mode .spending-comparison-card {
+    background: #ffffff;
+    border-color: #b8860b;
+}
+
+body.light-mode .spending-comparison-card h4 {
+    color: #8a6500;
+}
+
+body.light-mode .spending-comparison-card p {
+    color: #222222;
+}
+
+body.light-mode #spending-comparison-message {
+    background-color: #ffffff;
+    color: #333333;
+    border-left-color: #b8860b;
+}
+
+/* Preserve Change Colors in Light Mode */
+
+body.light-mode #comparison-percentage.increase {
+    color: #b45309;
+}
+
+body.light-mode #comparison-percentage.decrease {
+    color: #15803d;
+}
+
+/* Tablet Responsive */
+
+@media screen and (max-width: 768px) {
+
+    .spending-comparison-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 15px;
+    }
+
+}
+
+/* Mobile Responsive */
+
+@media screen and (max-width: 480px) {
+
+    .spending-comparison-section {
+        padding: 15px;
+    }
+
+    .spending-comparison-section h3 {
+        font-size: 19px;
+    }
+
+    .spending-comparison-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .spending-comparison-card {
+        padding: 20px 15px;
+    }
+
+    .spending-comparison-card p {
+        font-size: 22px;
+    }
+
+}
+
+/* Reduced Motion */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .spending-comparison-card {
+        transition: none;
+    }
+
+}
+
+/* =====================================
+   STEP 27.8.13.40 - COMPARISON CHART CSS
+===================================== */
+
+/* Main Chart Section */
+
+.spending-comparison-chart-section {
+    background-color: #171717;
+
+    border: 1px solid #d4af37;
+    border-radius: 15px;
+
+    padding: 25px;
+    margin: 25px 0;
+}
+
+/* Chart Heading */
+
+.spending-comparison-chart-section h3 {
+    color: #d4af37;
+
+    text-align: center;
+    font-size: 22px;
+
+    margin: 0 0 12px;
+}
+
+/* Chart Description */
+
+.comparison-chart-description {
+    color: #bbbbbb;
+
+    text-align: center;
+    font-size: 14px;
+
+    margin-bottom: 25px;
+}
+
+/* Chart Container */
+
+.comparison-chart-container {
+    position: relative;
+
+    width: 100%;
+    height: auto;
+
+    background: linear-gradient(
+        145deg,
+        #252525,
+        #1b1b1b
+    );
+
+    border: 1px solid #d4af37;
+    border-radius: 12px;
+
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+/* Chart Canvas */
+
+#spending-comparison-chart {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    height: 300px;
+    box-sizing: border-box;
+}
+/* Empty Chart Message */
+
+#comparison-chart-empty {
+    color: #d4af37;
+
+    text-align: center;
+    font-size: 14px;
+
+    margin: 20px 0 0;
+}
+
+/* Light Mode */
+
+body.light-mode .spending-comparison-chart-section {
+    background-color: #fff8e7;
+    border-color: #b8860b;
+}
+
+body.light-mode .spending-comparison-chart-section h3 {
+    color: #8a6500;
+}
+
+body.light-mode .comparison-chart-description {
+    color: #555555;
+}
+
+body.light-mode .comparison-chart-container {
+    background: #ffffff;
+    border-color: #b8860b;
+}
+
+body.light-mode #comparison-chart-empty {
+    color: #8a6500;
+}
+
+/* Tablet Responsive */
+
+@media screen and (max-width: 768px) {
+
+    .spending-comparison-chart-section {
+        padding: 20px;
+    }
+
+    .comparison-chart-container {
+        height: 300px;
+        padding: 15px;
+    }
+
+}
+
+/* Mobile Responsive */
+
+@media screen and (max-width: 480px) {
+
+    .spending-comparison-chart-section {
+        padding: 15px;
+    }
+
+    .spending-comparison-chart-section h3 {
+        font-size: 19px;
+    }
+
+    .comparison-chart-description {
+        font-size: 13px;
+    }
+
+    .comparison-chart-container {
+        height: 260px;
+        padding: 10px;
+    }
+
+}
+
+/* =====================================
+   SPENDING COMPARISON CHART LEGEND
+===================================== */
+
+.comparison-chart-legend {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    margin: 20px 0;
+}
+
+.comparison-legend-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 15px;
+    font-weight: 600;
+    color: #ffffff;
+}
+
+.comparison-legend-color {
+    display: inline-block;
+    width: 16px;
+    height: 16px;
+    border-radius: 4px;
+}
+
+.comparison-legend-color.gold {
+    background-color: #d4af37;
+}
+
+.comparison-legend-color.silver {
+    background-color: #a3a3a3;
+}
+
+/* Light Mode */
+
+body.light-mode .comparison-legend-item {
+    color: #222222;
+}
+
+/* Mobile Responsive */
+
+@media (max-width: 600px) {
+    .comparison-chart-legend {
+        gap: 15px;
+    }
+
+    .comparison-legend-item {
+        font-size: 13px;
+    }
+}
+
+/* =====================================
+   SPENDING COMPARISON DOWNLOAD BUTTON
+===================================== */
+
+.comparison-chart-download {
+    display: flex;
+    justify-content: center;
+    margin-top: 25px;
+    margin-bottom: 20px;
+}
+
+#download-comparison-chart {
+    background: linear-gradient(
+        135deg,
+        #d4af37,
+        #f5d76e
+    );
+
+    color: #171717;
+    border: none;
+    padding: 14px 28px;
+    border-radius: 10px;
+
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+
+    box-shadow: 0 4px 15px rgba(212, 175, 55, 0.25);
+
+    transition: all 0.3s ease;
+}
+
+#download-comparison-chart:hover {
+    background: linear-gradient(
+        135deg,
+        #f5d76e,
+        #d4af37
+    );
+
+    transform: translateY(-3px);
+
+    box-shadow: 0 8px 20px rgba(212, 175, 55, 0.4);
+}
+
+#download-comparison-chart:active {
+    transform: translateY(0);
+}
+
+/* Mobile Responsive */
+
+@media (max-width: 600px) {
+    #download-comparison-chart {
+        width: 100%;
+        max-width: 300px;
+        font-size: 14px;
+        padding: 12px 18px;
+    }
+}
+/* MOBILE SPENDING COMPARISON CHART FIX */
+
+@media (max-width: 600px) {
+
+    #spending-comparison-chart {
+        display: block;
+        width: 100%;
+        max-width: 100%;
+        height: 350px;
+    }
+
+    .comparison-chart-container {
+    width: 100%;
+    max-width: 100%;
+    overflow: visible;
+    padding: 15px;
+    box-sizing: border-box;
+}
+}
+/* FIX SPENDING COMPARISON CHART */
+
+.comparison-chart-container {
+    position: relative;
+    width: 100%;
+    max-width: 100%;
+    box-sizing: border-box;
+    overflow: hidden;
+}
+
+#spending-comparison-chart {
+    display: block;
+    width: 100% !important;
+    max-width: 100% !important;
+    height: 350px !important;
+    box-sizing: border-box;
+    margin-bottom: 20px;
+}
+
+@media (min-width: 601px) {
+    #spending-comparison-chart {
+        height: 300px !important;
+    }
+}
+
+/* CUSTOMER FEEDBACK SECTION */
+
+.feedback-section {
+    background: #111111;
+    color: white;
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.feedback-section h2 {
+    color: #d4af37;
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.feedback-section > p {
+    color: #cccccc;
+    margin-bottom: 30px;
+}
+
+#feedback-form {
+    max-width: 550px;
+    margin: 0 auto 40px;
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+    background: #1c1c1c;
+    padding: 30px;
+    border: 1px solid #d4af37;
+    border-radius: 12px;
+}
+
+#feedback-form input,
+#feedback-form select,
+#feedback-form textarea {
+    width: 100%;
+    padding: 14px;
+    background: #252525;
+    color: white;
+    border: 1px solid #806b43;
+    border-radius: 6px;
+    font-size: 15px;
+}
+
+#feedback-form textarea {
+    min-height: 120px;
+    resize: vertical;
+}
+
+#feedback-form h3 {
+    color: #d4af37;
+}
+
+#feedback-form button {
+    background: #d4af37;
+    color: #111111;
+    border: none;
+    padding: 15px;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+#feedback-form button:hover {
+    background: #f0cf89;
+}
+
+#feedback-list {
+    max-width: 650px;
+    margin: 25px auto;
+}
+
+@media (max-width: 600px) {
+    .feedback-section {
+        padding: 40px 15px;
+    }
+
+    #feedback-form {
+        padding: 20px;
+    }
+
+    .feedback-section h2 {
+        font-size: 26px;
+    }
+}
+
+/* CUSTOMER REVIEW CARDS */
+
+.review-card {
+    background: #1c1c1c;
+    border: 1px solid #d4af37;
+    border-radius: 12px;
+    padding: 22px;
+    margin-bottom: 20px;
+    text-align: left;
+    box-shadow: 0 4px 12px rgba(212, 175, 55, 0.15);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.review-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(212, 175, 55, 0.3);
+}
+
+.review-card h4 {
+    color: #d4af37;
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+.review-card p {
+    color: #eeeeee;
+    font-size: 15px;
+    line-height: 1.7;
+    margin-bottom: 10px;
+    overflow-wrap: anywhere;
+}
+
+.review-card small {
+    color: #aaaaaa;
+    font-size: 12px;
+}
+
+@media (max-width: 600px) {
+    .review-card {
+        padding: 16px;
+        margin-bottom: 15px;
+    }
+
+    .review-card h4 {
+        font-size: 18px;
+    }
+}
+
+/* AVERAGE CUSTOMER RATING */
+
+#average-rating {
+    max-width: 450px;
+    margin: 30px auto;
+    padding: 30px 20px;
+    background: linear-gradient(135deg, #1c1c1c, #29251a);
+    border: 2px solid #d4af37;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 6px 20px rgba(212, 175, 55, 0.2);
+}
+
+#average-rating h3 {
+    color: #d4af37;
+    font-size: 22px;
+    margin-bottom: 15px;
+}
+
+#average-rating-value {
+    color: #f5d76e;
+    font-size: 38px;
+    font-weight: bold;
+    margin: 15px 0;
+}
+
+#total-reviews {
+    color: #cccccc;
+    font-size: 15px;
+}
+
+@media (max-width: 600px) {
+    #average-rating {
+        padding: 22px 15px;
+    }
+
+    #average-rating-value {
+        font-size: 30px;
+    }
+}
+
+/* FIX CUSTOMER RATING BREAKDOWN */
+
+.rating-row {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 15px;
+    width: 100%;
+}
+
+.rating-row span:first-child {
+    color: #f5d76e;
+    min-width: 45px;
+    text-align: left;
+}
+
+.rating-row span:last-child {
+    color: white;
+    min-width: 25px;
+    text-align: right;
+}
+
+.rating-bar-background {
+    flex: 1;
+    height: 12px;
+    background: #444444;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.rating-bar-fill {
+    height: 100%;
+    background: linear-gradient(90deg, #b8860b, #f5d76e);
+    border-radius: 20px;
+    transition: width 0.5s ease;
+}
+
+
+/* CUSTOMER REVIEW SORTING */
+
+.review-sort-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    margin: 25px auto;
+    flex-wrap: wrap;
+}
+
+.review-sort-container label {
+    color: #d4af37;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+#review-sort {
+    background: #1c1c1c;
+    color: #f5d76e;
+    border: 1px solid #d4af37;
+    border-radius: 8px;
+    padding: 12px 18px;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+#review-sort:focus {
+    outline: 2px solid #f5d76e;
+    outline-offset: 2px;
+}
+
+@media (max-width: 600px) {
+    .review-sort-container {
+        gap: 10px;
+    }
+
+    #review-sort {
+        max-width: 100%;
+    }
+}
+
+/* CUSTOMER REVIEW SEARCH */
+
+.review-search-container {
+    display: flex;
+    justify-content: center;
+    margin: 20px auto;
+    width: 100%;
+}
+
+#review-search {
+    width: 100%;
+    max-width: 450px;
+    padding: 15px 20px;
+    background: #1c1c1c;
+    color: #f5d76e;
+    border: 1px solid #d4af37;
+    border-radius: 10px;
+    font-size: 16px;
+    outline: none;
+    box-sizing: border-box;
+}
+
+#review-search::placeholder {
+    color: #aaaaaa;
+}
+
+#review-search:focus {
+    border-color: #f5d76e;
+    box-shadow: 0 0 12px rgba(212, 175, 55, 0.3);
+}
+
+@media (max-width: 600px) {
+    #review-search {
+        font-size: 14px;
+        padding: 12px 15px;
+    }
+}
+
+/* CLEAR REVIEW SEARCH BUTTON */
+
+#clear-review-search {
+    background: #d4af37;
+    color: #111111;
+    border: none;
+    border-radius: 8px;
+    padding: 12px 20px;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    white-space: nowrap;
+    transition: background 0.3s ease;
+}
+
+#clear-review-search:hover {
+    background: #f5d76e;
+}
+
+#clear-review-search:active {
+    transform: scale(0.96);
+}
+
+/* SEARCH BOX AND CLEAR BUTTON LAYOUT */
+
+.review-search-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    max-width: 550px;
+    margin: 20px auto;
+}
+
+.review-search-container #review-search {
+    flex: 1;
+    min-width: 0;
+}
+
+@media (max-width: 600px) {
+    #clear-review-search {
+        padding: 12px;
+        font-size: 13px;
+    }
+}
+
+/* NO MATCHING REVIEWS MESSAGE */
+
+.no-reviews-found {
+    background: #1c1c1c;
+    color: #f5d76e;
+    border: 1px dashed #d4af37;
+    border-radius: 12px;
+    padding: 25px 20px;
+    margin: 20px auto;
+    max-width: 550px;
+    text-align: center;
+    font-size: 16px;
+    line-height: 1.6;
+    box-shadow: 0 4px 15px rgba(212, 175, 55, 0.1);
+}
+
+@media (max-width: 600px) {
+    .no-reviews-found {
+        padding: 20px 15px;
+        font-size: 14px;
+    }
+}
+
+/* CUSTOMER REVIEW STATISTICS DASHBOARD */
+
+.review-stats-dashboard {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 25px;
+    text-align: center;
+}
+
+.review-stats-dashboard h2 {
+    color: #d4af37;
+    font-size: 26px;
+    margin-bottom: 30px;
+}
+
+.review-stats-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.review-stat-card {
+    background: linear-gradient(135deg, #1c1c1c, #29251a);
+    border: 1px solid #d4af37;
+    border-radius: 12px;
+    padding: 25px 15px;
+    box-shadow: 0 5px 15px rgba(212, 175, 55, 0.15);
+    transition: transform 0.3s ease;
+}
+
+.review-stat-card:hover {
+    transform: translateY(-5px);
+}
+
+.review-stat-card h3 {
+    color: #f5d76e;
+    font-size: 16px;
+    margin-bottom: 15px;
+}
+
+.review-stat-card p {
+    color: white;
+    font-size: 32px;
+    font-weight: bold;
+    margin: 0;
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 600px) {
+    .review-stats-dashboard {
+        padding: 15px;
+    }
+
+    .review-stats-grid {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .review-stat-card {
+        padding: 20px;
+    }
+}
+
+/* REVIEW STATISTICS DOWNLOAD BUTTON */
+
+#download-review-stats {
+    display: inline-block;
+    background: linear-gradient(135deg, #d4af37, #f5d76e);
+    color: #111111;
+    border: none;
+    border-radius: 10px;
+    padding: 15px 25px;
+    margin-top: 25px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 0 5px 15px rgba(212, 175, 55, 0.25);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+#download-review-stats:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(212, 175, 55, 0.4);
+}
+
+#download-review-stats:active {
+    transform: scale(0.97);
+}
+
+@media (max-width: 600px) {
+    #download-review-stats {
+        width: 100%;
+        padding: 14px 15px;
+        font-size: 14px;
+    }
+}
+
+/* DOWNLOAD ALL CUSTOMER REVIEWS BUTTON */
+
+#download-all-reviews {
+    display: block;
+    background: linear-gradient(135deg, #d4af37, #f5d76e);
+    color: #111111;
+    border: none;
+    border-radius: 10px;
+    padding: 15px 25px;
+    margin: 25px auto;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 0 5px 15px rgba(212, 175, 55, 0.25);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+#download-all-reviews:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(212, 175, 55, 0.4);
+}
+
+#download-all-reviews:active {
+    transform: scale(0.97);
+}
+
+@media (max-width: 600px) {
+    #download-all-reviews {
+        width: 100%;
+        padding: 14px;
+        font-size: 14px;
+    }
+}
+
+/* DELETE CUSTOMER REVIEW BUTTON */
+
+.delete-review-btn {
+    display: inline-block;
+    background: #2a1515;
+    color: #ff7777;
+    border: 1px solid #cc4444;
+    border-radius: 8px;
+    padding: 10px 18px;
+    margin-top: 12px;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.delete-review-btn:hover {
+    background: #cc3333;
+    color: #ffffff;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(204, 51, 51, 0.3);
+}
+
+.delete-review-btn:active {
+    transform: scale(0.96);
+}
+
+.delete-review-btn:focus-visible {
+    outline: 2px solid #f5d76e;
+    outline-offset: 3px;
+}
+
+@media (max-width: 600px) {
+    .delete-review-btn {
+        padding: 10px 14px;
+        font-size: 13px;
+    }
+}
+
+/* EDIT CUSTOMER REVIEW BUTTON */
+
+.edit-review-btn {
+    display: inline-block;
+    background: #d4af37;
+    color: #111111;
+    border: 1px solid #f5d76e;
+    border-radius: 8px;
+    padding: 10px 18px;
+    margin-top: 12px;
+    margin-right: 10px;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.edit-review-btn:hover {
+    background: #f5d76e;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(212, 175, 55, 0.3);
+}
+
+.edit-review-btn:active {
+    transform: scale(0.96);
+}
+
+.edit-review-btn:focus-visible {
+    outline: 2px solid #ffffff;
+    outline-offset: 3px;
+}
+
+@media (max-width: 600px) {
+    .edit-review-btn {
+        padding: 10px 14px;
+        font-size: 13px;
+    }
+}
+
+/* REVIEW LAST EDITED TIMESTAMP */
+
+.review-edited-date {
+    color: #b8a46c;
+    font-size: 13px;
+    font-style: italic;
+    margin-top: 10px;
+    padding-top: 10px;
+    border-top: 1px solid #444444;
+    text-align: left;
+}
+
+@media (max-width: 600px) {
+    .review-edited-date {
+        font-size: 12px;
+    }
+}
+
+/* ORDER MATCHED BADGE */
+
+.order-matched-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+
+    background: linear-gradient(135deg, #3a3013, #57451b);
+    color: #f5d76e;
+
+    border: 1px solid #d4af37;
+    border-radius: 20px;
+
+    padding: 7px 14px;
+    margin-top: 12px;
+
+    font-size: 13px;
+    font-weight: bold;
+
+    box-shadow: 0 3px 10px rgba(212, 175, 55, 0.2);
+}
+
+@media (max-width: 600px) {
+    .order-matched-badge {
+        font-size: 12px;
+        padding: 6px 10px;
+    }
+}
+
+/* CHECK ORDER BUTTON */
+
+#check-feedback-order {
+    background: linear-gradient(135deg, #d4af37, #f5d76e);
+    color: #111;
+    border: none;
+    border-radius: 8px;
+    padding: 12px 22px;
+    margin-top: 12px;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+#check-feedback-order:hover {
+    background: #f5d76e;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(212, 175, 55, 0.4);
+}
+
+/* ORDER CHECK RESULT */
+
+#feedback-order-result {
+    margin-top: 12px;
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 1.5;
+}
+
+@media (max-width: 600px) {
+    #check-feedback-order {
+        width: 100%;
+    }
+}
+
+/* =====================================
+   LESSON 21 - TABLE RESERVATION DESIGN
+===================================== */
+
+#reservation-section {
+    max-width: 750px;
+    margin: 60px auto;
+    padding: 40px;
+    background: linear-gradient(145deg, #111111, #242424);
+    border: 1px solid #d4af37;
+    border-radius: 18px;
+    box-shadow: 0 10px 35px rgba(212, 175, 55, 0.15);
+    color: #ffffff;
+}
+
+#reservation-section h2 {
+    text-align: center;
+    color: #d4af37;
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+#reservation-section > p {
+    text-align: center;
+    color: #cccccc;
+    margin-bottom: 25px;
+}
+
+#reservation-form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+#reservation-form label {
+    color: #f5d76e;
+    font-size: 14px;
+    font-weight: 600;
+    margin-top: 8px;
+}
+
+#reservation-form input,
+#reservation-form select,
+#reservation-form textarea {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 13px 15px;
+    background: #1c1c1c;
+    color: #ffffff;
+    border: 1px solid #555555;
+    border-radius: 8px;
+    font-size: 15px;
+    font-family: inherit;
+    outline: none;
+}
+
+#reservation-form input:focus,
+#reservation-form select:focus,
+#reservation-form textarea:focus {
+    border-color: #d4af37;
+    box-shadow: 0 0 8px rgba(212, 175, 55, 0.3);
+}
+
+#reservation-form input::placeholder,
+#reservation-form textarea::placeholder {
+    color: #999999;
+}
+
+#reservation-form textarea {
+    resize: vertical;
+}
+
+#reservation-submit {
+    margin-top: 20px;
+    padding: 15px;
+    background: linear-gradient(135deg, #d4af37, #f5d76e);
+    color: #111111;
+    border: none;
+    border-radius: 9px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+#reservation-submit:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 20px rgba(212, 175, 55, 0.35);
+}
+
+#reservation-message {
+    margin-top: 20px;
+    text-align: center;
+    font-weight: 600;
+}
+
+/* MOBILE RESPONSIVE DESIGN */
+
+@media (max-width: 600px) {
+    #reservation-section {
+        margin: 25px 15px;
+        padding: 22px;
+    }
+
+    #reservation-section h2 {
+        font-size: 25px;
+    }
+
+    #reservation-submit {
+        font-size: 14px;
+    }
+}
+
+/* =====================================
+   LESSON 21 - MY RESERVATIONS DESIGN
+===================================== */
+
+#my-reservations-section {
+    max-width: 900px;
+    margin: 50px auto;
+    padding: 35px;
+    background: linear-gradient(145deg, #111111, #242424);
+    border: 1px solid #d4af37;
+    border-radius: 18px;
+    color: #ffffff;
+}
+
+#my-reservations-section h2 {
+    text-align: center;
+    color: #d4af37;
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+#my-reservations-section > p {
+    text-align: center;
+    color: #cccccc;
+    margin-bottom: 30px;
+}
+
+/* RESERVATIONS CONTAINER */
+
+#reservations-list {
+    display: grid;
+    grid-template-columns: repeat(
+        auto-fit,
+        minmax(min(100%, 300px), 1fr)
+    );
+    gap: 20px;
+}
+
+/* INDIVIDUAL RESERVATION CARD */
+
+.reservation-card {
+    background: #1c1c1c;
+    border: 1px solid #665522;
+    border-radius: 14px;
+    padding: 22px;
+    box-shadow: 0 5px 18px rgba(0, 0, 0, 0.3);
+    transition: all 0.3s ease;
+    overflow-wrap: anywhere;
+}
+
+.reservation-card:hover {
+    border-color: #d4af37;
+    transform: translateY(-4px);
+    box-shadow: 0 8px 22px rgba(212, 175, 55, 0.15);
+}
+
+.reservation-card h3 {
+    color: #d4af37;
+    font-size: 20px;
+    margin-bottom: 15px;
+}
+
+.reservation-card p {
+    color: #dddddd;
+    font-size: 14px;
+    line-height: 1.8;
+    margin-bottom: 8px;
+}
+
+.reservation-card strong {
+    color: #f5d76e;
+}
+
+/* RESERVATION STATUS */
+
+.reservation-status {
+    display: inline-block;
+    background: #3a3013;
+    color: #f5d76e;
+    border: 1px solid #d4af37;
+    border-radius: 20px;
+    padding: 6px 14px;
+    font-size: 12px;
+    font-weight: bold;
+    margin-top: 12px;
+}
+
+/* EMPTY RESERVATIONS MESSAGE */
+
+.no-reservations {
+    color: #aaaaaa;
+    text-align: center;
+    padding: 30px;
+    grid-column: 1 / -1;
+}
+
+/* MOBILE RESPONSIVE DESIGN */
+
+@media (max-width: 600px) {
+    #my-reservations-section {
+        margin: 25px 15px;
+        padding: 20px;
+    }
+
+    #my-reservations-section h2 {
+        font-size: 24px;
+    }
+
+    .reservation-card {
+        padding: 18px;
+    }
+}
+
+/* =====================================
+   LESSON 21 - RESERVATION CANCELLATION
+===================================== */
+
+/* CANCEL RESERVATION BUTTON */
+
+.cancel-reservation-btn {
+    display: block;
+    width: 100%;
+    margin-top: 18px;
+    padding: 12px 18px;
+
+    background: #5c2020;
+    color: #ffffff;
+
+    border: 1px solid #e57373;
+    border-radius: 8px;
+
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+
+    transition: all 0.3s ease;
+}
+
+.cancel-reservation-btn:hover {
+    background: #b71c1c;
+    border-color: #ff9999;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(255, 80, 80, 0.2);
+}
+
+/* CANCELLED RESERVATION STATUS */
+
+.reservation-status.cancelled {
+    background: #4a1f1f;
+    color: #ff9999;
+    border: 1px solid #e57373;
+}
+
+/* PENDING RESERVATION STATUS */
+
+.reservation-status.pending {
+    background: #3a3013;
+    color: #f5d76e;
+    border: 1px solid #d4af37;
+}
+
+/* =====================================
+   LESSON 21 - RESERVATION STATISTICS
+===================================== */
+
+/* STATISTICS CONTAINER */
+
+#reservation-stats {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    margin-bottom: 30px;
+}
+
+/* STATISTICS CARDS */
+
+.reservation-stat-card {
+    background: linear-gradient(145deg, #242424, #171717);
+    border: 1px solid #665522;
+    border-radius: 12px;
+    padding: 20px 12px;
+    text-align: center;
+    transition: all 0.3s ease;
+}
+
+.reservation-stat-card:hover {
+    transform: translateY(-4px);
+    border-color: #d4af37;
+    box-shadow: 0 6px 18px rgba(212, 175, 55, 0.2);
+}
+
+/* STATISTICS TITLES */
+
+.reservation-stat-card h3 {
+    color: #f5d76e;
+    font-size: 14px;
+    font-weight: 600;
+    margin-bottom: 12px;
+}
+
+/* STATISTICS NUMBERS */
+
+.reservation-stat-card p {
+    color: #d4af37;
+    font-size: 32px;
+    font-weight: bold;
+    margin: 0;
+}
+
+/* CANCELLED COUNT */
+
+#cancelled-reservations {
+    color: #ff9999;
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 600px) {
+    #reservation-stats {
+        grid-template-columns: 1fr;
+        gap: 12px;
+    }
+
+    .reservation-stat-card {
+        padding: 16px;
+    }
+
+    .reservation-stat-card p {
+        font-size: 28px;
+    }
+}
+
+/* =====================================
+   LESSON 21 - RESERVATION SEARCH DESIGN
+===================================== */
+
+/* SEARCH CONTAINER */
+
+.reservation-search-container {
+    margin: 25px 0;
+    width: 100%;
+}
+
+/* SEARCH LABEL */
+
+.reservation-search-container label {
+    display: block;
+    color: #f5d76e;
+    font-size: 16px;
+    font-weight: 600;
+    margin-bottom: 12px;
+}
+
+/* SEARCH INPUT */
+
+#reservation-search {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 15px 18px;
+
+    background: #1c1c1c;
+    color: #ffffff;
+
+    border: 1px solid #665522;
+    border-radius: 10px;
+
+    font-size: 15px;
+    font-family: inherit;
+
+    outline: none;
+    transition: all 0.3s ease;
+}
+
+/* PLACEHOLDER */
+
+#reservation-search::placeholder {
+    color: #999999;
+}
+
+/* GOLD FOCUS EFFECT */
+
+#reservation-search:focus {
+    border-color: #d4af37;
+    box-shadow: 0 0 12px rgba(212, 175, 55, 0.3);
+    background: #242424;
+}
+
+/* SEARCH HOVER EFFECT */
+
+#reservation-search:hover {
+    border-color: #d4af37;
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 600px) {
+    .reservation-search-container {
+        margin: 20px 0;
+    }
+
+    #reservation-search {
+        padding: 13px 14px;
+        font-size: 14px;
+    }
+}
+
+/* =====================================
+   LESSON 21 - RESERVATION STATUS FILTER
+===================================== */
+
+/* FILTER CONTAINER */
+
+.reservation-filter-container {
+    width: 100%;
+    margin: 20px 0 30px;
+}
+
+/* FILTER LABEL */
+
+.reservation-filter-container label {
+    display: block;
+    color: #f5d76e;
+    font-size: 16px;
+    font-weight: 600;
+    margin-bottom: 12px;
+}
+
+/* FILTER DROPDOWN */
+
+#reservation-status-filter {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 15px 18px;
+
+    background: #1c1c1c;
+    color: #ffffff;
+
+    border: 1px solid #665522;
+    border-radius: 10px;
+
+    font-size: 15px;
+    font-family: inherit;
+
+    cursor: pointer;
+    outline: none;
+    transition: all 0.3s ease;
+}
+
+/* GOLD FOCUS EFFECT */
+
+#reservation-status-filter:focus {
+    border-color: #d4af37;
+    box-shadow: 0 0 12px rgba(212, 175, 55, 0.3);
+}
+
+/* HOVER EFFECT */
+
+#reservation-status-filter:hover {
+    border-color: #d4af37;
+}
+
+/* DROPDOWN OPTIONS */
+
+#reservation-status-filter option {
+    background: #242424;
+    color: #ffffff;
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 600px) {
+    .reservation-filter-container {
+        margin: 15px 0 25px;
+    }
+
+    #reservation-status-filter {
+        padding: 13px 14px;
+        font-size: 14px;
+    }
+}
+
+/* =====================================
+   LESSON 21 - CLEAR FILTERS BUTTON
+===================================== */
+
+/* BUTTON CONTAINER */
+
+.reservation-clear-container {
+    display: flex;
+    justify-content: flex-end;
+    margin: 15px 0 30px;
+}
+
+/* CLEAR FILTERS BUTTON */
+
+#clear-reservation-filters {
+    background: transparent;
+    color: #d4af37;
+
+    border: 2px solid #d4af37;
+    border-radius: 10px;
+
+    padding: 12px 25px;
+
+    font-size: 15px;
+    font-weight: 600;
+    font-family: inherit;
+
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+/* HOVER EFFECT */
+
+#clear-reservation-filters:hover {
+    background: #d4af37;
+    color: #111111;
+
+    transform: translateY(-2px);
+
+    box-shadow: 0 5px 15px
+        rgba(212, 175, 55, 0.3);
+}
+
+/* KEYBOARD FOCUS */
+
+#clear-reservation-filters:focus-visible {
+    outline: 2px solid #f5d76e;
+    outline-offset: 4px;
+}
+
+/* CLICK EFFECT */
+
+#clear-reservation-filters:active {
+    transform: scale(0.97);
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 600px) {
+
+    .reservation-clear-container {
+        justify-content: center;
+    }
+
+    #clear-reservation-filters {
+        width: 100%;
+        padding: 14px;
+    }
+
+}
+
+/* =====================================
+   LESSON 21 - EMPTY RESERVATIONS MESSAGE
+===================================== */
+
+/* EMPTY MESSAGE DESIGN */
+
+.reservation-empty-message {
+    width: 100%;
+    box-sizing: border-box;
+
+    background: linear-gradient(
+        135deg,
+        #1c1c1c,
+        #292315
+    );
+
+    color: #f5d76e;
+
+    border: 1px solid #665522;
+    border-radius: 12px;
+
+    padding: 35px 25px;
+    margin: 25px 0;
+
+    text-align: center;
+
+    font-size: 17px;
+    font-weight: 500;
+    line-height: 1.8;
+
+    box-shadow: 0 5px 20px
+        rgba(0, 0, 0, 0.25);
+
+    animation: reservationEmptyFade 0.4s ease;
+}
+
+/* HOVER EFFECT */
+
+.reservation-empty-message:hover {
+    border-color: #d4af37;
+    box-shadow: 0 5px 25px
+        rgba(212, 175, 55, 0.15);
+}
+
+/* FADE-IN ANIMATION */
+
+@keyframes reservationEmptyFade {
+
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 600px) {
+
+    .reservation-empty-message {
+        padding: 25px 15px;
+        font-size: 15px;
+    }
+
+}
+
+/* ACCESSIBILITY */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .reservation-empty-message {
+        animation: none;
+    }
+
+}
+
+/* =====================================
+   LESSON 21 - RESERVATION SORTING DESIGN
+===================================== */
+
+/* SORT CONTAINER */
+
+.reservation-sort-container {
+    width: 100%;
+    margin: 20px 0 30px;
+}
+
+/* SORT LABEL */
+
+.reservation-sort-container label {
+    display: block;
+
+    color: #f5d76e;
+    font-size: 16px;
+    font-weight: 600;
+
+    margin-bottom: 12px;
+}
+
+/* SORT DROPDOWN */
+
+#reservation-sort {
+    width: 100%;
+    box-sizing: border-box;
+
+    padding: 15px 18px;
+
+    background: #1c1c1c;
+    color: #ffffff;
+
+    border: 1px solid #665522;
+    border-radius: 10px;
+
+    font-size: 15px;
+    font-family: inherit;
+
+    cursor: pointer;
+    outline: none;
+
+    transition: all 0.3s ease;
+}
+
+/* HOVER EFFECT */
+
+#reservation-sort:hover {
+    border-color: #d4af37;
+}
+
+/* GOLD FOCUS EFFECT */
+
+#reservation-sort:focus {
+    border-color: #d4af37;
+
+    box-shadow: 0 0 12px
+        rgba(212, 175, 55, 0.3);
+
+    background: #242424;
+}
+
+/* DROPDOWN OPTIONS */
+
+#reservation-sort option {
+    background: #242424;
+    color: #ffffff;
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 600px) {
+
+    .reservation-sort-container {
+        margin: 15px 0 25px;
+    }
+
+    #reservation-sort {
+        padding: 13px 14px;
+        font-size: 14px;
+    }
+
+}
+
+/* =====================================
+   LESSON 21 - RESERVATION DETAILS POPUP
+===================================== */
+
+/* MODAL BACKGROUND OVERLAY */
+
+.reservation-modal {
+    position: fixed;
+    inset: 0;
+
+    background: rgba(0, 0, 0, 0.85);
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 20px;
+    box-sizing: border-box;
+
+    z-index: 9999;
+    overflow-y: auto;
+}
+
+/* KEEP MODAL HIDDEN UNTIL OPENED */
+
+.reservation-modal[hidden] {
+    display: none;
+}
+
+/* MODAL CONTENT */
+
+.reservation-modal-content {
+    position: relative;
+
+    width: 100%;
+    max-width: 550px;
+    max-height: 90vh;
+    overflow-y: auto;
+
+    box-sizing: border-box;
+
+    background: linear-gradient(
+        135deg,
+        #1a1a1a,
+        #292315
+    );
+
+    border: 2px solid #d4af37;
+    border-radius: 16px;
+
+    padding: 35px 30px;
+
+    color: #ffffff;
+
+    box-shadow: 0 15px 50px
+        rgba(212, 175, 55, 0.2);
+
+    animation: reservationModalFade 0.3s ease;
+}
+
+/* POPUP TITLE */
+
+#reservation-modal-title {
+    color: #d4af37;
+    font-size: 26px;
+    text-align: center;
+
+    margin-bottom: 12px;
+}
+
+/* POPUP DESCRIPTION */
+
+.reservation-modal-content > p {
+    color: #cccccc;
+    text-align: center;
+
+    font-size: 14px;
+    letter-spacing: 2px;
+
+    margin-bottom: 25px;
+}
+
+/* CLOSE BUTTON */
+
+#close-reservation-modal {
+    position: absolute;
+    top: 12px;
+    right: 15px;
+
+    background: transparent;
+    border: none;
+
+    color: #d4af37;
+    font-size: 32px;
+
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+#close-reservation-modal:hover {
+    color: #ffffff;
+    transform: rotate(90deg);
+}
+
+#close-reservation-modal:focus-visible {
+    outline: 2px solid #f5d76e;
+    outline-offset: 3px;
+}
+
+/* RESERVATION DETAILS BODY */
+
+#reservation-modal-body {
+    background: #111111;
+
+    border: 1px solid #665522;
+    border-radius: 12px;
+
+    padding: 20px;
+
+    color: #eeeeee;
+    line-height: 1.9;
+}
+
+#reservation-modal-body p {
+    margin-bottom: 12px;
+}
+
+/* POPUP ANIMATION */
+
+@keyframes reservationModalFade {
+
+    from {
+        opacity: 0;
+        transform: translateY(20px) scale(0.97);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 600px) {
+
+    .reservation-modal-content {
+        padding: 30px 18px;
+    }
+
+    #reservation-modal-title {
+        font-size: 21px;
+    }
+
+    #reservation-modal-body {
+        padding: 15px;
+        font-size: 14px;
+    }
+
+}
+
+/* REDUCED MOTION ACCESSIBILITY */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .reservation-modal-content {
+        animation: none;
+    }
+
+}
+
+/* =====================================
+   LESSON 21 - VIEW DETAILS BUTTON
+===================================== */
+
+/* VIEW DETAILS BUTTON */
+
+.view-reservation-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    background: transparent;
+    color: #d4af37;
+
+    border: 2px solid #d4af37;
+    border-radius: 10px;
+
+    padding: 12px 24px;
+    margin-top: 15px;
+
+    font-size: 15px;
+    font-weight: 600;
+    font-family: inherit;
+
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+/* GOLD HOVER EFFECT */
+
+.view-reservation-btn:hover {
+    background: #d4af37;
+    color: #111111;
+
+    transform: translateY(-3px);
+
+    box-shadow: 0 6px 18px
+        rgba(212, 175, 55, 0.3);
+}
+
+/* CLICK EFFECT */
+
+.view-reservation-btn:active {
+    transform: scale(0.97);
+}
+
+/* KEYBOARD FOCUS */
+
+.view-reservation-btn:focus-visible {
+    outline: 2px solid #f5d76e;
+    outline-offset: 4px;
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 600px) {
+
+    .view-reservation-btn {
+        width: 100%;
+        padding: 14px;
+        font-size: 14px;
+    }
+
+}
+
+/* REDUCED MOTION */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .view-reservation-btn {
+        transition: none;
+    }
+
+}
+
+/* =====================================
+   LESSON 21 - PRINT RESERVATION STYLES
+===================================== */
+
+
+/* =====================================
+   FIX BLANK RESERVATION PDF
+===================================== */
+
+@media print {
+
+    @page {
+        size: A4;
+        margin: 15mm;
+    }
+
+    /* Hide website content visually */
+    body * {
+        visibility: hidden !important;
+    }
+
+    /* Show reservation popup and its contents */
+    #reservation-details-modal,
+    #reservation-details-modal * {
+        visibility: visible !important;
+    }
+
+    /* Position popup on printable page */
+    #reservation-details-modal {
+        display: block !important;
+        position: absolute !important;
+        top: 0 !important;
+        left: 0 !important;
+
+        width: 100% !important;
+        height: auto !important;
+
+        padding: 0 !important;
+        margin: 0 !important;
+
+        background: white !important;
+        overflow: visible !important;
+    }
+
+    /* White printable receipt */
+    .reservation-modal-content {
+        width: 100% !important;
+        max-width: none !important;
+        max-height: none !important;
+
+        background: white !important;
+        color: black !important;
+
+        border: 2px solid #b8860b !important;
+        box-shadow: none !important;
+
+        overflow: visible !important;
+        animation: none !important;
+    }
+
+    /* Reservation details */
+    #reservation-modal-body {
+        background: white !important;
+        color: black !important;
+        border: 1px solid #999 !important;
+    }
+
+    #reservation-modal-body * {
+        color: black !important;
+    }
+
+    #reservation-modal-title {
+        color: #8b6914 !important;
+    }
+
+    .reservation-modal-content > p {
+        color: #333 !important;
+    }
+
+    /* Hide popup action buttons */
+    #close-reservation-modal,
+    .reservation-print-container {
+        display: none !important;
+    }
+
+}
+
+
+/* =====================================
+   LESSON 21 - PRINT RESERVATION BUTTON
+===================================== */
+
+.reservation-print-container {
+    margin-top: 25px;
+    text-align: center;
+}
+
+#print-reservation-btn {
+    width: 100%;
+    padding: 14px 25px;
+
+    background: #d4af37;
+    color: #111111;
+
+    border: 2px solid #d4af37;
+    border-radius: 10px;
+
+    font-size: 16px;
+    font-weight: bold;
+    font-family: inherit;
+
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+/* HOVER EFFECT */
+
+#print-reservation-btn:hover {
+    background: transparent;
+    color: #d4af37;
+
+    transform: translateY(-2px);
+
+    box-shadow: 0 5px 20px
+        rgba(212, 175, 55, 0.3);
+}
+
+/* CLICK EFFECT */
+
+#print-reservation-btn:active {
+    transform: scale(0.97);
+}
+
+/* KEYBOARD FOCUS */
+
+#print-reservation-btn:focus-visible {
+    outline: 2px solid #f5d76e;
+    outline-offset: 4px;
+}
+
+/* HIDE BUTTON WHEN PRINTING */
+
+@media print {
+    .reservation-print-container {
+        display: none !important;
+    }
+}
+
+/* REDUCED MOTION */
+
+@media (prefers-reduced-motion: reduce) {
+    #print-reservation-btn {
+        transition: none;
+    }
+}
+
+/* =====================================
+   LESSON 21 - DOWNLOAD PDF BUTTON
+===================================== */
+
+#download-reservation-btn {
+    width: 100%;
+    padding: 14px 25px;
+    margin-top: 12px;
+
+    background: transparent;
+    color: #d4af37;
+
+    border: 2px solid #d4af37;
+    border-radius: 10px;
+
+    font-size: 16px;
+    font-weight: bold;
+    font-family: inherit;
+
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+/* GOLD HOVER EFFECT */
+
+#download-reservation-btn:hover {
+    background: #d4af37;
+    color: #111111;
+
+    transform: translateY(-2px);
+
+    box-shadow: 0 5px 20px
+        rgba(212, 175, 55, 0.3);
+}
+
+/* CLICK EFFECT */
+
+#download-reservation-btn:active {
+    transform: scale(0.97);
+}
+
+/* KEYBOARD FOCUS */
+
+#download-reservation-btn:focus-visible {
+    outline: 2px solid #f5d76e;
+    outline-offset: 4px;
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 600px) {
+
+    #download-reservation-btn {
+        padding: 13px;
+        font-size: 14px;
+    }
+
+}
+
+/* HIDE DOWNLOAD BUTTON WHEN PRINTING */
+
+@media print {
+
+    #download-reservation-btn {
+        display: none !important;
+    }
+
+}
+
+/* REDUCED MOTION */
+
+@media (prefers-reduced-motion: reduce) {
+
+    #download-reservation-btn {
+        transition: none;
+    }
+
+}
+
+/* =====================================
+   LESSON 21 - COPY RESERVATION ID DESIGN
+===================================== */
+
+/* COPY BUTTON CONTAINER */
+
+.reservation-copy-container {
+    margin-top: 20px;
+    text-align: center;
+}
+
+/* COPY RESERVATION ID BUTTON */
+
+#copy-reservation-id-btn {
+    width: 100%;
+    padding: 14px 25px;
+
+    background: transparent;
+    color: #d4af37;
+
+    border: 2px solid #d4af37;
+    border-radius: 10px;
+
+    font-size: 15px;
+    font-weight: 600;
+    font-family: inherit;
+
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+/* GOLD HOVER EFFECT */
+
+#copy-reservation-id-btn:hover {
+    background: #d4af37;
+    color: #111111;
+
+    transform: translateY(-2px);
+
+    box-shadow: 0 5px 20px
+        rgba(212, 175, 55, 0.3);
+}
+
+/* CLICK EFFECT */
+
+#copy-reservation-id-btn:active {
+    transform: scale(0.97);
+}
+
+/* KEYBOARD FOCUS */
+
+#copy-reservation-id-btn:focus-visible {
+    outline: 2px solid #f5d76e;
+    outline-offset: 4px;
+}
+
+/* COPY SUCCESS MESSAGE */
+
+#reservation-copy-message {
+    color: #90ee90;
+    font-size: 14px;
+    font-weight: 500;
+
+    margin-top: 12px;
+    text-align: center;
+
+    line-height: 1.5;
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 600px) {
+
+    #copy-reservation-id-btn {
+        padding: 13px;
+        font-size: 14px;
+    }
+
+}
+
+/* HIDE COPY CONTROLS WHEN PRINTING */
+
+@media print {
+
+    .reservation-copy-container {
+        display: none !important;
+    }
+
+}
+
+/* REDUCED MOTION */
+
+@media (prefers-reduced-motion: reduce) {
+
+    #copy-reservation-id-btn {
+        transition: none;
+    }
+
+}
+
+/* =========================================
+   LESSON 21 - RESERVATION CONFIRMATION DESIGN
+========================================= */
+
+.reservation-confirmation {
+    max-width: 600px;
+    margin: 30px auto;
+    padding: 30px;
+
+    background: linear-gradient(
+        145deg,
+        #111111,
+        #242424
+    );
+
+    border: 2px solid #d4af37;
+    border-radius: 16px;
+
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+
+    color: #ffffff;
+    text-align: center;
+    animation: confirmationFadeIn 0.5s ease;
+}
+
+/* KEEP CONFIRMATION HIDDEN UNTIL SUBMISSION */
+
+.reservation-confirmation[hidden] {
+    display: none !important;
+}
+
+/* CONFIRMATION HEADING */
+
+.reservation-confirmation h3 {
+    color: #d4af37;
+    font-size: 25px;
+    margin-bottom: 15px;
+}
+
+/* CONFIRMATION DESCRIPTION */
+
+.reservation-confirmation > p {
+    color: #dddddd;
+    font-size: 15px;
+    line-height: 1.7;
+    margin-bottom: 12px;
+}
+
+/* RESERVATION DETAILS */
+
+#reservation-confirmation-details {
+    background: #1b1b1b;
+    padding: 20px;
+    margin: 20px 0;
+
+    border: 1px solid rgba(212, 175, 55, 0.4);
+    border-radius: 12px;
+
+    text-align: left;
+}
+
+/* INDIVIDUAL DETAIL ROWS */
+
+#reservation-confirmation-details p {
+    color: #ffffff;
+    padding: 12px 0;
+    margin: 0;
+
+    border-bottom: 1px solid #333333;
+    line-height: 1.6;
+}
+
+#reservation-confirmation-details p:last-child {
+    border-bottom: none;
+}
+
+/* GOLD DETAIL LABELS */
+
+#reservation-confirmation-details strong {
+    color: #d4af37;
+    font-weight: 600;
+    margin-right: 8px;
+}
+
+/* PENDING CONFIRMATION NOTICE */
+
+.reservation-confirmation .reservation-confirmation-note {
+    color: #f5d76e;
+    font-size: 14px;
+    font-weight: 600;
+
+    padding: 12px;
+    margin-top: 15px;
+
+    background: rgba(212, 175, 55, 0.08);
+    border-radius: 8px;
+}
+
+/* SMOOTH APPEARANCE */
+
+@keyframes confirmationFadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 600px) {
+    .reservation-confirmation {
+        padding: 20px 15px;
+        margin: 20px 10px;
+    }
+
+    .reservation-confirmation h3 {
+        font-size: 21px;
+    }
+
+    #reservation-confirmation-details {
+        padding: 15px;
+    }
+}
+
+/* REDUCED MOTION */
+
+@media (prefers-reduced-motion: reduce) {
+    .reservation-confirmation {
+        animation: none;
+    }
+}
+
+/* =========================================
+   LESSON 21 - CONFIRMATION COPY BUTTON
+========================================= */
+
+/* BUTTON CONTAINER */
+
+.confirmation-copy-container {
+    margin: 20px 0;
+    text-align: center;
+}
+
+/* GOLD COPY BUTTON */
+
+#copy-confirmation-id-btn {
+    width: 100%;
+    padding: 14px 24px;
+
+    background: linear-gradient(
+        135deg,
+        #d4af37,
+        #f5d76e
+    );
+
+    color: #111111;
+
+    border: none;
+    border-radius: 10px;
+
+    font-size: 15px;
+    font-weight: 700;
+    font-family: inherit;
+
+    cursor: pointer;
+
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease,
+        background 0.3s ease;
+}
+
+/* HOVER EFFECT */
+
+#copy-confirmation-id-btn:hover {
+    background: linear-gradient(
+        135deg,
+        #f5d76e,
+        #d4af37
+    );
+
+    transform: translateY(-3px);
+
+    box-shadow: 0 8px 25px
+        rgba(212, 175, 55, 0.35);
+}
+
+/* CLICK EFFECT */
+
+#copy-confirmation-id-btn:active {
+    transform: scale(0.97);
+}
+
+/* KEYBOARD FOCUS */
+
+#copy-confirmation-id-btn:focus-visible {
+    outline: 3px solid #ffffff;
+    outline-offset: 4px;
+}
+
+/* COPY SUCCESS MESSAGE */
+
+#confirmation-copy-message {
+    margin-top: 12px;
+
+    color: #90ee90;
+
+    font-size: 14px;
+    font-weight: 600;
+
+    line-height: 1.5;
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 600px) {
+
+    #copy-confirmation-id-btn {
+        padding: 13px;
+        font-size: 14px;
+    }
+
+}
+
+/* HIDE COPY BUTTON WHEN PRINTING */
+
+@media print {
+
+    .confirmation-copy-container {
+        display: none !important;
+    }
+
+}
+
+/* REDUCED MOTION */
+
+@media (prefers-reduced-motion: reduce) {
+
+    #copy-confirmation-id-btn {
+        transition: none;
+    }
+
+}
+
+/* =========================================
+   LESSON 21 - CONFIRMATION PRINT STYLES
+========================================= */
+
+/* Hide temporary print area on the website */
+
+#confirmation-print-area {
+    display: none;
+}
+
+/* Print only the confirmation summary */
+
+@media print {
+
+    body:has(#confirmation-print-area) * {
+        visibility: hidden !important;
+    }
+
+    body:has(#confirmation-print-area)
+    #confirmation-print-area,
+    body:has(#confirmation-print-area)
+    #confirmation-print-area * {
+        visibility: visible !important;
+    }
+
+    body:has(#confirmation-print-area)
+    #confirmation-print-area {
+        display: block !important;
+        position: fixed !important;
+
+        top: 0 !important;
+        left: 0 !important;
+
+        width: 100% !important;
+        height: auto !important;
+
+        padding: 20px !important;
+        margin: 0 !important;
+
+        box-sizing: border-box !important;
+
+        background: white !important;
+        color: black !important;
+
+        z-index: 999999 !important;
+    }
+
+    #confirmation-print-area h1 {
+        color: #8b6914 !important;
+        text-align: center;
+        font-size: 28px;
+    }
+
+    #confirmation-print-area h2 {
+        color: black !important;
+        text-align: center;
+        font-size: 20px;
+        margin-bottom: 25px;
+    }
+
+    #confirmation-print-area p {
+        color: black !important;
+        font-size: 14px;
+        line-height: 1.8;
+    }
+
+    #confirmation-print-area strong {
+        color: #8b6914 !important;
+    }
+
+}
+
+/* =========================================
+   LESSON 21 - PRINT CONFIRMATION BUTTON
+========================================= */
+
+/* PRINT BUTTON CONTAINER */
+
+.confirmation-print-container {
+    margin-top: 15px;
+    text-align: center;
+}
+
+/* LUXURY GOLD OUTLINE BUTTON */
+
+#print-confirmation-btn {
+    width: 100%;
+    padding: 14px 24px;
+
+    background: transparent;
+    color: #d4af37;
+
+    border: 2px solid #d4af37;
+    border-radius: 10px;
+
+    font-size: 15px;
+    font-weight: 700;
+    font-family: inherit;
+
+    cursor: pointer;
+
+    transition:
+        background 0.3s ease,
+        color 0.3s ease,
+        transform 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+/* HOVER EFFECT */
+
+#print-confirmation-btn:hover {
+    background: #d4af37;
+    color: #111111;
+
+    transform: translateY(-3px);
+
+    box-shadow: 0 8px 25px
+        rgba(212, 175, 55, 0.35);
+}
+
+/* CLICK EFFECT */
+
+#print-confirmation-btn:active {
+    transform: scale(0.97);
+}
+
+/* KEYBOARD FOCUS */
+
+#print-confirmation-btn:focus-visible {
+    outline: 3px solid #f5d76e;
+    outline-offset: 4px;
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 600px) {
+
+    #print-confirmation-btn {
+        padding: 13px;
+        font-size: 14px;
+    }
+
+}
+
+/* HIDE PRINT BUTTON WHEN PRINTING */
+
+@media print {
+
+    .confirmation-print-container {
+        display: none !important;
+    }
+
+}
+
+/* REDUCED MOTION */
+
+@media (prefers-reduced-motion: reduce) {
+
+    #print-confirmation-btn {
+        transition: none;
+    }
+
+}
+
+/* =========================================
+   LESSON 21 - DOWNLOAD PDF BUTTON DESIGN
+========================================= */
+
+/* BUTTON CONTAINER */
+
+.confirmation-download-container {
+    margin-top: 15px;
+    text-align: center;
+}
+
+/* LUXURY GOLD BUTTON */
+
+#download-confirmation-pdf-btn {
+    width: 100%;
+    padding: 15px 25px;
+
+    background: linear-gradient(
+        135deg,
+        #d4af37,
+        #f5d76e
+    );
+
+    color: #111111;
+
+    border: 2px solid #d4af37;
+    border-radius: 10px;
+
+    font-size: 15px;
+    font-weight: 700;
+    font-family: inherit;
+
+    cursor: pointer;
+
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+/* HOVER EFFECT */
+
+#download-confirmation-pdf-btn:hover {
+    transform: translateY(-3px);
+
+    box-shadow: 0 8px 25px
+        rgba(212, 175, 55, 0.4);
+}
+
+/* CLICK EFFECT */
+
+#download-confirmation-pdf-btn:active {
+    transform: scale(0.97);
+}
+
+/* KEYBOARD FOCUS */
+
+#download-confirmation-pdf-btn:focus-visible {
+    outline: 3px solid #ffffff;
+    outline-offset: 4px;
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 600px) {
+
+    #download-confirmation-pdf-btn {
+        padding: 13px;
+        font-size: 14px;
+    }
+
+}
+
+/* HIDE BUTTON WHEN PRINTING */
+
+@media print {
+
+    .confirmation-download-container {
+        display: none !important;
+    }
+
+}
+
+/* REDUCED MOTION */
+
+@media (prefers-reduced-motion: reduce) {
+
+    #download-confirmation-pdf-btn {
+        transition: none;
+    }
+
+}
+
+/* =========================================
+   LESSON 21 - CLOSE CONFIRMATION BUTTON
+========================================= */
+
+/* CLOSE BUTTON CONTAINER */
+
+.confirmation-close-container {
+    margin-top: 20px;
+    text-align: center;
+}
+
+/* CLOSE CONFIRMATION BUTTON */
+
+#close-confirmation-btn {
+    width: 100%;
+    padding: 14px 24px;
+
+    background: #242424;
+    color: #dddddd;
+
+    border: 1px solid #777777;
+    border-radius: 10px;
+
+    font-size: 15px;
+    font-weight: 600;
+    font-family: inherit;
+
+    cursor: pointer;
+
+    transition:
+        background 0.3s ease,
+        color 0.3s ease,
+        border-color 0.3s ease,
+        transform 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+/* GOLD HOVER EFFECT */
+
+#close-confirmation-btn:hover {
+    background: #d4af37;
+    color: #111111;
+
+    border-color: #d4af37;
+
+    transform: translateY(-2px);
+
+    box-shadow: 0 6px 20px
+        rgba(212, 175, 55, 0.25);
+}
+
+/* CLICK EFFECT */
+
+#close-confirmation-btn:active {
+    transform: scale(0.97);
+}
+
+/* KEYBOARD FOCUS */
+
+#close-confirmation-btn:focus-visible {
+    outline: 3px solid #f5d76e;
+    outline-offset: 4px;
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 600px) {
+
+    #close-confirmation-btn {
+        padding: 13px;
+        font-size: 14px;
+    }
+
+}
+
+/* HIDE CLOSE BUTTON WHEN PRINTING */
+
+@media print {
+
+    .confirmation-close-container {
+        display: none !important;
+    }
+
+}
+
+/* REDUCED MOTION */
+
+@media (prefers-reduced-motion: reduce) {
+
+    #close-confirmation-btn {
+        transition: none;
+    }
+
+}
+
+/* =========================================
+   LESSON 21 - DUPLICATE RESERVATION WARNING
+========================================= */
+
+/* RESERVATION MESSAGE */
+
+#reservation-message {
+    max-width: 600px;
+    margin: 20px auto;
+    padding: 14px 18px;
+
+    border-radius: 10px;
+    text-align: center;
+
+    font-size: 14px;
+    line-height: 1.7;
+
+    transition: all 0.3s ease;
+}
+
+/* HIDE EMPTY MESSAGE */
+
+#reservation-message:empty {
+    display: none;
+}
+
+/* DUPLICATE ERROR DESIGN */
+
+#reservation-message.reservation-error {
+    background: rgba(255, 80, 80, 0.12);
+
+    color: #ff6b6b !important;
+
+    border: 1px solid #ff6b6b;
+
+    box-shadow: 0 4px 15px
+        rgba(255, 80, 80, 0.1);
+
+    animation: reservationWarningFade 0.4s ease;
+}
+
+/* WARNING ANIMATION */
+
+@keyframes reservationWarningFade {
+
+    from {
+        opacity: 0;
+        transform: translateY(-10px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 600px) {
+
+    #reservation-message {
+        margin: 15px 10px;
+        padding: 12px;
+        font-size: 13px;
+    }
+
+}
+
+/* REDUCED MOTION */
+
+@media (prefers-reduced-motion: reduce) {
+
+    #reservation-message {
+        transition: none;
+    }
+
+    #reservation-message.reservation-error {
+        animation: none;
+    }
+
+}
+
+/* =========================================
+   LESSON 21 - INVALID RESERVATION FIELDS
+========================================= */
+
+/* INVALID FIELD DESIGN */
+
+#reservation-form input:invalid:not(:placeholder-shown),
+#reservation-form select:invalid,
+#reservation-form textarea:invalid:not(:placeholder-shown),
+#reservation-form .field-error {
+    border: 2px solid #ff6b6b !important;
+
+    background-color: rgba(255, 80, 80, 0.08);
+
+    box-shadow: 0 0 8px rgba(255, 80, 80, 0.15);
+}
+
+/* RED FOCUS EFFECT */
+
+#reservation-form input.field-error:focus,
+#reservation-form select.field-error:focus,
+#reservation-form textarea.field-error:focus {
+    outline: 2px solid #ff6b6b;
+    outline-offset: 2px;
+}
+
+/* VALID FIELD FOCUS */
+
+#reservation-form input:focus:not(.field-error),
+#reservation-form select:focus:not(.field-error),
+#reservation-form textarea:focus:not(.field-error) {
+    border-color: #d4af37;
+}
+
+/* SMOOTH TRANSITION */
+
+#reservation-form input,
+#reservation-form select,
+#reservation-form textarea {
+    transition:
+        border-color 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+/* REDUCED MOTION */
+
+@media (prefers-reduced-motion: reduce) {
+    #reservation-form input,
+    #reservation-form select,
+    #reservation-form textarea {
+        transition: none;
+    }
+}
+
+/* =========================================
+   LESSON 21 - FIELD ERROR MESSAGE DESIGN
+========================================= */
+
+.reservation-field-message {
+    display: block;
+
+    color: #ff6b6b;
+
+    font-size: 12px;
+    font-weight: 500;
+
+    line-height: 1.5;
+    margin-top: 6px;
+    margin-bottom: 10px;
+}
+
+/* HIDE EMPTY ERROR MESSAGES */
+
+.reservation-field-message:empty {
+    display: none;
+}
+
+/* INVALID FIELD BORDER */
+
+#reservation-form .field-error {
+    border: 2px solid #ff6b6b !important;
+    background: rgba(255, 80, 80, 0.08);
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 600px) {
+
+    .reservation-field-message {
+        font-size: 11px;
+    }
+
+}
+
+/* =========================================
+   LESSON 21 - CHARACTER COUNTER DESIGN
+========================================= */
+
+/* CHARACTER COUNTER */
+
+.reservation-character-counter {
+    margin-top: 8px;
+    margin-bottom: 18px;
+
+    text-align: right;
+
+    color: #d4af37;
+    font-size: 13px;
+    font-weight: 600;
+
+    transition: color 0.3s ease;
+}
+
+/* WARNING WHEN APPROACHING LIMIT */
+
+.reservation-character-counter.counter-warning {
+    color: #ffb347;
+}
+
+/* LIMIT REACHED */
+
+.reservation-character-counter.counter-limit {
+    color: #ff6b6b;
+    font-weight: 700;
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 600px) {
+
+    .reservation-character-counter {
+        font-size: 12px;
+    }
+
+}
+
+/* REDUCED MOTION */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .reservation-character-counter {
+        transition: none;
+    }
+
+}
+
+/* =========================================
+   LESSON 21 - CLEAR SPECIAL REQUESTS BUTTON
+========================================= */
+
+/* BUTTON CONTAINER */
+
+.reservation-clear-container {
+    margin-top: 12px;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+/* CLEAR SPECIAL REQUESTS BUTTON */
+
+#clear-reservation-request-btn {
+    width: 100%;
+    padding: 13px 22px;
+
+    background: transparent;
+    color: #d4af37;
+
+    border: 2px solid #d4af37;
+    border-radius: 10px;
+
+    font-size: 14px;
+    font-weight: 600;
+    font-family: inherit;
+
+    cursor: pointer;
+
+    transition:
+        background 0.3s ease,
+        color 0.3s ease,
+        transform 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+/* GOLD HOVER EFFECT */
+
+#clear-reservation-request-btn:hover {
+    background: #d4af37;
+    color: #111111;
+
+    transform: translateY(-2px);
+
+    box-shadow: 0 6px 20px
+        rgba(212, 175, 55, 0.3);
+}
+
+/* CLICK EFFECT */
+
+#clear-reservation-request-btn:active {
+    transform: scale(0.97);
+}
+
+/* KEYBOARD FOCUS */
+
+#clear-reservation-request-btn:focus-visible {
+    outline: 3px solid #f5d76e;
+    outline-offset: 4px;
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 600px) {
+
+    #clear-reservation-request-btn {
+        padding: 12px;
+        font-size: 13px;
+    }
+
+}
+
+/* HIDE BUTTON WHEN PRINTING */
+
+@media print {
+
+    .reservation-clear-container {
+        display: none !important;
+    }
+
+}
+
+/* REDUCED MOTION */
+
+@media (prefers-reduced-motion: reduce) {
+
+    #clear-reservation-request-btn {
+        transition: none;
+    }
+
+}
+
+/* =========================================
+   LESSON 21 - RESET FORM BUTTON DESIGN
+========================================= */
+
+/* RESET BUTTON CONTAINER */
+
+.reservation-reset-container {
+    margin-top: 15px;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+/* RESET ENTIRE FORM BUTTON */
+
+#reset-reservation-form-btn {
+    width: 100%;
+    padding: 14px 24px;
+
+    background: #1a1a1a;
+    color: #d4af37;
+
+    border: 2px solid #d4af37;
+    border-radius: 10px;
+
+    font-size: 15px;
+    font-weight: 600;
+    font-family: inherit;
+
+    cursor: pointer;
+
+    transition:
+        background 0.3s ease,
+        color 0.3s ease,
+        transform 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+/* HOVER EFFECT */
+
+#reset-reservation-form-btn:hover {
+    background: #d4af37;
+    color: #111111;
+
+    transform: translateY(-2px);
+
+    box-shadow: 0 6px 20px
+        rgba(212, 175, 55, 0.3);
+}
+
+/* CLICK EFFECT */
+
+#reset-reservation-form-btn:active {
+    transform: scale(0.97);
+}
+
+/* KEYBOARD FOCUS */
+
+#reset-reservation-form-btn:focus-visible {
+    outline: 3px solid #f5d76e;
+    outline-offset: 4px;
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 600px) {
+
+    #reset-reservation-form-btn {
+        padding: 12px;
+        font-size: 13px;
+    }
+
+}
+
+/* HIDE RESET BUTTON WHEN PRINTING */
+
+@media print {
+
+    .reservation-reset-container {
+        display: none !important;
+    }
+
+}
+
+/* REDUCED MOTION */
+
+@media (prefers-reduced-motion: reduce) {
+
+    #reset-reservation-form-btn {
+        transition: none;
+        transform: none;
+    }
+
+}
+
+/* =========================================
+   LESSON 21 - LUXURY RESET POPUP
+========================================= */
+
+/* DARK BACKGROUND OVERLAY */
+
+.reservation-reset-modal {
+    position: fixed;
+    inset: 0;
+
+    width: 100%;
+    height: 100%;
+
+    background: rgba(0, 0, 0, 0.85);
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 20px;
+    box-sizing: border-box;
+
+    z-index: 99999;
+}
+
+/* KEEP POPUP HIDDEN UNTIL OPENED */
+
+.reservation-reset-modal[hidden] {
+    display: none !important;
+}
+
+/* POPUP CONTENT */
+
+.reservation-reset-modal-content {
+    width: 100%;
+    max-width: 430px;
+
+    padding: 35px 25px;
+    box-sizing: border-box;
+
+    background: #151515;
+    border: 2px solid #d4af37;
+    border-radius: 18px;
+
+    text-align: center;
+
+    box-shadow: 0 15px 50px
+        rgba(212, 175, 55, 0.2);
+
+    animation: resetPopupAppear 0.3s ease;
+}
+
+/* CROWN ICON */
+
+.reset-modal-icon {
+    font-size: 45px;
+    margin-bottom: 15px;
+}
+
+/* POPUP TITLE */
+
+#reset-modal-title {
+    color: #d4af37;
+    font-size: 25px;
+    margin-bottom: 15px;
+}
+
+/* POPUP DESCRIPTION */
+
+#reset-modal-description {
+    color: #eeeeee;
+    font-size: 15px;
+    line-height: 1.7;
+}
+
+/* WARNING MESSAGE */
+
+.reset-modal-warning {
+    color: #ff8a8a;
+    font-size: 13px;
+    margin-top: 12px;
+}
+
+/* BUTTON CONTAINER */
+
+.reset-modal-buttons {
+    display: flex;
+    gap: 12px;
+    margin-top: 25px;
+}
+
+/* BOTH BUTTONS */
+
+.reset-modal-buttons button {
+    flex: 1;
+    padding: 13px 12px;
+
+    border-radius: 9px;
+
+    font-size: 13px;
+    font-weight: 600;
+    font-family: inherit;
+
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+/* CANCEL BUTTON */
+
+#cancel-reservation-reset {
+    background: transparent;
+    color: #d4af37;
+    border: 2px solid #d4af37;
+}
+
+#cancel-reservation-reset:hover {
+    background: #333333;
+}
+
+/* CONFIRM RESET BUTTON */
+
+#confirm-reservation-reset {
+    background: #d4af37;
+    color: #111111;
+    border: 2px solid #d4af37;
+}
+
+#confirm-reservation-reset:hover {
+    background: #f5d76e;
+    transform: translateY(-2px);
+}
+
+/* KEYBOARD FOCUS */
+
+.reset-modal-buttons button:focus-visible {
+    outline: 3px solid #ffffff;
+    outline-offset: 3px;
+}
+
+/* POPUP ANIMATION */
+
+@keyframes resetPopupAppear {
+    from {
+        opacity: 0;
+        transform: scale(0.9);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 480px) {
+    .reservation-reset-modal-content {
+        padding: 25px 18px;
+    }
+
+    #reset-modal-title {
+        font-size: 22px;
+    }
+
+    .reset-modal-buttons {
+        flex-direction: column;
+    }
+}
+
+/* HIDE POPUP WHEN PRINTING */
+
+@media print {
+    .reservation-reset-modal {
+        display: none !important;
+    }
+}
+
+/* REDUCED MOTION */
+
+@media (prefers-reduced-motion: reduce) {
+    .reservation-reset-modal-content {
+        animation: none;
+    }
+
+    .reset-modal-buttons button {
+        transition: none;
+    }
+}
+
+/* =========================================
+   LESSON 21 - RESET POPUP CLOSING ANIMATION
+========================================= */
+
+.reservation-reset-modal.is-closing
+.reservation-reset-modal-content {
+    animation: resetPopupDisappear 0.25s ease forwards;
+}
+
+@keyframes resetPopupDisappear {
+    from {
+        opacity: 1;
+        transform: scale(1);
+    }
+
+    to {
+        opacity: 0;
+        transform: scale(0.9);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .reservation-reset-modal.is-closing
+    .reservation-reset-modal-content {
+        animation: none;
+    }
+}
+
+/* =========================================
+   LESSON 21 - LUXURY POPUP CLOSE BUTTON
+========================================= */
+
+/* Position the close button inside the popup */
+
+.reservation-reset-modal-content {
+    position: relative;
+}
+
+/* Close button design */
+
+.reset-modal-close {
+    position: absolute;
+    top: 12px;
+    right: 15px;
+
+    width: 35px;
+    height: 35px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: transparent;
+    color: #d4af37;
+
+    border: 1px solid #d4af37;
+    border-radius: 50%;
+
+    font-size: 26px;
+    line-height: 1;
+    font-family: inherit;
+
+    cursor: pointer;
+
+    transition:
+        background 0.3s ease,
+        color 0.3s ease,
+        transform 0.3s ease;
+}
+
+/* Hover effect */
+
+.reset-modal-close:hover {
+    background: #d4af37;
+    color: #111111;
+    transform: rotate(90deg);
+}
+
+/* Keyboard focus */
+
+.reset-modal-close:focus-visible {
+    outline: 3px solid #f5d76e;
+    outline-offset: 3px;
+}
+
+/* Mobile responsive */
+
+@media (max-width: 480px) {
+    .reset-modal-close {
+        top: 10px;
+        right: 10px;
+        width: 32px;
+        height: 32px;
+        font-size: 23px;
+    }
+}
+
+/* Reduced motion */
+
+@media (prefers-reduced-motion: reduce) {
+    .reset-modal-close {
+        transition: none;
+    }
+
+    .reset-modal-close:hover {
+        transform: none;
+    }
+}
+
+/* =========================================
+   LESSON 21 - POPUP BACKGROUND FADE
+========================================= */
+
+/* Smooth fade when popup opens */
+
+.reservation-reset-modal:not([hidden]) {
+    animation: resetOverlayFadeIn 0.3s ease both;
+}
+
+/* Smooth fade when popup closes */
+
+.reservation-reset-modal.is-closing {
+    animation: resetOverlayFadeOut 0.25s ease forwards;
+}
+
+/* OPENING ANIMATION */
+
+@keyframes resetOverlayFadeIn {
+
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+
+}
+
+/* CLOSING ANIMATION */
+
+@keyframes resetOverlayFadeOut {
+
+    from {
+        opacity: 1;
+    }
+
+    to {
+        opacity: 0;
+    }
+
+}
+
+/* KEEP HIDDEN POPUP INVISIBLE */
+
+.reservation-reset-modal[hidden] {
+    display: none !important;
+}
+
+/* ACCESSIBILITY - REDUCED MOTION */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .reservation-reset-modal:not([hidden]),
+    .reservation-reset-modal.is-closing {
+        animation: none;
+    }
+
+}
+
+/* =========================================
+   LESSON 21 - SCREEN READER ONLY TEXT
+========================================= */
+
+.sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+    border: 0;
+}
+
+/* =========================================
+   LESSON 21 - RESET SUCCESS MESSAGE
+========================================= */
+
+.reservation-reset-success {
+    margin: 15px 0;
+    padding: 14px 18px;
+
+    background: rgba(212, 175, 55, 0.12);
+    color: #d4af37;
+
+    border: 1px solid #d4af37;
+    border-radius: 10px;
+
+    font-size: 14px;
+    font-weight: 600;
+    text-align: center;
+}
+
+/* Keep the message hidden until reset */
+
+.reservation-reset-success[hidden] {
+    display: none !important;
+}
+
+@media (max-width: 600px) {
+    .reservation-reset-success {
+        font-size: 13px;
+        padding: 12px;
+    }
+}
+
+/* =========================================
+   LESSON 21 - RESET SUCCESS FADE ANIMATION
+========================================= */
+
+.reservation-reset-success {
+    opacity: 1;
+    transition: opacity 0.5s ease;
+}
+
+.reservation-reset-success.fade-out {
+    opacity: 0;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .reservation-reset-success {
+        transition: none;
+    }
+}
+
+/* =========================================
+   LESSON 21 - STEP 102
+   GOLD SUCCESS FADE-IN ANIMATION
+========================================= */
+
+@keyframes reservationSuccessFadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.reservation-reset-success:not([hidden]) {
+    animation: reservationSuccessFadeIn 0.5s ease-out both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .reservation-reset-success:not([hidden]) {
+        animation: none;
+    }
+}
+
+/* =========================================
+   LESSON 21 - STEP 104
+   SUCCESS MESSAGE SLIDE-UP EXIT
+========================================= */
+
+.reservation-reset-success.slide-up-exit {
+    animation: reservationSuccessSlideUp 0.3s ease-in forwards;
+}
+
+@keyframes reservationSuccessSlideUp {
+    from {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+    to {
+        opacity: 0;
+        transform: translateY(-12px);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .reservation-reset-success.slide-up-exit {
+        animation: none;
+    }
+}
+
+/* =========================================
+   LESSON 22 - STEP 113
+   LUXURY BACK TO TOP BUTTON
+========================================= */
+
+#back-to-top {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+
+    width: 55px;
+    height: 55px;
+
+    background: linear-gradient(
+        135deg,
+        #f5d77a,
+        #d4af37,
+        #a67c00
+    );
+
+    color: #111;
+    border: 2px solid #f5d77a;
+    border-radius: 50%;
+
+    font-size: 26px;
+    font-weight: bold;
+
+    cursor: pointer;
+    z-index: 9999;
+
+    box-shadow: 0 5px 20px rgba(212, 175, 55, 0.4);
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    
+transition: transform 0.3s ease,
+            box-shadow 0.3s ease,
+            opacity 0.3s ease,
+            visibility 0.3s ease;
+
+}
+
+#back-to-top:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px rgba(212, 175, 55, 0.7);
+}
+
+#back-to-top:focus-visible {
+    outline: 3px solid #fff;
+    outline-offset: 4px;
+}
+
+@media (max-width: 600px) {
+    #back-to-top {
+        bottom: 20px;
+        right: 20px;
+        width: 48px;
+        height: 48px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    #back-to-top {
+        transition: none;
+    }
+}
+
+/* =========================================
+   LESSON 22 - STEP 115
+   BACK TO TOP VISIBILITY
+========================================= */
+
+#back-to-top {
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+}
+
+#back-to-top.show {
+    opacity: 1;
+    visibility: visible;
+    pointer-events: auto;
+}
+
+/* =========================================
+   LESSON 22 - STEP 117
+   SMOOTH BACK TO TOP ANIMATION
+========================================= */
+
+#back-to-top {
+    transform: translateY(15px);
+}
+
+#back-to-top.show {
+    transform: translateY(0);
+}
+
+#back-to-top.show:hover {
+    transform: translateY(-5px);
+}
+
+@media (prefers-reduced-motion: reduce) {
+    #back-to-top {
+        transition: none;
+    }
+}
+
+/* =========================================
+   LESSON 22 - STEP 118
+   RESPONSIVE BACK TO TOP BUTTON
+========================================= */
+
+@media (max-width: 768px) {
+
+    #back-to-top {
+        width: 48px;
+        height: 48px;
+
+        bottom: 20px;
+        right: 20px;
+
+        font-size: 23px;
+    }
+
+}
+
+@media (max-width: 400px) {
+
+    #back-to-top {
+        width: 44px;
+        height: 44px;
+
+        bottom: 15px;
+        right: 15px;
+
+        font-size: 21px;
+    }
+
+}
+
+/* =========================================
+   LESSON 22 - STEP 119
+   LUXURY GOLD GLOW EFFECT
+========================================= */
+
+#back-to-top.show:hover {
+    transform: translateY(-5px);
+
+    box-shadow:
+        0 0 10px rgba(212, 175, 55, 0.6),
+        0 0 20px rgba(212, 175, 55, 0.5),
+        0 0 35px rgba(212, 175, 55, 0.3);
+
+    border-color: #ffe59a;
+}
+
+#back-to-top:active {
+    transform: translateY(-2px);
+    box-shadow: 0 0 15px rgba(212, 175, 55, 0.8);
+}
+
+@media (prefers-reduced-motion: reduce) {
+    #back-to-top.show:hover,
+    #back-to-top:active {
+        transform: none;
+    }
+}
+
+/* =========================================
+   LESSON 22 - STEP 120
+   GENTLE GOLD PULSE ANIMATION
+========================================= */
+
+@keyframes royalGoldPulse {
+    0%, 100% {
+        box-shadow:
+            0 0 8px rgba(212, 175, 55, 0.3);
+    }
+
+    50% {
+        box-shadow:
+            0 0 18px rgba(212, 175, 55, 0.6),
+            0 0 28px rgba(212, 175, 55, 0.2);
+    }
+}
+
+/* Pulse only when visible and not hovered */
+#back-to-top.show:not(:hover) {
+    animation: royalGoldPulse 3s ease-in-out infinite;
+}
+
+/* Stop animation when hovering */
+#back-to-top.show:hover {
+    animation: none;
+}
+
+/* Respect reduced-motion preferences */
+@media (prefers-reduced-motion: reduce) {
+    #back-to-top {
+        animation: none !important;
+    }
+}
+
+/* =========================================
+   LESSON 23 - STEP 125
+   LUXURY BLACK & GOLD FOOTER
+========================================= */
+
+.footer {
+    background: linear-gradient(
+        135deg,
+        #080808,
+        #181818,
+        #080808
+    );
+
+    color: #ffffff;
+    text-align: center;
+
+    padding: 60px 20px 25px;
+
+    border-top: 2px solid #d4af37;
+}
+
+/* Restaurant Name */
+.footer h2 {
+    color: #d4af37;
+
+    font-size: 32px;
+    letter-spacing: 4px;
+    margin-bottom: 15px;
+}
+
+/* Description */
+.footer > p {
+    color: #cccccc;
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+/* Navigation Links */
+.footer-links {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 30px;
+
+    margin: 30px 0;
+}
+
+.footer-links a {
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 15px;
+    letter-spacing: 1px;
+
+    transition: color 0.3s ease;
+}
+
+/* Gold Hover Effect */
+.footer-links a:hover {
+    color: #d4af37;
+}
+
+/* Divider */
+.footer hr {
+    border: none;
+    height: 1px;
+
+    background: linear-gradient(
+        to right,
+        transparent,
+        #d4af37,
+        transparent
+    );
+
+    margin: 30px auto;
+    max-width: 900px;
+}
+
+/* Copyright */
+.footer .copyright {
+    color: #999999;
+    font-size: 13px;
+    letter-spacing: 1px;
+}
+
+/* Mobile Responsive */
+@media (max-width: 600px) {
+
+    .footer {
+        padding: 45px 15px 20px;
+    }
+
+    .footer h2 {
+        font-size: 24px;
+        letter-spacing: 2px;
+    }
+
+    .footer-links {
+        gap: 15px;
+    }
+
+    .footer-links a {
+        font-size: 14px;
+    }
+}
+
+/* =========================================
+   LESSON 23 - STEP 126
+   FOOTER GOLD UNDERLINE ANIMATION
+========================================= */
+
+.footer-links a {
+    position: relative;
+    display: inline-block;
+    padding-bottom: 6px;
+}
+
+/* Hidden gold underline */
+.footer-links a::after {
+    content: "";
+    position: absolute;
+
+    left: 0;
+    bottom: 0;
+
+    width: 100%;
+    height: 2px;
+
+    background: #d4af37;
+
+    transform: scaleX(0);
+    transform-origin: center;
+
+    transition: transform 0.3s ease;
+}
+
+/* Show underline on hover or keyboard focus */
+.footer-links a:hover::after,
+.footer-links a:focus-visible::after {
+    transform: scaleX(1);
+}
+
+.footer-links a:focus-visible {
+    color: #d4af37;
+    outline: 2px solid #d4af37;
+    outline-offset: 5px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .footer-links a::after {
+        transition: none;
+    }
+}
+
+/* =========================================
+   LESSON 23 - STEP 127
+   LUXURY FOOTER CROWN
+========================================= */
+
+.footer-crown {
+    color: #d4af37;
+    font-size: 45px;
+    text-align: center;
+    margin-bottom: 12px;
+
+    text-shadow: 0 0 15px rgba(212, 175, 55, 0.5);
+    transition: transform 0.3s ease;
+}
+
+.footer-crown:hover {
+    transform: scale(1.15);
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .footer-crown {
+        transition: none;
+    }
+}
+
+/* =========================================
+   LESSON 23 - STEP 128
+   LUXURY GOLD DIVIDER
+========================================= */
+
+.footer-gold-divider {
+    width: 110px;
+    height: 3px;
+
+    margin: 0 auto 25px;
+
+    background: linear-gradient(
+        90deg,
+        #806020,
+        #f5d77a,
+        #806020
+    );
+
+    border-radius: 10px;
+
+    box-shadow: 0 0 12px rgba(212, 175, 55, 0.5);
+}
+
+/* =========================================
+   LESSON 23 - STEP 130
+   LUXURY GOLD SOCIAL MEDIA BUTTONS
+========================================= */
+
+.footer-social {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 18px;
+    margin: 25px 0;
+}
+
+.footer-social a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 50px;
+    height: 50px;
+
+    background: #1b1b1b;
+    color: #d4af37;
+
+    border: 1px solid #d4af37;
+    border-radius: 50%;
+
+    font-size: 14px;
+    font-weight: bold;
+    text-decoration: none;
+
+    box-shadow: 0 0 8px rgba(212, 175, 55, 0.15);
+
+    transition:
+        background 0.3s ease,
+        color 0.3s ease,
+        transform 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+/* Gold hover effect */
+.footer-social a:hover {
+    background: #d4af37;
+    color: #111111;
+
+    transform: translateY(-5px);
+
+    box-shadow:
+        0 0 15px rgba(212, 175, 55, 0.6),
+        0 0 25px rgba(212, 175, 55, 0.3);
+}
+
+/* Keyboard accessibility */
+.footer-social a:focus-visible {
+    outline: 3px solid #f5d77a;
+    outline-offset: 4px;
+}
+
+/* Mobile screens */
+@media (max-width: 600px) {
+    .footer-social a {
+        width: 44px;
+        height: 44px;
+        font-size: 12px;
+    }
+}
+
+/* Reduced motion */
+@media (prefers-reduced-motion: reduce) {
+    .footer-social a {
+        transition: none;
+    }
+
+    .footer-social a:hover {
+        transform: none;
+    }
+}
+
+/* LESSON 23 - STEP 131 */
+/* SOCIAL MEDIA ICON STYLING */
+
+.footer-social a i {
+    font-size: 21px;
+    line-height: 1;
+}
+
+@media (max-width: 600px) {
+    .footer-social a i {
+        font-size: 19px;
+    }
+}
+
+/* =========================================
+   LESSON 23 - STEP 132
+   FOOTER FOLLOW US HEADING
+========================================= */
+
+.footer-social-title {
+    color: #d4af37;
+    text-align: center;
+
+    font-size: 18px;
+    font-weight: 600;
+    letter-spacing: 3px;
+
+    margin-top: 30px;
+    margin-bottom: 15px;
+
+    text-transform: uppercase;
+    text-shadow: 0 0 10px rgba(212, 175, 55, 0.25);
+}
+
+.footer-social {
+    margin-top: 15px;
+}
+
+/* =========================================
+   LESSON 23 - STEP 133
+   GOLD LINES AROUND FOLLOW US
+========================================= */
+
+.footer-social-title {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+}
+
+/* Decorative gold lines */
+.footer-social-title::before,
+.footer-social-title::after {
+    content: "";
+
+    display: block;
+    width: 55px;
+    height: 1px;
+
+    background: linear-gradient(
+        90deg,
+        transparent,
+        #d4af37
+    );
+}
+
+/* Reverse the right line */
+.footer-social-title::after {
+    background: linear-gradient(
+        90deg,
+        #d4af37,
+        transparent
+    );
+}
+
+/* Mobile responsive */
+@media (max-width: 600px) {
+    .footer-social-title::before,
+    .footer-social-title::after {
+        width: 35px;
+    }
+}
+
+/* =========================================
+   LESSON 23 - STEP 134
+   FOLLOW US GOLD GLOW
+========================================= */
+
+.footer-social-title {
+    text-shadow:
+        0 0 5px rgba(212, 175, 55, 0.4),
+        0 0 12px rgba(212, 175, 55, 0.3),
+        0 0 20px rgba(212, 175, 55, 0.15);
+}
+
+/* Soft glow on decorative lines */
+.footer-social-title::before,
+.footer-social-title::after {
+    box-shadow: 0 0 8px rgba(212, 175, 55, 0.4);
+}
+
+/* =========================================
+   LESSON 23 - STEP 135
+   LUXURY FOOTER CONTACT SECTION
+========================================= */
+
+.footer-contact {
+    text-align: center;
+    margin: 35px auto 25px;
+}
+
+.footer-contact h3 {
+    color: #d4af37;
+    font-size: 19px;
+    letter-spacing: 3px;
+    margin-bottom: 20px;
+    text-shadow: 0 0 10px rgba(212, 175, 55, 0.25);
+}
+
+.footer-contact p {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+
+    color: #cccccc;
+    font-size: 15px;
+    margin: 12px 0;
+}
+
+.footer-contact i {
+    color: #d4af37;
+    font-size: 18px;
+    width: 22px;
+}
+
+@media (max-width: 600px) {
+    .footer-contact p {
+        font-size: 13px;
+    }
+}
+
+/* =========================================
+   LESSON 23 - STEP 136
+   CONTACT INFORMATION HOVER EFFECTS
+========================================= */
+
+/* Smooth transitions */
+.footer-contact p {
+    transition:
+        color 0.3s ease,
+        transform 0.3s ease;
+}
+
+/* Text hover effect */
+.footer-contact p:hover {
+    color: #f5d77a;
+    transform: translateY(-3px);
+}
+
+/* Icon animation */
+.footer-contact i {
+    transition:
+        color 0.3s ease,
+        transform 0.3s ease,
+        text-shadow 0.3s ease;
+}
+
+/* Golden icon glow */
+.footer-contact p:hover i {
+    color: #ffd700;
+    transform: scale(1.15);
+
+    text-shadow:
+        0 0 8px rgba(255, 215, 0, 0.6),
+        0 0 15px rgba(255, 215, 0, 0.3);
+}
+
+/* Accessibility: reduce animation */
+@media (prefers-reduced-motion: reduce) {
+    .footer-contact p,
+    .footer-contact i {
+        transition: none;
+    }
+
+    .footer-contact p:hover,
+    .footer-contact p:hover i {
+        transform: none;
+    }
+}
+
+/* =========================================
+   LESSON 23 - STEP 137
+   CLICKABLE CONTACT LINKS
+========================================= */
+
+.footer-contact a {
+    color: #cccccc;
+    text-decoration: none;
+
+    transition:
+        color 0.3s ease,
+        text-shadow 0.3s ease;
+}
+
+/* Golden hover effect */
+.footer-contact a:hover {
+    color: #ffd700;
+
+    text-shadow:
+        0 0 8px rgba(255, 215, 0, 0.4);
+}
+
+/* Keyboard accessibility */
+.footer-contact a:focus-visible {
+    color: #ffd700;
+    outline: 2px solid #d4af37;
+    outline-offset: 4px;
+    border-radius: 3px;
+}
+
+/* Reduced motion */
+@media (prefers-reduced-motion: reduce) {
+    .footer-contact a {
+        transition: none;
+    }
+}
+
+/* =========================================
+   LESSON 23 - STEP 139
+   LUXURY RESTAURANT OPENING HOURS
+========================================= */
+
+.footer-hours {
+    max-width: 400px;
+    margin: 35px auto;
+    padding: 20px;
+    text-align: center;
+}
+
+.footer-hours h3 {
+    color: #d4af37;
+    font-size: 19px;
+    letter-spacing: 2px;
+    margin-bottom: 25px;
+}
+
+.footer-hours h3 i {
+    margin-right: 8px;
+}
+
+.footer-hours-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+
+    padding: 13px 0;
+    border-bottom: 1px solid rgba(212, 175, 55, 0.2);
+
+    color: #cccccc;
+    font-size: 14px;
+}
+
+.footer-hours-row span:last-child {
+    color: #f5d77a;
+    text-align: right;
+}
+
+.footer-hours-row:last-child {
+    border-bottom: none;
+}
+
+/* Mobile responsive */
+@media (max-width: 480px) {
+    .footer-hours {
+        padding: 15px 10px;
+    }
+
+    .footer-hours-row {
+        font-size: 12px;
+        gap: 10px;
+    }
+}
+
+/* =========================================
+   LESSON 23 - STEP 140
+   OPENING HOURS GOLD HOVER EFFECT
+========================================= */
+
+/* Smooth animation for each row */
+.footer-hours-row {
+    border-radius: 6px;
+
+    transition:
+        background-color 0.3s ease,
+        transform 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+/* Golden background on hover */
+.footer-hours-row:hover {
+    background-color: rgba(212, 175, 55, 0.08);
+
+    transform: translateX(5px);
+
+    box-shadow:
+        0 0 12px rgba(212, 175, 55, 0.12);
+}
+
+/* Smooth text color change */
+.footer-hours-row span {
+    transition: color 0.3s ease;
+}
+
+/* Highlight day */
+.footer-hours-row:hover span:first-child {
+    color: #f5d77a;
+}
+
+/* Highlight opening time */
+.footer-hours-row:hover span:last-child {
+    color: #ffd700;
+}
+
+/* Accessibility: reduced motion */
+@media (prefers-reduced-motion: reduce) {
+    .footer-hours-row,
+    .footer-hours-row span {
+        transition: none;
+    }
+
+    .footer-hours-row:hover {
+        transform: none;
+    }
+}
+
+/* =========================================
+   LESSON 23 - STEP 141
+   LUXURY FOOTER SECTION DIVIDERS
+========================================= */
+
+/* Gold divider after Contact Us */
+.footer-contact::after {
+    content: "";
+    display: block;
+
+    width: 75%;
+    max-width: 350px;
+    height: 1px;
+
+    margin: 35px auto 0;
+
+    background: linear-gradient(
+        90deg,
+        transparent,
+        #d4af37,
+        transparent
+    );
+
+    box-shadow: 0 0 8px rgba(212, 175, 55, 0.3);
+}
+
+/* Gold divider after Opening Hours */
+.footer-hours::after {
+    content: "";
+    display: block;
+
+    width: 75%;
+    max-width: 350px;
+    height: 1px;
+
+    margin: 35px auto 0;
+
+    background: linear-gradient(
+        90deg,
+        transparent,
+        #d4af37,
+        transparent
+    );
+
+    box-shadow: 0 0 8px rgba(212, 175, 55, 0.3);
+}
+
+/* =========================================
+   LESSON 23 - STEP 142
+   LUXURY FOOTER ENTRANCE ANIMATION
+========================================= */
+
+/* Footer before animation */
+.footer.footer-reveal-ready {
+    opacity: 0;
+    transform: translateY(35px);
+}
+
+/* Footer after entering the screen */
+.footer.footer-reveal-visible {
+    opacity: 1;
+    transform: translateY(0);
+
+    transition:
+        opacity 0.9s ease,
+        transform 0.9s ease;
+}
+
+/* Accessibility: reduced motion */
+@media (prefers-reduced-motion: reduce) {
+    .footer.footer-reveal-ready,
+    .footer.footer-reveal-visible {
+        opacity: 1;
+        transform: none;
+        transition: none;
+    }
+}
+
+/* =========================================
+   LESSON 23 - STEP 143
+   LUXURY COPYRIGHT SECTION
+========================================= */
+
+.footer-bottom {
+    text-align: center;
+    margin-top: 40px;
+    padding-top: 30px;
+
+    border-top: 1px solid rgba(212, 175, 55, 0.35);
+}
+
+.footer-bottom .copyright {
+    color: #cccccc;
+    font-size: 14px;
+    letter-spacing: 1px;
+    margin: 0 0 10px;
+}
+
+.footer-bottom .copyright span {
+    color: #d4af37;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.footer-rights {
+    color: #999999;
+    font-size: 13px;
+    margin: 8px 0;
+}
+
+.footer-crafted {
+    color: #aaaaaa;
+    font-size: 12px;
+    letter-spacing: 1px;
+    margin-top: 15px;
+}
+
+.footer-crafted i {
+    color: #d4af37;
+    margin: 0 5px;
+    text-shadow: 0 0 8px rgba(212, 175, 55, 0.5);
+}
+
+@media (max-width: 600px) {
+    .footer-bottom .copyright {
+        font-size: 12px;
+    }
+
+    .footer-rights,
+    .footer-crafted {
+        font-size: 11px;
+    }
+}
+
+/* =========================================
+   LESSON 23 - STEP 144
+   FINAL FOOTER RESPONSIVE DESIGN
+========================================= */
+
+.footer {
+    box-sizing: border-box;
+    width: 100%;
+}
+
+.footer,
+.footer * {
+    box-sizing: border-box;
+}
+
+/* Tablet screens */
+@media (max-width: 768px) {
+
+    .footer {
+        padding: 45px 20px;
+    }
+
+    .footer-links {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .footer-contact,
+    .footer-hours {
+        width: 100%;
+        max-width: 400px;
+    }
+
+}
+
+/* Mobile screens */
+@media (max-width: 480px) {
+
+    .footer {
+        padding: 35px 15px;
+    }
+
+    .footer h2 {
+        font-size: 24px;
+        letter-spacing: 2px;
+    }
+
+    .footer-links {
+        gap: 12px;
+    }
+
+    .footer-contact p {
+        flex-wrap: wrap;
+        overflow-wrap: anywhere;
+    }
+
+    .footer-hours-row {
+        flex-wrap: wrap;
+        justify-content: center;
+        text-align: center;
+    }
+
+    .footer-hours-row span:last-child {
+        text-align: center;
+    }
+
+    .footer-social {
+        gap: 12px;
+    }
+
+    .footer-bottom {
+        padding-top: 25px;
+    }
+
+}
+
+/* =========================================
+   MONTHLY SPENDING - LUXURY DESIGN
+   ========================================= */
+
+.monthly-spending-change {
+    background: linear-gradient(145deg, #1b1b1b, #252525);
+    border: 1px solid rgba(212, 175, 55, 0.35);
+    border-radius: 18px;
+    padding: 30px;
+    margin: 30px 0;
+    color: #f5f5f5;
+    box-sizing: border-box;
+}
+
+.monthly-progress-section {
+    background: #202020;
+    border: 1px solid rgba(212, 175, 55, 0.45);
+    border-radius: 14px;
+    padding: 25px;
+    margin-bottom: 28px;
+}
+
+.monthly-progress-section h3 {
+    color: #d4af37;
+    text-align: center;
+    font-size: 24px;
+    margin: 0 0 28px;
+}
+
+.monthly-progress-item {
+    margin-bottom: 25px;
+}
+
+.monthly-progress-item:last-child {
+    margin-bottom: 0;
+}
+
+.monthly-progress-label {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 12px;
+    font-size: 16px;
+    font-weight: 600;
+}
+
+#current-progress-amount {
+    color: #d4af37;
+}
+
+#previous-progress-amount {
+    color: #c5c5c5;
+}
+
+.monthly-progress-track {
+    width: 100%;
+    height: 12px;
+    background: #414141;
+    border-radius: 999px;
+    overflow: hidden;
+}
+
+.monthly-progress-fill {
+    height: 100%;
+    width: 0;
+    border-radius: 999px;
+    transition: width 0.7s ease;
+}
+
+.current-progress {
+    background: linear-gradient(90deg, #a87900, #d4af37);
+}
+
+.previous-progress {
+    background: #888888;
+}
+
+.monthly-spending-change > h4 {
+    color: #f5f5f5;
+    text-align: center;
+    font-size: 20px;
+    margin: 0 0 12px;
+}
+
+#monthly-spending-percentage {
+    color: #d4af37;
+    text-align: center;
+    font-size: 38px;
+    font-weight: 700;
+    margin: 0 0 10px;
+}
+
+#monthly-spending-message {
+    display: block;
+    color: #c5c5c5;
+    text-align: center;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+/* MOBILE RESPONSIVENESS */
+
+@media (max-width: 600px) {
+    .monthly-spending-change {
+        padding: 18px;
+        margin: 20px 0;
+    }
+
+    .monthly-progress-section {
+        padding: 18px;
+    }
+
+    .monthly-progress-section h3 {
+        font-size: 19px;
+    }
+
+    .monthly-progress-label {
+        font-size: 14px;
+    }
+
+    #monthly-spending-percentage {
+        font-size: 30px;
+    }
+}
+
+/* =========================================
+   MY SPENDING OVERVIEW - LUXURY DESIGN
+   ========================================= */
+
+.spending-chart-description {
+    color: #c5c5c5;
+    text-align: center;
+    font-size: 15px;
+    line-height: 1.7;
+    margin: 10px 0 25px;
+}
+
+.spending-chart-container {
+    position: relative;
+    width: 100%;
+    max-width: 900px;
+    min-height: 320px;
+    margin: 25px auto;
+    padding: 25px;
+    background: linear-gradient(145deg, #1b1b1b, #252525);
+    border: 1px solid rgba(212, 175, 55, 0.4);
+    border-radius: 18px;
+    box-sizing: border-box;
+    overflow: hidden;
+}
+
+#spending-chart {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+}
+
+#spending-chart-empty {
+    color: #bdbdbd;
+    text-align: center;
+    font-size: 14px;
+    margin: 15px 0;
+}
+
+/* MOBILE RESPONSIVENESS */
+
+@media (max-width: 600px) {
+    .spending-chart-container {
+        padding: 15px;
+        min-height: 240px;
+        margin: 20px auto;
+    }
+
+    .spending-chart-description {
+        font-size: 14px;
+    }
+}
+
+/* =====================================
+   RESERVATION DROPDOWN READABILITY FIX
+   ===================================== */
+
+select option {
+    background-color: #222222;
+    color: #ffffff;
+}
+
+select option:checked {
+    background-color: #d4af37;
+    color: #111111;
+}
+
+/* ==========================================
+   THE ROYAL PLATE - LUXURY SHOPPING CART
+   ========================================== */
+
+.shopping-cart-section {
+    width: min(90%, 900px);
+    margin: 35px auto;
+    padding: 35px;
+    background: linear-gradient(145deg, #1b1b1b, #252525);
+    border: 1px solid rgba(212, 175, 55, 0.5);
+    border-radius: 18px;
+    box-sizing: border-box;
+    color: #f5f5f5;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+.shopping-cart-section h2 {
+    color: #d4af37;
+    text-align: center;
+    font-size: 28px;
+    margin: 0 0 25px;
+}
+
+.shopping-cart-section #cart-items {
+    padding: 20px;
+    background: #202020;
+    border: 1px solid #444;
+    border-radius: 12px;
+    margin-bottom: 25px;
+    overflow-wrap: anywhere;
+}
+
+.shopping-cart-section #cart-items p {
+    color: #c5c5c5;
+    text-align: center;
+}
+
+.shopping-cart-section #cart-total {
+    color: #d4af37;
+    font-size: 25px;
+    text-align: right;
+    margin: 20px 0;
+}
+
+.shopping-cart-section #clear-cart-btn {
+    display: block;
+    margin-left: auto;
+    padding: 12px 25px;
+    background: linear-gradient(135deg, #b8860b, #d4af37);
+    color: #111;
+    border: none;
+    border-radius: 8px;
+    font-size: 15px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: transform 0.2s ease, filter 0.2s ease;
+}
+
+.shopping-cart-section #clear-cart-btn:hover {
+    transform: translateY(-2px);
+    filter: brightness(1.1);
+}
+
+.shopping-cart-section #clear-cart-btn:focus-visible {
+    outline: 3px solid #fff;
+    outline-offset: 3px;
+}
+
+/* MOBILE RESPONSIVENESS */
+
+@media (max-width: 600px) {
+    .shopping-cart-section {
+        width: 94%;
+        padding: 20px;
+        margin: 20px auto;
+    }
+
+    .shopping-cart-section h2 {
+        font-size: 23px;
+    }
+
+    .shopping-cart-section #cart-total {
+        font-size: 21px;
+    }
+}

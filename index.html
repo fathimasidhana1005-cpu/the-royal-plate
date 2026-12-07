@@ -1,0 +1,2218 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<!-- Lesson 24: Preload homepage hero image -->
+<link
+    rel="preload"
+    as="image"
+    href="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=1600"
+    fetchpriority="high"
+>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>The Royal Plate | Fine Dining</title>
+
+    <!-- Connect CSS file -->
+    <link rel="stylesheet" href="style.css">
+
+<!-- FONT AWESOME ICON LIBRARY -->
+
+<!-- FONT AWESOME ICON LIBRARY - NON-BLOCKING LOAD -->
+<link
+    rel="preload"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    as="style"
+    onload="this.onload=null;this.rel='stylesheet'"
+>
+
+<noscript>
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    >
+</noscript>
+
+
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E🍽️%3C/text%3E%3C/svg%3E">
+
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+    <header>
+        <nav class="navbar">
+
+            <h1 class="logo">THE ROYAL PLATE</h1>
+
+            <ul class="nav-links">
+
+<li>
+    <a href="#shopping-cart" class="cart-nav-link">
+        🛒 Cart
+        <span id="cart-count">0</span>
+    </a>
+</li>
+
+                <li><a href="#home">Home</a></li>
+                <li><a href="#menu">Our Menu</a></li>
+
+<!-- LESSON 24 - STEP 146J.1 -->
+<a href="#reservation-section">Book A Table</a>
+
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <a href="#menu" class="nav-button">Explore Menu</a>
+
+<!-- STEP 25 - DARK/LIGHT MODE BUTTON -->
+
+<button id="theme-toggle" class="theme-toggle" type="button">
+    🌙 Dark Mode
+</button>
+
+
+
+        </nav>
+    </header>
+
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+
+        <div class="hero-content">
+
+            <p class="subtitle">WELCOME TO THE ROYAL PLATE</p>
+
+            <h2>Experience The Art Of Fine Dining</h2>
+
+            <p class="description">
+                Discover extraordinary flavours,
+                elegant dishes and unforgettable moments.
+            </p>
+
+            <a href="#menu" class="hero-button">
+                Discover Our Menu
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- Menu Section -->
+    
+<!-- MENU SECTION -->
+
+<section class="menu-section" id="menu">
+
+    <div class="menu-heading">
+        <p class="menu-subtitle">DISCOVER OUR TASTE</p>
+
+        <h2>Our Signature Menu</h2>
+
+        <p>
+            Experience delicious food prepared
+            by our professional chefs.
+        </p>
+    </div>
+
+
+    <!-- STARTERS -->
+
+    <h3 class="category-title">Starters</h3>
+
+
+    <div class="menu-container">
+
+        <div class="food-card">
+
+            <img src="https://images.unsplash.com/photo-1547592180-85f173990554?w=500" alt="Fresh salad">
+
+            <div class="food-info">
+                <h3>Royal Garden Salad</h3>
+
+                <p>Fresh vegetables with special house dressing.</p>
+
+                <h4>Rs. 1,200</h4>
+            </div>
+
+        </div>
+
+
+        <div class="food-card">
+
+            <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=500" alt="Italian pizza">
+
+            <div class="food-info">
+                <h3>Cheese Bruschetta</h3>
+
+                <p>Toasted bread with tomato and melted cheese.</p>
+
+                <h4>Rs. 1,450</h4>
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- MAIN COURSES -->
+
+    <h3 class="category-title">Main Courses</h3>
+
+    <div class="menu-container">
+
+        <div class="food-card">
+
+            <img src="https://images.unsplash.com/photo-1546833999-b9f581a1996d?w=500" alt="Steak">
+
+            <div class="food-info">
+                <h3>Premium Beef Steak</h3>
+
+                <p>Grilled steak served with premium sauce.</p>
+
+                <h4>Rs. 4,500</h4>
+            </div>
+
+        </div>
+
+
+        <div class="food-card">
+
+            <img src="https://images.unsplash.com/photo-1473093295043-cdd812d0e601?w=500" alt="Pasta">
+
+            <div class="food-info">
+                <h3>Italian Creamy Pasta</h3>
+
+                <p>Delicious creamy pasta with herbs.</p>
+
+                <h4>Rs. 2,800</h4>
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- DESSERTS -->
+
+    <h3 class="category-title">Desserts</h3>
+
+    <div class="menu-container">
+
+        <div class="food-card">
+
+            <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=500" alt="Chocolate cake">
+
+            <div class="food-info">
+                <h3>Chocolate Royal Cake</h3>
+
+                <p>Rich chocolate cake with smooth cream.</p>
+
+                <h4>Rs. 1,250</h4>
+            </div>
+
+        </div>
+
+
+        <div class="food-card">
+
+            <img src="https://images.unsplash.com/photo-1488477181946-6428a0291777?w=500" alt="Dessert">
+
+            <div class="food-info">
+                <h3>Classic Fruit Dessert</h3>
+
+                <p>Fresh seasonal fruits with creamy topping.</p>
+
+                <h4>Rs. 950</h4>
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- DRINKS -->
+
+    <h3 class="category-title">Drinks</h3>
+
+    <div class="menu-container">
+
+        <div class="food-card">
+
+            <img src="https://images.unsplash.com/photo-1544145945-f90425340c7e?w=500" alt="Fresh drink">
+
+            <div class="food-info">
+                <h3>Royal Fresh Mocktail</h3>
+
+                <p>Refreshing tropical fruit mocktail.</p>
+
+                <h4>Rs. 850</h4>
+            </div>
+
+        </div>
+
+
+        <div class="food-card">
+
+            <img src="https://images.unsplash.com/photo-1511920170033-f8396924c348?w=500" alt="Coffee">
+
+            <div class="food-info">
+                <h3>Premium Cappuccino</h3>
+
+                <p>Freshly brewed coffee with creamy milk.</p>
+
+                <h4>Rs. 750</h4>
+            </div>
+
+        </div>
+         <div class="food-card">
+
+            
+<img src="images/watermelon.jpg" alt="Fresh watermelon juice">
+
+
+            <div class="food-info">
+                <h3>Watermelon</h3>
+
+                <p>Refreshing tropical fruit mocktail.</p>
+
+                <h4>Rs. 850</h4>
+            </div>
+
+        </div>
+    </div>
+
+</section>
+
+<!-- ABOUT SECTION -->
+
+<section class="about-section" id="about">
+
+    <div class="about-image">
+        <img
+        src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=900"
+        alt="Luxury restaurant dining">
+    </div>
+
+    <div class="about-content">
+
+        <p class="about-subtitle">OUR STORY</p>
+
+        <h2>Where Taste Meets Elegance</h2>
+
+        <p>
+            Welcome to The Royal Plate, where every meal
+            is a special experience.
+
+            Our chefs combine fresh ingredients,
+            creativity and passion to create
+            unforgettable dishes.
+        </p>
+
+        <p>
+            We believe that great food brings people
+            together. Enjoy beautiful flavours,
+            excellent service and a warm atmosphere.
+        </p>
+
+        <a href="#contact" class="about-button">
+            Contact Us
+        </a>
+
+    </div>
+
+</section>
+
+<!-- CONTACT SECTION -->
+
+<section class="contact-section" id="contact">
+
+    <div class="contact-heading">
+
+        <p>GET IN TOUCH</p>
+
+        <h2>Contact The Royal Plate</h2>
+
+        <p>We would love to hear from you.</p>
+
+    </div>
+
+    <div class="contact-container">
+
+        <div class="contact-box">
+
+            <h3>Our Location</h3>
+
+            <p>Colombo, Sri Lanka</p>
+
+        </div>
+
+        <div class="contact-box">
+
+            <h3>Phone Number</h3>
+
+            <p>+94 77 123 4567</p>
+
+        </div>
+
+        <div class="contact-box">
+
+            <h3>Email Address</h3>
+
+            <p>info@royalplate.com</p>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- RESERVATION SECTION -->
+
+
+<section class="js-practice">
+
+    <h2>Today's Special</h2>
+
+    <p id="special-food">
+        Chicken Pizza - Rs. 2500
+    </p>
+
+    <button id="special-button">
+        Show Special Offer
+    </button>
+
+</section>
+<section class="food-list-section">
+
+    <h2>Our Food Collection</h2>
+
+    <button id="show-foods">
+        Show All Foods
+    </button>
+
+    <ul id="food-list"></ul>
+
+</section>
+<section class="dynamic-menu">
+
+    <h2>Our Special Menu</h2>
+
+<!-- FOOD SEARCH AND FILTER -->
+
+<div class="menu-controls">
+
+    <input
+        type="text"
+        id="food-search"
+        placeholder="Search for delicious food..."
+    >
+
+    <select id="category-filter">
+        <option value="All">All Categories</option>
+        <option value="Main Course">Main Course</option>
+        <option value="Fast Food">Fast Food</option>
+        <option value="Dessert">Dessert</option>
+    </select>
+
+</div>
+
+    <div id="dynamic-food-list"></div>
+
+</section>
+<section class="shopping-cart-section">
+
+    <h2>Your Shopping Cart 🛒</h2>
+
+    <div id="cart-items">
+        <p>Your cart is empty.</p>
+    </div>
+
+    <h3 id="cart-total">
+        Total: Rs. 0
+    </h3>
+<button id="clear-cart-btn">
+    Clear Cart
+</button>
+</section>
+
+<section class="checkout-section">
+
+    <h2>Customer Checkout</h2>
+    <p>Complete your details to place an order.</p>
+
+    <form id="checkout-form">
+
+        <label for="customer-name">Full Name</label>
+        <input type="text" id="customer-name"
+               placeholder="Enter your full name" required>
+
+        <label for="customer-email">Email Address</label>
+        <input type="email" id="customer-email"
+               placeholder="Enter your email" required>
+
+        <label for="customer-phone">Phone Number</label>
+        <input type="tel" id="customer-phone"
+               placeholder="Enter your phone number" required>
+
+        <label for="customer-address">Delivery Address</label>
+        <textarea id="customer-address"
+                  placeholder="Enter your address"
+                  required></textarea>
+
+        <label for="customer-city">City</label>
+        <input type="text" id="customer-city"
+               placeholder="Enter your city" required>
+
+        <label for="payment-method">Payment Method</label>
+        <select id="payment-method" required>
+            <option value="">Select payment method</option>
+            <option value="Cash on Delivery">Cash on Delivery</option>
+            <option value="Bank Transfer">Bank Transfer</option>
+        </select>
+
+        <button type="submit" class="place-order-btn">
+            Place Order
+        </button>
+
+    </form>
+
+</section>
+
+<!-- ORDER RECEIPT SECTION -->
+
+<section id="receipt-section" class="receipt-section" style="display: none;">
+
+    <h2>Order Confirmation</h2>
+
+    <div id="receipt-content"></div>
+
+    <button id="print-receipt-btn" type="button">
+        Print Receipt
+    </button>
+
+</section>
+
+
+<!-- STEP 27 - ORDER TRACKING -->
+
+<section class="order-tracking-section" id="order-tracking">
+
+    <h2>Track Your Order 📦</h2>
+
+    <p>Check the current status of your food order.</p>
+
+    <div class="tracking-search">
+
+        <input
+            type="text"
+            id="tracking-order-id"
+            placeholder="Enter your Order ID (TRP-...)"
+        >
+
+        <button id="track-order-btn" type="button">
+            Track Order
+        </button>
+
+    </div>
+
+    <div id="tracking-result"></div>
+
+</section>
+
+<!-- STEP 27.4 - DEMO ORDER STATUS CONTROLLER -->
+
+<section class="status-admin-section">
+
+    <h2>Order Status Management</h2>
+
+    <p>Demo: Update the status of a saved order.</p>
+
+    <div class="status-admin-form">
+
+        <input
+            type="text"
+            id="admin-order-id"
+            placeholder="Enter Order ID"
+        >
+
+        <select id="admin-order-status">
+            <option value="1">Order Placed</option>
+            <option value="2">Preparing Food</option>
+            <option value="3">Out for Delivery</option>
+            <option value="4">Delivered</option>
+        </select>
+
+        <button id="update-order-status-btn" type="button">
+            Update Status
+        </button>
+
+    </div>
+
+    <p id="admin-status-message"></p>
+
+</section>
+
+
+
+<!-- STEP 27.8 - CUSTOMER ORDER DASHBOARD -->
+
+<section class="customer-dashboard" id="customer-dashboard">
+
+    <h2>My Orders 📦</h2>
+
+    <p>
+        View your previous orders and their current status.
+    </p>
+
+    <div class="dashboard-summary">
+
+        <div class="dashboard-stat">
+            <h3 id="dashboard-total-orders">0</h3>
+            <p>Total Orders</p>
+        </div>
+
+        <div class="dashboard-stat">
+            <h3 id="dashboard-active-orders">0</h3>
+            <p>Active Orders</p>
+        </div>
+
+        <div class="dashboard-stat">
+            <h3 id="dashboard-delivered-orders">0</h3>
+            <p>Delivered Orders</p>
+        </div>
+
+        <div class="dashboard-stat">
+            <h3 id="dashboard-cancelled-orders">0</h3>
+            <p>Cancelled Orders</p>
+        </div>
+
+    </div>
+
+    <h3>Order History</h3>
+
+<!-- STEP 27.8 - ORDER HISTORY FILTERS -->
+
+<!-- STEP 27.8.5 - ORDER SEARCH -->
+
+<div class="dashboard-search">
+
+    <input
+        type="search"
+        id="dashboard-order-search"
+        placeholder="Search by Order ID..."
+        aria-label="Search orders by Order ID"
+    >
+
+</div>
+
+<!-- STEP 27.8.8 - CUSTOMER ORDER SUMMARY -->
+
+<div class="dashboard-order-summary">
+
+    <h3>My Order Summary 📊</h3>
+
+    <div class="order-summary-grid">
+
+        <div class="order-summary-card">
+            <h4>Total Amount Spent</h4>
+            <p id="summary-total-spent">LKR 0</p>
+        </div>
+
+        <div class="order-summary-card">
+            <h4>Average Order Value</h4>
+            <p id="summary-average-order">LKR 0</p>
+        </div>
+
+    </div>
+
+<!-- STEP 27.8.9 - MOST ORDERED FOOD -->
+
+<div class="favorite-food-section">
+
+<!-- STEP 27.8.10 - TOP 3 FAVOURITE FOODS -->
+
+<div class="top-foods-section">
+
+    <h3>🏆 My Top 3 Favourite Foods</h3>
+
+    <div id="top-foods-list">
+
+        <p>No favourite foods yet.</p>
+
+    </div>
+
+</div>
+
+<!-- =====================================
+     STEP 27.8.11 - SPENDING CHART
+===================================== -->
+
+<div class="spending-chart-section">
+
+<!-- =====================================
+     STEP 27.8.12 - MONTHLY SPENDING
+===================================== -->
+
+<div class="monthly-spending-section">
+
+    <h3>📅 My Monthly Spending</h3>
+
+    <p class="monthly-spending-description">
+        Track your restaurant expenses month by month.
+    </p>
+
+    <div class="monthly-spending-grid">
+
+        <!-- Current Month -->
+        <div class="monthly-spending-card">
+
+            <h4>This Month</h4>
+
+            <p id="current-month-spending">
+                Rs. 0
+            </p>
+
+        </div>
+
+        <!-- Previous Month -->
+        <div class="monthly-spending-card">
+
+            <h4>Last Month</h4>
+
+            <p id="previous-month-spending">
+                Rs. 0
+            </p>
+
+        </div>
+
+    </div>
+
+<!-- =====================================
+     STEP 27.8.13 - SPENDING HISTORY
+===================================== -->
+
+<div class="spending-history-section">
+
+    <h3>📋 My Spending History</h3>
+
+    <p class="spending-history-description">
+        View your previous restaurant expenses.
+    </p>
+
+<!-- STEP 27.8.13.4 - SPENDING HISTORY SEARCH -->
+
+<div class="spending-history-search">
+
+    <input
+        type="text"
+        id="spending-history-search"
+        placeholder="🔍 Search by Order ID, date, amount or status..."
+        autocomplete="off"
+        aria-label="Search spending history"
+    >
+
+</div>
+
+<!-- =====================================
+     STEP 27.8.13.27 - DATE RANGE FILTER
+===================================== -->
+
+<div class="spending-history-date-filter">
+
+    <div class="history-date-field">
+
+        <label for="history-start-date">
+            📅 From Date
+        </label>
+
+        <input
+            type="date"
+            id="history-start-date"
+        >
+
+    </div>
+
+    <div class="history-date-field">
+
+        <label for="history-end-date">
+            📅 To Date
+        </label>
+
+        <input
+            type="date"
+            id="history-end-date"
+        >
+
+    </div>
+
+</div>
+
+<!-- =====================================
+     STEP 27.8.13.30 - QUICK DATE FILTERS
+===================================== -->
+
+<div class="spending-history-quick-dates">
+
+    <h4>📅 Quick Date Filters</h4>
+
+    <div class="quick-date-buttons">
+
+        <button
+            type="button"
+            class="quick-date-btn"
+            data-range="today">
+            Today
+        </button>
+
+        <button
+            type="button"
+            class="quick-date-btn"
+            data-range="7days">
+            Last 7 Days
+        </button>
+
+        <button
+            type="button"
+            class="quick-date-btn"
+            data-range="30days">
+            Last 30 Days
+        </button>
+
+        <button
+            type="button"
+            class="quick-date-btn"
+            data-range="month">
+            This Month
+        </button>
+
+    </div>
+
+</div>
+
+<!-- =====================================
+     STEP 27.8.13.33 - DATE SUMMARY
+===================================== -->
+
+<div class="spending-date-summary">
+
+    <h3>📊 Spending Summary</h3>
+
+    <div class="spending-date-summary-grid">
+
+        <!-- Total Spending -->
+
+        <div class="spending-date-summary-card">
+
+            <h4>💰 Total Spent</h4>
+
+            <p id="date-summary-total">
+                Rs. 0
+            </p>
+
+        </div>
+
+        <!-- Number of Orders -->
+
+        <div class="spending-date-summary-card">
+
+            <h4>🛍️ Total Orders</h4>
+
+            <p id="date-summary-orders">
+                0
+            </p>
+
+        </div>
+
+        <!-- Average Order Value -->
+
+        <div class="spending-date-summary-card">
+
+            <h4>📈 Average Order</h4>
+
+            <p id="date-summary-average">
+                Rs. 0
+            </p>
+
+        </div>
+
+    </div>
+
+</div>
+
+<!-- =====================================
+     STEP 27.8.13.36 - SPENDING COMPARISON
+===================================== -->
+
+<section class="spending-comparison-section">
+
+    <h3>📈 Spending Comparison</h3>
+
+    <p class="spending-comparison-description">
+        Compare your spending with the previous period.
+    </p>
+
+    <div class="spending-comparison-grid">
+
+        <!-- Current Period -->
+
+        <div class="spending-comparison-card">
+
+            <h4>📅 Selected Period</h4>
+
+            <p id="comparison-current-amount">
+                Rs. 0.00
+            </p>
+
+        </div>
+
+        <!-- Previous Period -->
+
+        <div class="spending-comparison-card">
+
+            <h4>⏮️ Previous Period</h4>
+
+            <p id="comparison-previous-amount">
+                Rs. 0.00
+            </p>
+
+        </div>
+
+        <!-- Percentage Change -->
+
+        <div class="spending-comparison-card">
+
+            <h4>📊 Spending Change</h4>
+
+            <p id="comparison-percentage">
+                0%
+            </p>
+
+        </div>
+
+    </div>
+
+    <!-- Comparison Message -->
+
+    <p id="spending-comparison-message"
+       aria-live="polite">
+
+        Select a date range to compare your spending.
+
+    </p>
+
+</section>
+
+<!-- =====================================
+     STEP 27.8.13.39 - COMPARISON CHART
+===================================== -->
+
+<section class="spending-comparison-chart-section">
+
+    <h3>📊 Spending Comparison Chart</h3>
+
+    <p class="comparison-chart-description">
+        Visualize your spending across two periods.
+    </p>
+
+    <div class="comparison-chart-container">
+
+<!-- Spending Comparison Chart Legend -->
+<div class="comparison-chart-legend">
+
+    <div class="comparison-legend-item">
+        <span class="comparison-legend-color gold"></span>
+        <span>Selected Period</span>
+    </div>
+
+    <div class="comparison-legend-item">
+        <span class="comparison-legend-color silver"></span>
+        <span>Previous Period</span>
+    </div>
+
+</div>
+
+        <canvas
+            id="spending-comparison-chart"
+            role="img"
+            aria-label="Bar chart comparing spending in the selected and previous periods">
+        </canvas>
+
+    </div>
+<!-- =====================================
+     STEP 27.8.13.45 - CHART DOWNLOAD
+===================================== -->
+
+<div class="comparison-chart-download">
+
+    <button
+        type="button"
+        id="download-comparison-chart">
+
+        📥 Download Chart as PNG
+
+    </button>
+
+</div>
+
+    <p id="comparison-chart-empty">
+        Select a date range to view your chart.
+    </p>
+
+</section>
+
+
+
+<!-- =====================================
+     STEP 27.8.13.7 - STATUS FILTERS
+===================================== -->
+
+<div class="spending-history-filters">
+
+    <button
+        type="button"
+        class="history-filter-btn active"
+        data-history-filter="all">
+        All Orders
+    </button>
+
+    <button
+        type="button"
+        class="history-filter-btn"
+        data-history-filter="active">
+        Active
+    </button>
+
+    <button
+        type="button"
+        class="history-filter-btn"
+        data-history-filter="delivered">
+        Delivered
+    </button>
+
+    <button
+        type="button"
+        class="history-filter-btn"
+        data-history-filter="cancelled">
+        Cancelled
+    </button>
+
+</div>
+
+<!-- =====================================
+     STEP 27.8.13.10 - CLEAR FILTERS
+===================================== -->
+
+<div class="spending-history-clear-container">
+
+    <button
+        type="button"
+        id="clear-spending-history-filters">
+
+        🔄 Clear Filters
+
+    </button>
+
+</div>
+
+<!-- =====================================
+     STEP 27.8.13.13 - RESULTS COUNTER
+===================================== -->
+
+<div class="spending-history-results">
+
+    <p id="spending-history-results-count"
+       aria-live="polite">
+
+        Showing 0 of 0 orders
+
+    </p>
+
+</div>
+
+<!-- =====================================
+     STEP 27.8.13.16 - SORT SPENDING HISTORY
+===================================== -->
+
+<div class="spending-history-sort">
+
+    <label for="spending-history-sort-select">
+        Sort Orders By:
+    </label>
+
+    <select id="spending-history-sort-select">
+
+        <option value="newest">
+            Newest First
+        </option>
+
+        <option value="oldest">
+            Oldest First
+        </option>
+
+        <option value="highest">
+            Highest Amount
+        </option>
+
+        <option value="lowest">
+            Lowest Amount
+        </option>
+
+    </select>
+
+</div>
+
+<!-- =====================================
+     STEP 27.8.13.20 - DOWNLOAD CSV BUTTON
+===================================== -->
+
+<div class="spending-history-download">
+
+    <button
+        type="button"
+        id="download-spending-history">
+
+        📥 Download Spending History (CSV)
+
+    </button>
+
+</div>
+
+<!-- =====================================
+     STEP 27.8.13.24 - PRINT HISTORY BUTTON
+===================================== -->
+
+<div class="spending-history-print">
+
+    <button
+        type="button"
+        id="print-spending-history">
+
+        🖨️ Print Spending History
+
+    </button>
+
+</div>
+
+
+
+    <div class="spending-history-table-container">
+
+        <table class="spending-history-table">
+
+            <thead>
+                <tr>
+                    <th>Order ID</th>
+                    <th>Order Date</th>
+                    <th>Amount (LKR)</th>
+                    <th>Status</th>
+                </tr>
+            </thead>
+
+            <tbody id="spending-history-body">
+
+                <tr>
+                    <td colspan="4">
+                        Your spending history will appear here.
+                    </td>
+                </tr>
+
+            </tbody>
+
+        </table>
+
+    </div>
+
+</div>
+
+
+    <!-- Monthly Spending Comparison -->
+    <div class="monthly-spending-change">
+
+<!-- STEP 27.8.12.4 - SPENDING PROGRESS BARS -->
+
+<div class="monthly-progress-section">
+
+    <h3>📊 Monthly Spending Comparison</h3>
+
+    <!-- Current Month -->
+    <div class="monthly-progress-item">
+
+        <div class="monthly-progress-label">
+            <span>This Month</span>
+            <span id="current-progress-amount">
+                Rs. 0
+            </span>
+        </div>
+
+        <div class="monthly-progress-track">
+            <div
+                id="current-progress-bar"
+                class="monthly-progress-fill current-progress">
+            </div>
+        </div>
+
+    </div>
+
+    <!-- Previous Month -->
+    <div class="monthly-progress-item">
+
+        <div class="monthly-progress-label">
+            <span>Last Month</span>
+            <span id="previous-progress-amount">
+                Rs. 0
+            </span>
+        </div>
+
+        <div class="monthly-progress-track">
+            <div
+                id="previous-progress-bar"
+                class="monthly-progress-fill previous-progress">
+            </div>
+        </div>
+
+    </div>
+
+</div>
+
+
+        <h4>Monthly Spending Change</h4>
+
+        <p id="monthly-spending-percentage">
+            0%
+        </p>
+
+        <span id="monthly-spending-message">
+            Your monthly comparison will appear here.
+        </span>
+
+    </div>
+
+</div>
+
+
+    <h3>📊 My Spending Overview</h3>
+
+    <p class="spending-chart-description">
+        Track your spending on delicious meals!
+    </p>
+
+    <div class="spending-chart-container">
+
+        <canvas id="spending-chart"></canvas>
+
+    </div>
+
+    <p id="spending-chart-empty">
+        Your spending chart will appear here.
+    </p>
+
+</div>
+
+
+
+    <h3>My Favourite Food 🍕</h3>
+
+    <div class="favorite-food-card">
+
+        <span class="favorite-food-icon">🏆</span>
+
+        <h4 id="favorite-food-name">
+            No orders yet
+        </h4>
+
+        <p id="favorite-food-count">
+            Order something delicious!
+        </p>
+
+    </div>
+
+</div>
+
+</div>
+
+<div class="dashboard-filters">
+
+    <button class="dashboard-filter-btn active"
+            data-filter="all"
+            type="button">
+        All Orders
+    </button>
+
+    <button class="dashboard-filter-btn"
+            data-filter="active"
+            type="button">
+        Active
+    </button>
+
+    <button class="dashboard-filter-btn"
+            data-filter="delivered"
+            type="button">
+        Delivered
+    </button>
+
+    <button class="dashboard-filter-btn"
+            data-filter="cancelled"
+            type="button">
+        Cancelled
+    </button>
+
+</div>
+
+    <div id="dashboard-orders-list">
+        <p>Your orders will appear here.</p>
+    </div>
+
+</section>
+
+<!-- ORDER HISTORY -->
+
+<section class="order-history-section">
+
+    <h2>My Order History</h2>
+
+    <div id="order-history-list">
+        <p>No previous orders found.</p>
+    </div>
+
+    <button id="clear-history-btn" type="button">
+        Clear Order History
+    </button>
+
+</section>
+
+
+<!-- FOOTER -->
+
+<footer class="footer">
+
+<!-- LESSON 23 - STEP 127 -->
+<!-- LUXURY FOOTER CROWN -->
+
+<div class="footer-crown" aria-hidden="true">
+    ♛
+</div>
+
+    <h2>THE ROYAL PLATE</h2>
+
+<!-- LESSON 23 - STEP 128 -->
+<div class="footer-gold-divider" aria-hidden="true"></div>
+
+    <p>
+        Experience the art of fine dining.
+    </p>
+
+    <div class="footer-links">
+
+        <a href="#home">Home</a>
+
+        <a href="#menu">Menu</a>
+
+        <a href="#about">About</a>
+
+        <a href="#contact">Contact</a>
+
+    </div>
+
+<!-- LESSON 23 - STEP 129 -->
+<!-- FOOTER SOCIAL MEDIA LINKS -->
+
+
+<!-- LESSON 23 - STEP 131 -->
+<!-- PROFESSIONAL SOCIAL MEDIA ICONS -->
+
+<!-- LESSON 23 - STEP 132 -->
+<!-- FOLLOW US HEADING -->
+
+<!-- =====================================
+     LESSON 23 - STEP 135
+     FOOTER CONTACT INFORMATION
+===================================== -->
+
+<div class="footer-contact">
+
+    <h3>CONTACT US</h3>
+
+    
+<!-- LESSON 23 - STEP 138 -->
+<!-- CLICKABLE GOOGLE MAPS LOCATION -->
+
+<p>
+    <i class="fa-solid fa-location-dot"
+       aria-hidden="true"></i>
+
+    <a href="https://www.google.com/maps/search/?api=1&query=Colombo%2C%20Sri%20Lanka"
+       target="_blank"
+       rel="noopener noreferrer"
+       aria-label="View our location on Google Maps">
+
+        Colombo, Sri Lanka
+
+    </a>
+</p>
+
+
+   
+<!-- LESSON 23 - STEP 137 -->
+<!-- CLICKABLE PHONE NUMBER -->
+
+<p>
+    <i class="fa-solid fa-phone"
+       aria-hidden="true"></i>
+
+    <a href="tel:+94 77 123 4567">
+        +94 77 123 4567
+    </a>
+</p>
+
+<!-- CLICKABLE EMAIL ADDRESS -->
+
+<p>
+    <i class="fa-solid fa-envelope"
+       aria-hidden="true"></i>
+
+    <a href="mailto:info@royalplate.com">
+        info@royalplate.com
+    </a>
+</p>
+
+
+</div>
+
+<!-- =====================================
+     LESSON 23 - STEP 139
+     RESTAURANT OPENING HOURS
+===================================== -->
+
+<div class="footer-hours">
+
+    <h3>
+        <i class="fa-regular fa-clock"
+           aria-hidden="true"></i>
+        OPENING HOURS
+    </h3>
+
+    <div class="footer-hours-row">
+        <span>Monday - Friday</span>
+        <span>10:00 AM - 10:00 PM</span>
+    </div>
+
+    <div class="footer-hours-row">
+        <span>Saturday</span>
+        <span>10:00 AM - 11:00 PM</span>
+    </div>
+
+    <div class="footer-hours-row">
+        <span>Sunday</span>
+        <span>11:00 AM - 9:00 PM</span>
+    </div>
+
+</div>
+
+<h3 class="footer-social-title">
+    FOLLOW US
+</h3>
+
+<div class="footer-social">
+
+    <a href="https://www.instagram.com/"
+       target="_blank"
+       rel="noopener noreferrer"
+       aria-label="Instagram">
+        <i class="fa-brands fa-instagram" aria-hidden="true"></i>
+    </a>
+
+    <a href="https://www.facebook.com/"
+       target="_blank"
+       rel="noopener noreferrer"
+       aria-label="Facebook">
+        <i class="fa-brands fa-facebook-f" aria-hidden="true"></i>
+    </a>
+
+    <a href="https://www.tiktok.com/"
+       target="_blank"
+       rel="noopener noreferrer"
+       aria-label="TikTok">
+        <i class="fa-brands fa-tiktok" aria-hidden="true"></i>
+    </a>
+
+</div>
+
+
+    <hr>
+
+    
+<!-- =====================================
+     LESSON 23 - STEP 143
+     LUXURY COPYRIGHT SECTION
+===================================== -->
+
+<div class="footer-bottom">
+
+    <p class="copyright">
+        &copy; 2026
+        <span>THE ROYAL PLATE</span>
+    </p>
+
+    <p class="footer-rights">
+        All Rights Reserved.
+    </p>
+
+    <p class="footer-crafted">
+        Crafted with
+        <i class="fa-solid fa-heart"
+           aria-hidden="true"></i>
+        and elegance
+    </p>
+
+</div>
+
+
+</footer>
+
+<!-- TOAST NOTIFICATION -->
+<div id="toast-notification" class="toast-notification">
+    <span id="toast-message"></span>
+</div>
+
+
+
+
+<!-- Customer Feedback Section -->
+<section id="customer-feedback" class="feedback-section">
+
+    <h2>⭐ Customer Feedback</h2>
+    <p>We value your dining experience!</p>
+
+    <form id="feedback-form">
+
+<!-- ORDER MATCHING - LOCAL DEMO -->
+
+<label for="feedback-order-id">
+    Order ID (Optional)
+</label>
+
+<input
+    type="text"
+    id="feedback-order-id"
+    placeholder="Example: TRP-123456789"
+>
+
+<label for="feedback-email">
+    Order Email (Optional)
+</label>
+
+<input
+    type="email"
+    id="feedback-email"
+
+<!-- CHECK ORDER MATCH -->
+
+<button type="button" id="check-feedback-order">
+    🔍 Check Order
+</button>
+
+<p id="feedback-order-result" aria-live="polite"></p>
+
+    placeholder="Enter the email used for your order"
+>
+
+<p class="order-verification-note">
+    Enter your Order ID and email to match your review
+    with an order in this browser.
+</p>
+
+        <input
+            type="text"
+            id="feedback-name"
+            placeholder="Your Name"
+            required
+        >
+
+        <h3>Rate Your Experience</h3>
+
+        <select id="feedback-rating" required>
+            <option value="">Select Rating</option>
+            <option value="5">⭐⭐⭐⭐⭐ Excellent</option>
+            <option value="4">⭐⭐⭐⭐ Very Good</option>
+            <option value="3">⭐⭐⭐ Good</option>
+            <option value="2">⭐⭐ Fair</option>
+            <option value="1">⭐ Poor</option>
+        </select>
+
+        <textarea
+            id="feedback-message"
+            placeholder="Write your feedback..."
+            required
+        ></textarea>
+
+        <button type="submit">Submit Feedback</button>
+
+    </form>
+
+    
+<!-- CUSTOMER REVIEW STATISTICS DASHBOARD -->
+
+<div class="review-stats-dashboard">
+
+    <h2>📊 Customer Review Statistics</h2>
+
+    <div class="review-stats-grid">
+
+        <div class="review-stat-card">
+            <h3>📝 Total Reviews</h3>
+            <p id="stat-total-reviews">0</p>
+        </div>
+
+        <div class="review-stat-card">
+            <h3>⭐ Average Rating</h3>
+            <p id="stat-average-rating">0.0</p>
+        </div>
+
+        <div class="review-stat-card">
+            <h3>🏆 5-Star Reviews</h3>
+            <p id="stat-five-stars">0</p>
+        </div>
+
+    </div>
+
+<!-- DOWNLOAD REVIEW STATISTICS -->
+<button type="button" id="download-review-stats">
+    📥 Download Review Statistics
+</button>
+
+
+</div>
+
+<!-- Average Customer Rating -->
+<div id="average-rating">
+    <h3>⭐ Average Customer Rating</h3>
+    <h2 id="average-rating-value">0.0 / 5</h2>
+    <p id="total-reviews">Based on 0 reviews</p>
+
+<!-- Customer Rating Breakdown -->
+<div id="rating-breakdown">
+
+    <h3>Rating Breakdown</h3>
+
+    <div id="rating-bars"></div>
+
+</div>
+
+</div>
+
+<!-- Customer Reviews -->
+<h3>Customer Reviews</h3>
+
+
+<!-- Review Sorting -->
+
+<!-- Search Customer Reviews -->
+<div class="review-search-container">
+
+    <input
+        type="search"
+        id="review-search"
+        placeholder="🔍 Search reviews by customer name..."
+        aria-label="Search reviews by customer name"
+    >
+
+<button type="button" id="clear-review-search">
+    ✕ Clear
+</button>
+
+
+</div>
+
+<div class="review-sort-container">
+    <label for="review-sort">Sort Reviews:</label>
+
+    <select id="review-sort">
+        <option value="newest">Newest First</option>
+        <option value="highest">Highest Rating</option>
+        <option value="lowest">Lowest Rating</option>
+    </select>
+</div>
+
+<div id="feedback-list"></div>
+
+<!-- DOWNLOAD ALL CUSTOMER REVIEWS -->
+<button type="button" id="download-all-reviews">
+    📥 Download All Customer Reviews
+</button>
+
+
+
+</section>
+
+
+<!-- ==================================
+     TABLE RESERVATION SECTION
+================================== -->
+
+<section id="reservation-section">
+
+    <h2>👑 Reserve Your Table</h2>
+
+    <p>
+        Experience luxury dining at The Royal Plate.
+        Book your perfect table today!
+    </p>
+
+    <form id="reservation-form">
+
+        <label for="reservation-name">Full Name</label>
+        <input
+            type="text"
+            id="reservation-name"
+            placeholder="Enter your full name"
+            required
+        >
+
+        <label for="reservation-email">Email Address</label>
+        <input
+            type="email"
+            id="reservation-email"
+            placeholder="Enter your email"
+            required
+        >
+
+        <label for="reservation-phone">Phone Number</label>
+        
+<input
+    type="tel"
+    id="reservation-phone"
+    placeholder="0771234567"
+    inputmode="tel"
+    pattern="(?:0|[+]94)7[01245678][0-9]{7}"
+    title="Enter a valid Sri Lankan mobile number, e.g. 0771234567 or +94771234567"
+    maxlength="12"
+    required
+>
+
+        <label for="reservation-date">Reservation Date</label>
+        <input
+            type="date"
+            id="reservation-date"
+            required
+        >
+
+        <label for="reservation-time">Reservation Time</label>
+       
+<input
+    type="time"
+    id="reservation-time"
+    min="10:00"
+    max="22:00"
+    step="1800"
+    required
+>
+
+<small class="reservation-hours-note">
+    ⏰ Reservation hours: 10:00 AM - 10:00 PM
+</small>
+
+        <label for="reservation-guests">Number of Guests</label>
+        <select id="reservation-guests" required>
+            <option value="">Select guests</option>
+            <option value="1">1 Guest</option>
+            <option value="2">2 Guests</option>
+            <option value="3">3 Guests</option>
+            <option value="4">4 Guests</option>
+            <option value="5">5 Guests</option>
+            <option value="6">6 Guests</option>
+            <option value="7">7 Guests</option>
+            <option value="8">8 Guests</option>
+        </select>
+
+        <label for="reservation-seating">
+            Seating Preference
+        </label>
+
+        <select id="reservation-seating" required>
+            <option value="">Select seating</option>
+            <option value="Indoor">Indoor</option>
+            <option value="Outdoor">Outdoor</option>
+            <option value="Private Dining">
+                Private Dining
+            </option>
+        </select>
+
+        <label for="reservation-request">
+            Special Requests (Optional)
+        </label>
+
+        
+<textarea
+    id="reservation-request"
+    placeholder="Birthday, anniversary, etc."
+    rows="4"
+    maxlength="200"
+></textarea>
+
+<!-- SPECIAL REQUEST CHARACTER COUNTER -->
+
+<p
+    id="reservation-request-counter"
+    class="reservation-character-counter"
+    aria-live="polite"
+>
+    0 / 200 characters
+</p>
+
+<!-- LESSON 21 - CLEAR SPECIAL REQUESTS -->
+
+<div class="reservation-clear-container">
+
+    <button
+        type="button"
+        id="clear-reservation-request-btn"
+    >
+        🧹 Clear Special Requests
+    </button>
+
+</div>
+
+
+        <button type="submit" id="reservation-submit">
+            👑 Reserve My Table
+        </button>
+
+<!-- =====================================
+     LESSON 21 - RESET RESERVATION FORM
+===================================== -->
+
+<div class="reservation-reset-container">
+
+    <button
+        type="button"
+        id="reset-reservation-form-btn"
+    >
+        🔄 Reset Entire Form
+    </button>
+
+</div>
+
+<!-- LESSON 21 - RESET SUCCESS MESSAGE -->
+
+<p
+    id="reservation-reset-success"
+    class="reservation-reset-success"
+    role="status"
+    hidden
+>
+    ✓ Reservation form cleared successfully!
+</p>
+
+    </form>
+
+    <p id="reservation-message" aria-live="polite"></p>
+
+<!-- =====================================
+     LESSON 21 - RESERVATION CONFIRMATION
+===================================== -->
+
+<div
+    id="reservation-confirmation"
+    class="reservation-confirmation"
+    aria-label="Reservation Request Summary"
+    hidden
+>
+
+    <h3>👑 Reservation Request Received!</h3>
+
+    <p>
+        Thank you for choosing THE ROYAL PLATE.
+    </p>
+
+    <p>
+        Here is a summary of your reservation request.
+    </p>
+
+    <!-- JavaScript will insert reservation details here -->
+    <div id="reservation-confirmation-details"></div>
+
+<!-- COPY NEW RESERVATION ID -->
+
+<div class="confirmation-copy-container">
+
+    <button
+        type="button"
+        id="copy-confirmation-id-btn"
+    >
+        📋 Copy My Reservation ID
+    </button>
+
+    <p
+        id="confirmation-copy-message"
+        aria-live="polite"
+    ></p>
+
+</div>
+
+<!-- LESSON 21 - PRINT CONFIRMATION BUTTON -->
+
+<div class="confirmation-print-container">
+
+    <button
+        type="button"
+        id="print-confirmation-btn"
+    >
+        🖨️ Print Reservation Confirmation
+    </button>
+
+</div>
+
+<!-- LESSON 21 - DOWNLOAD CONFIRMATION PDF -->
+
+<div class="confirmation-download-container">
+
+    <button
+        type="button"
+        id="download-confirmation-pdf-btn"
+    >
+        📥 Download Confirmation as PDF
+    </button>
+
+</div>
+
+    <p class="reservation-confirmation-note">
+        Your reservation is pending.
+        This is not a confirmed table booking.
+    </p>
+
+</div>
+
+<!-- LESSON 21 - CLOSE CONFIRMATION BUTTON -->
+
+<div class="confirmation-close-container">
+
+    <button
+        type="button"
+        id="close-confirmation-btn"
+    >
+        ✖ Close Confirmation
+    </button>
+
+</div>
+
+</section>
+
+<!-- =====================================
+     LESSON 21 - MY RESERVATIONS
+===================================== -->
+
+<section id="my-reservations-section">
+
+    <h2>📋 My Reservations</h2>
+
+    <p>
+        View your saved reservation requests
+        at The Royal Plate.
+    </p>
+
+<!-- RESERVATION STATISTICS DASHBOARD -->
+
+<div id="reservation-stats">
+
+    <div class="reservation-stat-card">
+        <h3>📅 Total Reservations</h3>
+        <p id="total-reservations">0</p>
+    </div>
+
+    <div class="reservation-stat-card">
+        <h3>⏳ Pending</h3>
+        <p id="pending-reservations">0</p>
+    </div>
+
+    <div class="reservation-stat-card">
+        <h3>❌ Cancelled</h3>
+        <p id="cancelled-reservations">0</p>
+    </div>
+
+</div>
+
+<!-- RESERVATION SEARCH -->
+
+<div class="reservation-search-container">
+
+    <label for="reservation-search">
+        🔍 Search Reservations
+    </label>
+
+    <input
+        type="search"
+        id="reservation-search"
+        placeholder="Search by customer name or reservation ID..."
+        autocomplete="off"
+    >
+
+</div>
+
+<!-- RESERVATION STATUS FILTER -->
+
+<div class="reservation-filter-container">
+
+    <label for="reservation-status-filter">
+        📋 Filter Reservations by Status
+    </label>
+
+    <select id="reservation-status-filter">
+
+        <option value="All">
+            All Reservations
+        </option>
+
+        <option value="Pending">
+            Pending Reservations
+        </option>
+
+        <option value="Cancelled">
+            Cancelled Reservations
+        </option>
+
+    </select>
+
+</div>
+
+<!-- CLEAR RESERVATION FILTERS -->
+
+<div class="reservation-clear-container">
+
+    <button
+        type="button"
+        id="clear-reservation-filters"
+    >
+        🔄 Clear Filters
+    </button>
+
+</div>
+
+<!-- RESERVATION SORTING -->
+
+<div class="reservation-sort-container">
+
+    <label for="reservation-sort">
+        📅 Sort Reservations
+    </label>
+
+    <select id="reservation-sort">
+
+        <option value="newest">
+            Newest First
+        </option>
+
+        <option value="oldest">
+            Oldest First
+        </option>
+
+    </select>
+
+</div>
+
+    <div id="reservations-list">
+
+        <p class="no-reservations">
+            Your reservation requests will appear here.
+        </p>
+
+    </div>
+
+</section>
+
+
+
+<!-- =====================================
+     LESSON 21 - RESERVATION DETAILS POPUP
+===================================== -->
+
+<div
+    id="reservation-details-modal"
+    class="reservation-modal"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="reservation-modal-title"
+    hidden
+>
+
+    <div class="reservation-modal-content">
+
+        <!-- CLOSE BUTTON -->
+        <button
+            type="button"
+            id="close-reservation-modal"
+            aria-label="Close reservation details"
+        >
+            &times;
+        </button>
+
+        <!-- POPUP TITLE -->
+        <h2 id="reservation-modal-title">
+            👑 Reservation Details
+        </h2>
+
+        <p>
+            THE ROYAL PLATE
+        </p>
+
+        <!-- RESERVATION INFORMATION -->
+        <div id="reservation-modal-body">
+
+            <p>
+                Reservation information will appear here.
+            </p>
+
+        </div>
+
+<!-- COPY RESERVATION ID BUTTON -->
+
+<div class="reservation-copy-container">
+
+    <button
+        type="button"
+        id="copy-reservation-id-btn"
+    >
+        📋 Copy Reservation ID
+    </button>
+
+    <p
+        id="reservation-copy-message"
+        aria-live="polite"
+    ></p>
+
+</div>
+
+<!-- PRINT RESERVATION BUTTON -->
+
+<div class="reservation-print-container">
+
+    <button
+        type="button"
+        id="print-reservation-btn"
+    >
+
+        🖨️ Print Reservation
+    </button>
+
+<!-- DOWNLOAD RESERVATION RECEIPT -->
+
+<button
+    type="button"
+    id="download-reservation-btn"
+>
+    📥 Save Reservation as PDF
+</button>
+
+</div>
+
+    </div>
+
+</div>
+
+<!-- =====================================
+     LESSON 21 - LUXURY RESET CONFIRMATION
+===================================== -->
+
+<div
+    id="reservation-reset-modal"
+    class="reservation-reset-modal"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="reset-modal-title"
+    
+aria-describedby="reset-modal-description reset-modal-warning"
+
+    aria-hidden="true"
+    hidden
+>
+
+    <div class="reservation-reset-modal-content">
+
+<!-- LESSON 21 - ACCESSIBLE RESET ANNOUNCEMENT -->
+
+<p
+    id="reservation-reset-announcement"
+    class="sr-only"
+    role="status"
+    aria-live="polite"
+    aria-atomic="true"
+></p>
+
+<!-- LESSON 21 - POPUP CLOSE BUTTON -->
+
+<button
+    type="button"
+    id="close-reservation-reset"
+    class="reset-modal-close"
+    aria-label="Close reset confirmation"
+>
+    &times;
+</button>
+
+        <div class="reset-modal-icon">
+            👑
+        </div>
+
+        <h2 id="reset-modal-title">
+            Reset Reservation?
+        </h2>
+
+        <p id="reset-modal-description">
+            Are you sure you want to clear all
+            your reservation details?
+        </p>
+
+        
+<p
+    id="reset-modal-warning"
+    class="reset-modal-warning"
+>
+
+            This action cannot be undone.
+        </p>
+
+        <div class="reset-modal-buttons">
+
+            <button
+                type="button"
+                id="cancel-reservation-reset"
+            >
+                Keep My Details
+            </button>
+
+            <button
+                type="button"
+                id="confirm-reservation-reset"
+            >
+                Yes, Reset Form
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
+
+<!-- LESSON 22 - STEP 112 -->
+<!-- BACK TO TOP BUTTON -->
+
+<button
+    id="back-to-top"
+    type="button"
+    aria-label="Back to top"
+    title="Back to top">
+    ↑
+</button>
+
+<script src="script.js"></script>
+
+</body>
+</html>
